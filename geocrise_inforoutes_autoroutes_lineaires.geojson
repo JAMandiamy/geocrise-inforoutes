@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-11-29T10:05:00",
- "date_maj": "2026-11-29T10:15:45",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Produit sur chaussée(Route rendue glissante)",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "173",
-    "pr_fin": "179",
-    "longueur_km": 6.0,
-    "commune": "Chitry",
-    "commune_fin": "Saint-Cyr-les-Colons",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Produit sur chaussée(Route rendue glissante), A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, entre les PR 173 et 179 (sur 6,0 km), de Chitry à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ee5a6c5f7533",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-11-29T10:05:00",
-    "date_maj": "2026-11-29T10:15:45",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      3.69754,
-      47.77004
-     ],
-     [
-      3.7738,
-      47.72967
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-11-29T10:20:00",
+ "date_maj": "2026-11-29T10:27:26",
+ "features": []
 }
