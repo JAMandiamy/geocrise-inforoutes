@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-11-30T19:05:00",
- "date_maj": "2026-11-30T19:15:38",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "327",
-    "pr_fin": "326",
-    "longueur_km": 1.0,
-    "commune": "Champforgeuil",
-    "commune_fin": "La Loyère",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 327 et 326 (sur 1,0 km), de Champforgeuil à La Loyère ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5dc6b9816652",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-11-30T19:05:00",
-    "date_maj": "2026-11-30T19:15:38",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      4.82274,
-      46.81345
-     ],
-     [
-      4.8374,
-      46.8404
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-11-30T19:20:00",
+ "date_maj": "2026-11-30T19:30:54",
+ "features": []
 }
