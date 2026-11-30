@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-11-30T09:50:00",
- "date_maj": "2026-11-30T10:01:05",
+ "date_publication": "2026-11-30T10:05:00",
+ "date_maj": "2026-11-30T10:15:38",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "sud-nord",
-    "direction": "Bourg-en-Bresse → Dijon",
-    "pr_debut": "1+400",
-    "pr_fin": "0+900",
-    "longueur_km": 0.5,
-    "commune": "Dijon",
-    "commune_fin": "",
-    "heure_evt": "2026-11-30T09:14:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 9h14, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 1+400 et 0+900 (sur 0,5 km), à Dijon, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8e55eb7b9855",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T09:50:00",
-    "date_maj": "2026-11-30T10:01:05",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.04476,
-     47.33199
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T09:50:00",
-    "date_maj": "2026-11-30T10:01:05",
+    "date_publication": "2026-11-30T10:05:00",
+    "date_maj": "2026-11-30T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "54e140c9fabf",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T09:50:00",
-    "date_maj": "2026-11-30T10:01:05",
+    "date_publication": "2026-11-30T10:05:00",
+    "date_maj": "2026-11-30T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "078a1c73b469",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-11-30T09:50:00",
-    "date_maj": "2026-11-30T10:01:05",
+    "date_publication": "2026-11-30T10:05:00",
+    "date_maj": "2026-11-30T10:15:38",
     "precision": "commune"
    },
    "geometry": {
