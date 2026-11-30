@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-11-30T14:20:00",
- "date_maj": "2026-11-30T14:30:59",
+ "date_publication": "2026-11-30T14:35:00",
+ "date_maj": "2026-11-30T14:45:47",
  "features": [
   {
    "type": "Feature",
@@ -14,27 +14,27 @@
     "route": "A31",
     "sens": "nord-sud",
     "direction": "Luxembourg → Lyon",
-    "pr_debut": "15",
+    "pr_debut": "21+500",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Agencourt",
+    "commune": "Gilly-lès-Cîteaux",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 15, à Agencourt ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c3be1c27b5c3",
+    "texte": "Obstacle, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 21+500, à Gilly-lès-Cîteaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2a1f9e1169a7",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T14:20:00",
-    "date_maj": "2026-11-30T14:30:59",
+    "date_publication": "2026-11-30T14:35:00",
+    "date_maj": "2026-11-30T14:45:47",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.98935,
-     47.12521
+     4.99316,
+     47.17507
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T14:20:00",
-    "date_maj": "2026-11-30T14:30:59",
+    "date_publication": "2026-11-30T14:35:00",
+    "date_maj": "2026-11-30T14:45:47",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "54e140c9fabf",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-11-30T14:20:00",
-    "date_maj": "2026-11-30T14:30:59",
+    "date_publication": "2026-11-30T14:35:00",
+    "date_maj": "2026-11-30T14:45:47",
     "precision": "commune"
    },
    "geometry": {
