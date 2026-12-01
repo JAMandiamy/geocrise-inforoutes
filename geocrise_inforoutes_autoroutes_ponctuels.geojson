@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T12:35:00",
- "date_maj": "2026-12-01T12:45:42",
+ "date_publication": "2026-12-01T12:50:00",
+ "date_maj": "2026-12-01T13:01:11",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T12:35:00",
-    "date_maj": "2026-12-01T12:45:42",
+    "date_publication": "2026-12-01T12:50:00",
+    "date_maj": "2026-12-01T13:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "54e140c9fabf",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T12:35:00",
-    "date_maj": "2026-12-01T12:45:42",
+    "date_publication": "2026-12-01T12:50:00",
+    "date_maj": "2026-12-01T13:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -76,8 +76,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
@@ -87,15 +87,15 @@
     "longueur_km": 0.2,
     "commune": "Demigny",
     "commune_fin": "",
-    "heure_evt": "2026-12-01T12:08:00",
+    "heure_evt": "2026-12-01T12:15:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 12h08, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 317+200, à Demigny, Hors voie de circulation, sur accotement ; À 12h13, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 317 et 317+200 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5f88bc46a4b7",
+    "texte": "À 12h15, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 317 et 317+200 (sur 0,2 km), à Demigny, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "81fd406a3a57",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T12:35:00",
-    "date_maj": "2026-12-01T12:45:42",
+    "date_publication": "2026-12-01T12:50:00",
+    "date_maj": "2026-12-01T13:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "333+182",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Rémy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 333+182, à Saint-Rémy, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "07544a8bbfcf",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-01T12:50:00",
+    "date_maj": "2026-12-01T13:01:11",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.82616,
+     46.75889
     ]
    }
   }
