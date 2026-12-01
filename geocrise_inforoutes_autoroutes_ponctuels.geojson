@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T17:50:00",
- "date_maj": "2026-12-01T18:01:08",
+ "date_publication": "2026-12-01T18:05:00",
+ "date_maj": "2026-12-01T18:15:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T17:50:00",
-    "date_maj": "2026-12-01T18:01:08",
+    "date_publication": "2026-12-01T18:05:00",
+    "date_maj": "2026-12-01T18:15:40",
     "precision": "commune"
    },
    "geometry": {
@@ -41,34 +41,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "310",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bligny-lès-Beaune",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "314",
+    "pr_fin": "313+800",
+    "longueur_km": 0.2,
+    "commune": "Merceuil",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-01T17:58:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 310, à Bligny-lès-Beaune, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f49cdda5f5c1",
+    "texte": "À 17h58, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 313+800, à Merceuil, Sur bande d'arrêt d'urgence ; À 18h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 314 et 313+800 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "113b7ff4c364",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T17:50:00",
-    "date_maj": "2026-12-01T18:01:08",
+    "date_publication": "2026-12-01T18:05:00",
+    "date_maj": "2026-12-01T18:15:40",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.82738,
-     46.98387
+     4.86142,
+     46.95491
     ]
    }
   }
