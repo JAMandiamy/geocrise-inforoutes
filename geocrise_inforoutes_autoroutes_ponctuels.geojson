@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T09:35:00",
- "date_maj": "2026-12-01T09:46:00",
+ "date_publication": "2026-12-01T09:50:00",
+ "date_maj": "2026-12-01T10:01:27",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "243+175",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Marcigny-sous-Thil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 243+175, à Marcigny-sous-Thil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "25da6f44fb61",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T09:35:00",
-    "date_maj": "2026-12-01T09:46:00",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.38424,
-     47.39074
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T09:35:00",
-    "date_maj": "2026-12-01T09:46:00",
+    "date_publication": "2026-12-01T09:50:00",
+    "date_maj": "2026-12-01T10:01:27",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "54e140c9fabf",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T09:35:00",
-    "date_maj": "2026-12-01T09:46:00",
+    "date_publication": "2026-12-01T09:50:00",
+    "date_maj": "2026-12-01T10:01:27",
     "precision": "commune"
    },
    "geometry": {
