@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T15:50:00",
- "date_maj": "2026-12-01T16:15:52",
+ "date_publication": "2026-12-01T16:20:00",
+ "date_maj": "2026-12-01T16:32:09",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "56",
-    "pr_fin": "56+440",
-    "longueur_km": 0.5,
-    "commune": "Brognon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies rétrécies, toutes les voies, entre les PR 56 et 56+440 (sur 0,5 km), à Brognon, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7da905e9138d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T15:50:00",
-    "date_maj": "2026-12-01T16:15:52",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.16595,
-     47.41168
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T15:50:00",
-    "date_maj": "2026-12-01T16:15:52",
+    "date_publication": "2026-12-01T16:20:00",
+    "date_maj": "2026-12-01T16:32:09",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "81fd406a3a57",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T15:50:00",
-    "date_maj": "2026-12-01T16:15:52",
+    "date_publication": "2026-12-01T16:20:00",
+    "date_maj": "2026-12-01T16:32:09",
     "precision": "commune"
    },
    "geometry": {
@@ -110,33 +76,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "371",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Viré",
-    "commune_fin": "",
-    "heure_evt": "",
+    "pr_debut": "370+600",
+    "pr_fin": "371+100",
+    "longueur_km": 0.5,
+    "commune": "Montbellet",
+    "commune_fin": "Viré",
+    "heure_evt": "2026-12-01T16:04:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 371, à Viré, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "29db8506edc9",
+    "texte": "À 16h04, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 370+600 et 371+100 (sur 0,5 km), de Montbellet à Viré, Sur voie de droite, La mesure est obligatoire ; À 16h18, Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens nord-sud), au PR 371, à Viré, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8ea1cc428439",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T15:50:00",
-    "date_maj": "2026-12-01T16:15:52",
-    "precision": "commune"
+    "date_publication": "2026-12-01T16:20:00",
+    "date_maj": "2026-12-01T16:32:09",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.84565,
-     46.44436
+     4.862545,
+     46.457605
     ]
    }
   }

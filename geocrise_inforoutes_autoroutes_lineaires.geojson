@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-01T15:50:00",
- "date_maj": "2026-12-01T16:15:52",
- "features": []
+ "date_publication": "2026-12-01T16:20:00",
+ "date_maj": "2026-12-01T16:32:09",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "370+600",
+    "pr_fin": "371+100",
+    "longueur_km": 0.5,
+    "commune": "Montbellet",
+    "commune_fin": "Viré",
+    "heure_evt": "2026-12-01T16:04:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 16h04, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 370+600 et 371+100 (sur 0,5 km), de Montbellet à Viré, Sur voie de droite, La mesure est obligatoire ; À 16h18, Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens nord-sud), au PR 371, à Viré, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8ea1cc428439",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-01T16:20:00",
+    "date_maj": "2026-12-01T16:32:09",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.87944,
+      46.47085
+     ],
+     [
+      4.84565,
+      46.44436
+     ]
+    ]
+   }
+  }
+ ]
 }
