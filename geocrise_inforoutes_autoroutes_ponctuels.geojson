@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T13:35:00",
- "date_maj": "2026-12-01T13:45:42",
+ "date_publication": "2026-12-01T13:50:00",
+ "date_maj": "2026-12-01T14:01:11",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T13:35:00",
-    "date_maj": "2026-12-01T13:45:42",
+    "date_publication": "2026-12-01T13:50:00",
+    "date_maj": "2026-12-01T14:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "54e140c9fabf",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T13:35:00",
-    "date_maj": "2026-12-01T13:45:42",
+    "date_publication": "2026-12-01T13:50:00",
+    "date_maj": "2026-12-01T14:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "81fd406a3a57",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T13:35:00",
-    "date_maj": "2026-12-01T13:45:42",
+    "date_publication": "2026-12-01T13:50:00",
+    "date_maj": "2026-12-01T14:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "4aadbb1a2614",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T13:35:00",
-    "date_maj": "2026-12-01T13:45:42",
+    "date_publication": "2026-12-01T13:50:00",
+    "date_maj": "2026-12-01T14:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -143,34 +143,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
     "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "333+182",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "334+966",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Rémy",
+    "commune": "Lux",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 333+182, à Saint-Rémy, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4a7694d57628",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 334+966, à Lux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "cf398553bdab",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T13:35:00",
-    "date_maj": "2026-12-01T13:45:42",
+    "date_publication": "2026-12-01T13:50:00",
+    "date_maj": "2026-12-01T14:01:11",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.82616,
-     46.75889
+     4.86132,
+     46.74921
     ]
    }
   }
