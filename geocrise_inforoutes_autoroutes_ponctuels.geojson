@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T14:05:00",
- "date_maj": "2026-12-01T14:15:54",
+ "date_publication": "2026-12-01T14:20:00",
+ "date_maj": "2026-12-01T14:30:57",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule en feu",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "40",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Magny-sur-Tille",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule en feu - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 40, à Magny-sur-Tille, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4d04558b7dbc",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T14:05:00",
-    "date_maj": "2026-12-01T14:15:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.17198,
-     47.27442
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "11d4b654800d",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T14:05:00",
-    "date_maj": "2026-12-01T14:15:54",
+    "date_publication": "2026-12-01T14:20:00",
+    "date_maj": "2026-12-01T14:30:57",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T14:05:00",
-    "date_maj": "2026-12-01T14:15:54",
+    "date_publication": "2026-12-01T14:20:00",
+    "date_maj": "2026-12-01T14:30:57",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "81fd406a3a57",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-01T14:05:00",
-    "date_maj": "2026-12-01T14:15:54",
+    "date_publication": "2026-12-01T14:20:00",
+    "date_maj": "2026-12-01T14:30:57",
     "precision": "commune"
    },
    "geometry": {
