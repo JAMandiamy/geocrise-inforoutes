@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-01T19:50:00",
- "date_maj": "2026-12-01T20:01:02",
- "features": []
+ "date_publication": "2026-12-01T20:05:00",
+ "date_maj": "2026-12-01T20:15:43",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Convoi exceptionnel",
+    "groupe": "5 - Information et services",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "335",
+    "pr_fin": "382+305",
+    "longueur_km": 47.4,
+    "commune": "Lux",
+    "commune_fin": "Mâcon",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Convoi exceptionnel, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 335 et 382+305 (sur 47,4 km), de Lux à Mâcon ; Convoi exceptionnel, A40, de Mâcon vers Chamonix-Mont-Blanc (sens ouest-est), entre les PR 207+330 et 199 (sur 8,4 km), entre les départements 71 (Saône-et-Loire) et 01 (Ain), de Mâcon à Replonges ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6a5c4c4fbfdc",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-01T20:05:00",
+    "date_maj": "2026-12-01T20:15:43",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.86132,
+      46.74921
+     ],
+     [
+      4.83514,
+      46.36224
+     ]
+    ]
+   }
+  }
+ ]
 }

@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-01T19:50:00",
- "date_maj": "2026-12-01T20:01:02",
+ "date_publication": "2026-12-01T20:05:00",
+ "date_maj": "2026-12-01T20:15:43",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-01T19:50:00",
-    "date_maj": "2026-12-01T20:01:02",
+    "date_publication": "2026-12-01T20:05:00",
+    "date_maj": "2026-12-01T20:15:43",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,74 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "109+574",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Le Miroir",
+    "commune_fin": "",
+    "heure_evt": "2026-12-01T19:55:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 19h55, Accident, 1 VL - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 109+574, à Le Miroir, Sur bande d'arrêt d'urgence ; À 19h53, Obstacle - Événement signalé, au PR 110 ; À 19h56, Accident, 1 VL - Événement signalé, au PR 109+574, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "eff955690a2e",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-01T20:05:00",
+    "date_maj": "2026-12-01T20:15:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3331,
+     46.5481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Convoi exceptionnel",
+    "groupe": "5 - Information et services",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "335",
+    "pr_fin": "382+305",
+    "longueur_km": 47.4,
+    "commune": "Lux",
+    "commune_fin": "Mâcon",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Convoi exceptionnel, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 335 et 382+305 (sur 47,4 km), de Lux à Mâcon ; Convoi exceptionnel, A40, de Mâcon vers Chamonix-Mont-Blanc (sens ouest-est), entre les PR 207+330 et 199 (sur 8,4 km), entre les départements 71 (Saône-et-Loire) et 01 (Ain), de Mâcon à Replonges ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6a5c4c4fbfdc",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-01T20:05:00",
+    "date_maj": "2026-12-01T20:15:43",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.84823,
+     46.555724999999995
     ]
    }
   }
