@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T05:05:00",
- "date_maj": "2026-12-02T05:15:38",
+ "date_publication": "2026-12-02T05:20:00",
+ "date_maj": "2026-12-02T05:30:59",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T05:05:00",
-    "date_maj": "2026-12-02T05:15:38",
+    "date_publication": "2026-12-02T05:20:00",
+    "date_maj": "2026-12-02T05:30:59",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "24+930",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Pont",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 24+930, à Pont, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b1f60b4588fc",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T05:05:00",
-    "date_maj": "2026-12-02T05:15:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.32499,
-     47.18145
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T05:05:00",
-    "date_maj": "2026-12-02T05:15:38",
+    "date_publication": "2026-12-02T05:20:00",
+    "date_maj": "2026-12-02T05:30:59",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b286ed52927a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-02T05:05:00",
-    "date_maj": "2026-12-02T05:15:38",
+    "date_publication": "2026-12-02T05:20:00",
+    "date_maj": "2026-12-02T05:30:59",
     "precision": "commune"
    },
    "geometry": {
