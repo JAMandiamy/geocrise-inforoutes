@@ -1,9 +1,49 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-02T20:35:00",
- "date_maj": "2026-12-02T20:45:43",
+ "date_publication": "2026-12-02T20:50:00",
+ "date_maj": "2026-12-02T21:01:07",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "300",
+    "pr_fin": "298",
+    "longueur_km": 2.0,
+    "commune": "Beaune",
+    "commune_fin": "Savigny-lès-Beaune",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), entre les PR 300 et 298 (sur 2,0 km), de Beaune à Savigny-lès-Beaune, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b12720a9f8a6",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-02T20:50:00",
+    "date_maj": "2026-12-02T21:01:07",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.83008,
+      47.02744
+     ],
+     [
+      4.79446,
+      47.07968
+     ]
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +66,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T20:35:00",
-    "date_maj": "2026-12-02T20:45:43",
+    "date_publication": "2026-12-02T20:50:00",
+    "date_maj": "2026-12-02T21:01:07",
     "precision": "communes (début → fin)"
    },
    "geometry": {
