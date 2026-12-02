@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T15:05:00",
- "date_maj": "2026-12-02T15:15:40",
+ "date_publication": "2026-12-02T15:20:00",
+ "date_maj": "2026-12-02T15:30:55",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T15:05:00",
-    "date_maj": "2026-12-02T15:15:40",
+    "date_publication": "2026-12-02T15:20:00",
+    "date_maj": "2026-12-02T15:30:55",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "301",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Beaune",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 301, à Beaune, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e3a6edd08bd3",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-02T15:20:00",
+    "date_maj": "2026-12-02T15:30:55",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83008,
+     47.02744
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T15:05:00",
-    "date_maj": "2026-12-02T15:15:40",
+    "date_publication": "2026-12-02T15:20:00",
+    "date_maj": "2026-12-02T15:30:55",
     "precision": "communes (début → fin)"
    },
    "geometry": {
