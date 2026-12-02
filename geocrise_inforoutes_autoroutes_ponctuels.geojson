@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T16:35:00",
- "date_maj": "2026-12-02T16:45:47",
+ "date_publication": "2026-12-02T16:50:00",
+ "date_maj": "2026-12-02T17:01:16",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "66+622",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Til-Châtel",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 66+622, à Til-Châtel ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bb61948fee72",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T16:35:00",
-    "date_maj": "2026-12-02T16:45:47",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.19545,
-     47.5234
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T16:35:00",
-    "date_maj": "2026-12-02T16:45:47",
+    "date_publication": "2026-12-02T16:50:00",
+    "date_maj": "2026-12-02T17:01:16",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T16:35:00",
-    "date_maj": "2026-12-02T16:45:47",
+    "date_publication": "2026-12-02T16:50:00",
+    "date_maj": "2026-12-02T17:01:16",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,40 +69,6 @@
     "coordinates": [
      4.84823,
      46.555724999999995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "147+865",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Branches",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 147+865, à Branches ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8348ae5a221d",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-02T16:35:00",
-    "date_maj": "2026-12-02T16:45:47",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.47831,
-     47.87471
     ]
    }
   }
