@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T01:05:00",
- "date_maj": "2026-12-02T01:15:40",
+ "date_publication": "2026-12-02T01:20:00",
+ "date_maj": "2026-12-02T01:30:55",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "224+732",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Époisses",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 224+732, à Époisses ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ef7c53b38aca",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T01:05:00",
-    "date_maj": "2026-12-02T01:15:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.1703,
-     47.50621
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T01:05:00",
-    "date_maj": "2026-12-02T01:15:40",
+    "date_publication": "2026-12-02T01:20:00",
+    "date_maj": "2026-12-02T01:30:55",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T01:05:00",
-    "date_maj": "2026-12-02T01:15:40",
+    "date_publication": "2026-12-02T01:20:00",
+    "date_maj": "2026-12-02T01:30:55",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "08af082f2ea6",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T01:05:00",
-    "date_maj": "2026-12-02T01:15:40",
+    "date_publication": "2026-12-02T01:20:00",
+    "date_maj": "2026-12-02T01:30:55",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "b286ed52927a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-02T01:05:00",
-    "date_maj": "2026-12-02T01:15:40",
+    "date_publication": "2026-12-02T01:20:00",
+    "date_maj": "2026-12-02T01:30:55",
     "precision": "commune"
    },
    "geometry": {
