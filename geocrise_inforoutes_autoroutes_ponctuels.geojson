@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T22:50:00",
- "date_maj": "2026-12-02T23:01:13",
+ "date_publication": "2026-12-02T23:05:00",
+ "date_maj": "2026-12-02T23:15:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T22:50:00",
-    "date_maj": "2026-12-02T23:01:13",
+    "date_publication": "2026-12-02T23:05:00",
+    "date_maj": "2026-12-02T23:15:48",
     "precision": "commune"
    },
    "geometry": {
@@ -41,27 +41,27 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "368+740",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "369+300",
+    "pr_fin": "368+740",
+    "longueur_km": 0.6,
     "commune": "Montbellet",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-02T22:43:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 368+740, à Montbellet, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a77f8fff53c6",
+    "texte": "À 22h43, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 368+740, à Montbellet, Sur bande d'arrêt d'urgence ; À 22h58, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 369+300 et 368+740 (sur 0,6 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "054d274dc45d",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T22:50:00",
-    "date_maj": "2026-12-02T23:01:13",
+    "date_publication": "2026-12-02T23:05:00",
+    "date_maj": "2026-12-02T23:15:48",
     "precision": "commune"
    },
    "geometry": {
