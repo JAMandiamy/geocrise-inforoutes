@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T19:35:00",
- "date_maj": "2026-12-02T20:01:08",
+ "date_publication": "2026-12-02T20:05:00",
+ "date_maj": "2026-12-02T20:15:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T19:35:00",
-    "date_maj": "2026-12-02T20:01:08",
+    "date_publication": "2026-12-02T20:05:00",
+    "date_maj": "2026-12-02T20:15:39",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T19:35:00",
-    "date_maj": "2026-12-02T20:01:08",
+    "date_publication": "2026-12-02T20:05:00",
+    "date_maj": "2026-12-02T20:15:39",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.84823,
      46.555724999999995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal écrasé",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A5",
-    "sens": "ouest-est",
-    "direction": "Paris → Dijon",
-    "pr_debut": "65+73",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "La Chapelle-sur-Oreuse",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal écrasé - Événement signalé, A5, de Paris vers Dijon (sens ouest-est), au PR 65+73, à La Chapelle-sur-Oreuse, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "417fae9cc241",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-02T19:35:00",
-    "date_maj": "2026-12-02T20:01:08",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.3016,
-     48.2955
     ]
    }
   }
