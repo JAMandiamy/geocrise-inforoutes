@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-02T12:35:00",
- "date_maj": "2026-12-02T12:45:43",
+ "date_publication": "2026-12-02T12:50:00",
+ "date_maj": "2026-12-02T13:01:18",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "5",
+    "pr_fin": "5+600",
+    "longueur_km": 0.6,
+    "commune": "Neuilly-lès-Dijon",
+    "commune_fin": "Crimolois",
+    "heure_evt": "2026-12-02T12:01:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 12h01, Obstacle, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voies, entre les PR 5 et 5+600 (sur 0,6 km), de Neuilly-lès-Dijon à Crimolois, Sur autre voie ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "20150639d6e4",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-02T12:50:00",
+    "date_maj": "2026-12-02T13:01:18",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.11281,
+     47.272155
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T12:35:00",
-    "date_maj": "2026-12-02T12:45:43",
+    "date_publication": "2026-12-02T12:50:00",
+    "date_maj": "2026-12-02T13:01:18",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "5",
-    "pr_fin": "5+600",
-    "longueur_km": 0.6,
-    "commune": "Neuilly-lès-Dijon",
-    "commune_fin": "Crimolois",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voies, entre les PR 5 et 5+600 (sur 0,6 km), de Neuilly-lès-Dijon à Crimolois, Sur autre voie ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b43c1e0cb1d7",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-02T12:35:00",
-    "date_maj": "2026-12-02T12:45:43",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.11281,
-     47.272155
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "6a5c4c4fbfdc",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-02T12:35:00",
-    "date_maj": "2026-12-02T12:45:43",
+    "date_publication": "2026-12-02T12:50:00",
+    "date_maj": "2026-12-02T13:01:18",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.84823,
      46.555724999999995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "168+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chitry",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 168+600, à Chitry ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "065f8bb67e24",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-02T12:35:00",
-    "date_maj": "2026-12-02T12:45:43",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.69754,
-     47.77004
     ]
    }
   }
