@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T04:50:00",
- "date_maj": "2026-12-03T05:01:05",
+ "date_publication": "2026-12-03T05:05:00",
+ "date_maj": "2026-12-03T05:15:55",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T04:50:00",
-    "date_maj": "2026-12-03T05:01:05",
+    "date_publication": "2026-12-03T05:05:00",
+    "date_maj": "2026-12-03T05:15:55",
     "precision": "commune"
    },
    "geometry": {
@@ -41,34 +41,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
+    "signale": "non",
+    "route": "A39",
     "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "356",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "24+930",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Tournus",
+    "commune": "Pont",
     "commune_fin": "",
-    "heure_evt": "2026-12-03T03:59:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 3h59, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, au PR 356, à Tournus ; À 4h50, Obstacle, au PR 349, à Sennecey-le-Grand ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e426a20e3521",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T04:50:00",
-    "date_maj": "2026-12-03T05:01:05",
+    "texte": "Véhicule arrêté, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 24+930, à Pont, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "64312f9546e8",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-03T05:05:00",
+    "date_maj": "2026-12-03T05:15:55",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.89504,
-     46.56883
+     5.32499,
+     47.18145
     ]
    }
   }
