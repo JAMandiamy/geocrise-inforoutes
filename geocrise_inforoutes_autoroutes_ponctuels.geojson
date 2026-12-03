@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T13:05:00",
- "date_maj": "2026-12-03T13:15:40",
+ "date_publication": "2026-12-03T13:20:00",
+ "date_maj": "2026-12-03T13:31:01",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T13:05:00",
-    "date_maj": "2026-12-03T13:15:40",
+    "date_publication": "2026-12-03T13:20:00",
+    "date_maj": "2026-12-03T13:31:01",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "15",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Agencourt",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 15, à Agencourt, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0fd6ddb31570",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T13:05:00",
-    "date_maj": "2026-12-03T13:15:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.98935,
-     47.12521
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "338ec9bb5486",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T13:05:00",
-    "date_maj": "2026-12-03T13:15:40",
+    "date_publication": "2026-12-03T13:20:00",
+    "date_maj": "2026-12-03T13:31:01",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +69,6 @@
     "coordinates": [
      4.91184,
      46.51295
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "162",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Venoy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 2 voies concernées, au PR 162, à Venoy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c0c0c2aa11d8",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-03T13:05:00",
-    "date_maj": "2026-12-03T13:15:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.64874,
-     47.80811
     ]
    }
   }
