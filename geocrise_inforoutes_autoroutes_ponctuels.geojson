@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T03:50:00",
- "date_maj": "2026-12-03T04:01:07",
+ "date_publication": "2026-12-03T04:05:00",
+ "date_maj": "2026-12-03T04:15:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T03:50:00",
-    "date_maj": "2026-12-03T04:01:07",
+    "date_publication": "2026-12-03T04:05:00",
+    "date_maj": "2026-12-03T04:15:44",
     "precision": "commune"
    },
    "geometry": {
@@ -48,27 +48,27 @@
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "345",
+    "pr_debut": "350",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Beaumont-sur-Grosne",
+    "commune": "Sennecey-le-Grand",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-03T03:53:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 345, à Beaumont-sur-Grosne ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "184e2984ed23",
+    "texte": "À 3h53, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, au PR 350, à Sennecey-le-Grand ; À 3h50, Obstacle - Événement signalé, au PR 345, à Beaumont-sur-Grosne ; À 3h54, Obstacle - Événement signalé, au PR 356, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b859124532b1",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T03:50:00",
-    "date_maj": "2026-12-03T04:01:07",
+    "date_publication": "2026-12-03T04:05:00",
+    "date_maj": "2026-12-03T04:15:44",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.86115,
-     46.66918
+     4.89148,
+     46.63728
     ]
    }
   }
