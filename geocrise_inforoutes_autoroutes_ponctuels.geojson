@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T04:35:00",
- "date_maj": "2026-12-03T04:46:40",
+ "date_publication": "2026-12-03T04:50:00",
+ "date_maj": "2026-12-03T05:01:05",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T04:35:00",
-    "date_maj": "2026-12-03T04:46:40",
+    "date_publication": "2026-12-03T04:50:00",
+    "date_maj": "2026-12-03T05:01:05",
     "precision": "commune"
    },
    "geometry": {
@@ -48,27 +48,27 @@
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "350",
+    "pr_debut": "356",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Sennecey-le-Grand",
+    "commune": "Tournus",
     "commune_fin": "",
-    "heure_evt": "2026-12-03T04:00:00",
+    "heure_evt": "2026-12-03T03:59:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 4h00, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, au PR 350, à Sennecey-le-Grand ; À 3h59, Obstacle - Événement signalé, au PR 356, à Tournus ; À 3h50, Obstacle - Événement signalé, au PR 345, à Beaumont-sur-Grosne ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "261a83808271",
+    "texte": "À 3h59, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, au PR 356, à Tournus ; À 4h50, Obstacle, au PR 349, à Sennecey-le-Grand ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e426a20e3521",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T04:35:00",
-    "date_maj": "2026-12-03T04:46:40",
+    "date_publication": "2026-12-03T04:50:00",
+    "date_maj": "2026-12-03T05:01:05",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.89148,
-     46.63728
+     4.89504,
+     46.56883
     ]
    }
   }
