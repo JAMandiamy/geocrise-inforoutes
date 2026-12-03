@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T01:20:00",
- "date_maj": "2026-12-03T01:30:55",
+ "date_publication": "2026-12-03T01:35:00",
+ "date_maj": "2026-12-03T01:47:50",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T01:20:00",
-    "date_maj": "2026-12-03T01:30:55",
+    "date_publication": "2026-12-03T01:35:00",
+    "date_maj": "2026-12-03T01:47:50",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "122",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Cudot",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 122, à Cudot, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6b0d887799e0",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-03T01:35:00",
+    "date_maj": "2026-12-03T01:47:50",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.16747,
+     47.98066
     ]
    }
   }
