@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T08:20:00",
- "date_maj": "2026-12-03T08:30:58",
+ "date_publication": "2026-12-03T08:35:00",
+ "date_maj": "2026-12-03T08:45:37",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "14+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Nuits-Saint-Georges",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 14+200, à Nuits-Saint-Georges ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1a89c7b799fa",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T08:20:00",
-    "date_maj": "2026-12-03T08:30:58",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.93471,
-     47.15168
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T08:20:00",
-    "date_maj": "2026-12-03T08:30:58",
+    "date_publication": "2026-12-03T08:35:00",
+    "date_maj": "2026-12-03T08:45:37",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "24+930",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Pont",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 24+930, à Pont, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f40952f7af1a",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T08:20:00",
-    "date_maj": "2026-12-03T08:30:58",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.32499,
-     47.18145
     ]
    }
   },
@@ -128,8 +60,8 @@
     "evt_id": "338ec9bb5486",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T08:20:00",
-    "date_maj": "2026-12-03T08:30:58",
+    "date_publication": "2026-12-03T08:35:00",
+    "date_maj": "2026-12-03T08:45:37",
     "precision": "commune"
    },
    "geometry": {
