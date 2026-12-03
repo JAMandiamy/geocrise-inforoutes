@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T06:35:00",
- "date_maj": "2026-12-03T06:46:40",
+ "date_publication": "2026-12-03T06:50:00",
+ "date_maj": "2026-12-03T07:01:13",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T06:35:00",
-    "date_maj": "2026-12-03T06:46:40",
+    "date_publication": "2026-12-03T06:50:00",
+    "date_maj": "2026-12-03T07:01:13",
     "precision": "commune"
    },
    "geometry": {
@@ -42,8 +42,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
@@ -53,15 +53,15 @@
     "longueur_km": 0.2,
     "commune": "Thorey-sur-Ouche",
     "commune_fin": "",
-    "heure_evt": "2026-12-03T05:41:00",
+    "heure_evt": "2026-12-03T05:52:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 5h41, Véhicule arrêté - PL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 282+300, à Thorey-sur-Ouche, Sur voie véhicules lents, sur bande d'arrêt d'urgence ; À 5h43, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 282+200 et 282+350 (sur 0,2 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4fd4c55e81bc",
+    "texte": "À 5h52, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 282+200 et 282+350 (sur 0,2 km), à Thorey-sur-Ouche, Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 6h37, Véhicule arrêté - PL, A6, de Paris vers Lyon (sens nord-sud), au PR 282+350 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "658e53614348",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T06:35:00",
-    "date_maj": "2026-12-03T06:46:40",
+    "date_publication": "2026-12-03T06:50:00",
+    "date_maj": "2026-12-03T07:01:13",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "f40952f7af1a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T06:35:00",
-    "date_maj": "2026-12-03T06:46:40",
+    "date_publication": "2026-12-03T06:50:00",
+    "date_maj": "2026-12-03T07:01:13",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      5.32499,
      47.18145
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Route fermée",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "363+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Farges-lès-Mâcon",
+    "commune_fin": "",
+    "heure_evt": "2026-12-01T05:52:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Le 01/12/2026 à 5h52, Route fermée, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 363+700, à Farges-lès-Mâcon, situé sur une Aire de service, Hors voie de circulation, La mesure est obligatoire ; À 6h39, Obstacle, au PR 362+700, à Le Villars ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "aca90f4dfe28",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-03T06:50:00",
+    "date_maj": "2026-12-03T07:01:13",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.91184,
+     46.51295
     ]
    }
   }
