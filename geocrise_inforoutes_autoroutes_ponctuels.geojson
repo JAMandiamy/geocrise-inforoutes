@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T04:20:00",
- "date_maj": "2026-12-03T04:32:02",
+ "date_publication": "2026-12-03T04:35:00",
+ "date_maj": "2026-12-03T04:46:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T04:20:00",
-    "date_maj": "2026-12-03T04:32:02",
+    "date_publication": "2026-12-03T04:35:00",
+    "date_maj": "2026-12-03T04:46:40",
     "precision": "commune"
    },
    "geometry": {
@@ -48,61 +48,27 @@
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "333+150",
-    "pr_fin": "333+400",
-    "longueur_km": 0.3,
-    "commune": "Saint-Rémy",
+    "pr_debut": "350",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sennecey-le-Grand",
     "commune_fin": "",
     "heure_evt": "2026-12-03T04:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 4h00, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, toutes les voies, au PR 350, à Sennecey-le-Grand ; À 3h59, Obstacle - Événement signalé, au PR 356, à Tournus ; À 3h50, Obstacle - Événement signalé, au PR 345, à Beaumont-sur-Grosne ; À 4h13, Obstacle, A6, de Paris vers Lyon (sens nord-sud), entre les PR 333+150 et 333+400 (sur 0,3 km), à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2efdc839bbf3",
+    "texte": "À 4h00, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, au PR 350, à Sennecey-le-Grand ; À 3h59, Obstacle - Événement signalé, au PR 356, à Tournus ; À 3h50, Obstacle - Événement signalé, au PR 345, à Beaumont-sur-Grosne ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "261a83808271",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T04:20:00",
-    "date_maj": "2026-12-03T04:32:02",
+    "date_publication": "2026-12-03T04:35:00",
+    "date_maj": "2026-12-03T04:46:40",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.82616,
-     46.75889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "362+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Le Villars",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 362+700, à Le Villars ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2d93bb6fd4c3",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-03T04:20:00",
-    "date_maj": "2026-12-03T04:32:02",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.9205,
-     46.5302
+     4.89148,
+     46.63728
     ]
    }
   }
