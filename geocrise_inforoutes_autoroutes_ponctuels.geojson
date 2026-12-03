@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-03T05:20:00",
- "date_maj": "2026-12-03T05:45:36",
+ "date_publication": "2026-12-03T05:50:00",
+ "date_maj": "2026-12-03T06:01:06",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T05:20:00",
-    "date_maj": "2026-12-03T05:45:36",
+    "date_publication": "2026-12-03T05:50:00",
+    "date_maj": "2026-12-03T06:01:06",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "282+200",
+    "pr_fin": "282+350",
+    "longueur_km": 0.2,
+    "commune": "Thorey-sur-Ouche",
+    "commune_fin": "",
+    "heure_evt": "2026-12-03T05:41:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 5h41, Véhicule arrêté - PL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 282+300, à Thorey-sur-Ouche, Sur voie véhicules lents, sur bande d'arrêt d'urgence ; À 5h43, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 282+200 et 282+350 (sur 0,2 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4fd4c55e81bc",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-03T05:50:00",
+    "date_maj": "2026-12-03T06:01:06",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.69167,
+     47.14811
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "f40952f7af1a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-03T05:20:00",
-    "date_maj": "2026-12-03T05:45:36",
+    "date_publication": "2026-12-03T05:50:00",
+    "date_maj": "2026-12-03T06:01:06",
     "precision": "commune"
    },
    "geometry": {
