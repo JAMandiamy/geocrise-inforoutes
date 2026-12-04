@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T02:05:00",
- "date_maj": "2026-12-04T02:15:47",
+ "date_publication": "2026-12-04T02:20:00",
+ "date_maj": "2026-12-04T02:30:50",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T02:05:00",
-    "date_maj": "2026-12-04T02:15:47",
+    "date_publication": "2026-12-04T02:20:00",
+    "date_maj": "2026-12-04T02:30:50",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "311+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Merceuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d481047e1205",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-04T02:20:00",
+    "date_maj": "2026-12-04T02:30:50",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86142,
+     46.95491
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "338ec9bb5486",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-04T02:05:00",
-    "date_maj": "2026-12-04T02:15:47",
+    "date_publication": "2026-12-04T02:20:00",
+    "date_maj": "2026-12-04T02:30:50",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "674835e34bd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T02:05:00",
-    "date_maj": "2026-12-04T02:15:47",
+    "date_publication": "2026-12-04T02:20:00",
+    "date_maj": "2026-12-04T02:30:50",
     "precision": "commune"
    },
    "geometry": {
