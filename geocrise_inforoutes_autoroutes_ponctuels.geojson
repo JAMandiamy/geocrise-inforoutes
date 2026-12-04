@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T13:35:00",
- "date_maj": "2026-12-04T13:45:37",
+ "date_publication": "2026-12-04T13:50:00",
+ "date_maj": "2026-12-04T14:01:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T13:35:00",
-    "date_maj": "2026-12-04T13:45:37",
+    "date_publication": "2026-12-04T13:50:00",
+    "date_maj": "2026-12-04T14:01:29",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "16",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Boncourt-le-Bois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 16, à Boncourt-le-Bois, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "30ce861879a9",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-04T13:50:00",
+    "date_maj": "2026-12-04T14:01:29",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.99633,
+     47.13882
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "eb29038863a6",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-04T13:35:00",
-    "date_maj": "2026-12-04T13:45:37",
+    "date_publication": "2026-12-04T13:50:00",
+    "date_maj": "2026-12-04T14:01:29",
     "precision": "commune"
    },
    "geometry": {
