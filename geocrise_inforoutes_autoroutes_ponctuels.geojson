@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T16:20:00",
- "date_maj": "2026-12-04T16:31:02",
+ "date_publication": "2026-12-04T16:35:00",
+ "date_maj": "2026-12-04T16:45:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T16:20:00",
-    "date_maj": "2026-12-04T16:31:02",
+    "date_publication": "2026-12-04T16:35:00",
+    "date_maj": "2026-12-04T16:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, avec PL, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b8af209492ba",
+    "texte": "Accident, 1 VL, avec PL, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "694b37cc3666",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T16:20:00",
-    "date_maj": "2026-12-04T16:31:02",
+    "date_publication": "2026-12-04T16:35:00",
+    "date_maj": "2026-12-04T16:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -80,63 +80,29 @@
     "groupe": "1 - Accidents et obstacles",
     "signale": "oui",
     "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "342+900",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "331",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Ambreuil",
+    "commune": "Châtenoy-le-Royal",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 342+900, à Saint-Ambreuil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4d03f2cb2e51",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 331, à Châtenoy-le-Royal ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7864df205715",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-04T16:20:00",
-    "date_maj": "2026-12-04T16:31:02",
+    "date_publication": "2026-12-04T16:35:00",
+    "date_maj": "2026-12-04T16:45:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.81486,
-     46.67905
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "392",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 392, à Mâcon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ea2946a835b1",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-04T16:20:00",
-    "date_maj": "2026-12-04T16:31:02",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83514,
-     46.36224
+     4.81066,
+     46.78994
     ]
    }
   },
@@ -162,8 +128,8 @@
     "evt_id": "54934a456b7a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T16:20:00",
-    "date_maj": "2026-12-04T16:31:02",
+    "date_publication": "2026-12-04T16:35:00",
+    "date_maj": "2026-12-04T16:45:41",
     "precision": "commune"
    },
    "geometry": {
