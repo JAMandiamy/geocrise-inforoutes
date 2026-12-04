@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T15:20:00",
- "date_maj": "2026-12-04T15:30:57",
+ "date_publication": "2026-12-04T15:35:00",
+ "date_maj": "2026-12-04T15:45:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T15:20:00",
-    "date_maj": "2026-12-04T15:30:57",
+    "date_publication": "2026-12-04T15:35:00",
+    "date_maj": "2026-12-04T15:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -48,20 +48,20 @@
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "190+800",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "190+600",
+    "pr_fin": "190+900",
+    "longueur_km": 0.3,
     "commune": "Nitry",
     "commune_fin": "",
-    "heure_evt": "2026-12-04T15:18:00",
+    "heure_evt": "2026-12-04T15:29:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 15h18, Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 190+800, à Nitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a0a5c5fb04eb",
+    "texte": "À 15h29, Accident, 1 PL, 1 VL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 190+800, à Nitry, Sur voie de gauche ; À 15h21, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 190+600 et 190+900 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e2456a46c9c2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T15:20:00",
-    "date_maj": "2026-12-04T15:30:57",
+    "date_publication": "2026-12-04T15:35:00",
+    "date_maj": "2026-12-04T15:45:45",
     "precision": "commune"
    },
    "geometry": {
