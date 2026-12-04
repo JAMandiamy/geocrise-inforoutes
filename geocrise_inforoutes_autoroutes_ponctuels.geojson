@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T16:05:00",
- "date_maj": "2026-12-04T16:15:41",
+ "date_publication": "2026-12-04T16:20:00",
+ "date_maj": "2026-12-04T16:31:02",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T16:05:00",
-    "date_maj": "2026-12-04T16:15:41",
+    "date_publication": "2026-12-04T16:20:00",
+    "date_maj": "2026-12-04T16:31:02",
     "precision": "commune"
    },
    "geometry": {
@@ -46,6 +46,108 @@
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "311+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Merceuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, avec PL, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b8af209492ba",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-04T16:20:00",
+    "date_maj": "2026-12-04T16:31:02",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86142,
+     46.95491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "342+900",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Ambreuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 342+900, à Saint-Ambreuil ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4d03f2cb2e51",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-04T16:20:00",
+    "date_maj": "2026-12-04T16:31:02",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.81486,
+     46.67905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "392",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Mâcon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 392, à Mâcon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ea2946a835b1",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-04T16:20:00",
+    "date_maj": "2026-12-04T16:31:02",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83514,
+     46.36224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
     "pr_debut": "190+600",
@@ -53,15 +155,15 @@
     "longueur_km": 0.3,
     "commune": "Nitry",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-04T16:14:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 190+800, à Nitry, Sur voie de gauche ; À 15h21, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 190+600 et 190+900 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3294ed370f30",
+    "texte": "À 16h14, Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 190+800, à Nitry, Sur voie de gauche ; À 15h21, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 190+600 et 190+900 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "54934a456b7a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T16:05:00",
-    "date_maj": "2026-12-04T16:15:41",
+    "date_publication": "2026-12-04T16:20:00",
+    "date_maj": "2026-12-04T16:31:02",
     "precision": "commune"
    },
    "geometry": {
