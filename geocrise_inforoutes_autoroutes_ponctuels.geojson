@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T14:20:00",
- "date_maj": "2026-12-04T14:31:02",
+ "date_publication": "2026-12-04T14:35:00",
+ "date_maj": "2026-12-04T14:45:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T14:20:00",
-    "date_maj": "2026-12-04T14:31:02",
+    "date_publication": "2026-12-04T14:35:00",
+    "date_maj": "2026-12-04T14:45:37",
     "precision": "commune"
    },
    "geometry": {
@@ -48,7 +48,7 @@
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "229+700",
+    "pr_debut": "230",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Vic-de-Chassenay",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 229+700, à Vic-de-Chassenay, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d45b9c69a8fa",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 230, à Vic-de-Chassenay, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c2be4a1ca03a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T14:20:00",
-    "date_maj": "2026-12-04T14:31:02",
+    "date_publication": "2026-12-04T14:35:00",
+    "date_maj": "2026-12-04T14:45:37",
     "precision": "commune"
    },
    "geometry": {
@@ -75,34 +75,68 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "importance": 2,
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
-    "sens": "ouest-est",
+    "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "120+699",
+    "pr_debut": "358",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Cudot",
+    "commune": "Tournus",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens ouest-est), au PR 120+699, à Cudot, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b4441da896eb",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T14:20:00",
-    "date_maj": "2026-12-04T14:31:02",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 358, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "154366bd5c5f",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-04T14:35:00",
+    "date_maj": "2026-12-04T14:45:37",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.16747,
-     47.98066
+     4.89504,
+     46.56883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "191+30",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Nitry",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 PL, A6 (deux sens), Impact : voies neutralisées, 1 voie concernée, au PR 191+30, à Nitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "39a59d735bfb",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-04T14:35:00",
+    "date_maj": "2026-12-04T14:45:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.8787,
+     47.67598
     ]
    }
   }
