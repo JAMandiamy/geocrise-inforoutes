@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-04T18:05:00",
- "date_maj": "2026-12-04T18:15:55",
- "features": []
+ "date_publication": "2026-12-04T18:20:00",
+ "date_maj": "2026-12-04T18:31:20",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "9",
+    "pr_fin": "7",
+    "longueur_km": 2.0,
+    "commune": "Magny-sur-Tille",
+    "commune_fin": "Fauverney",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), entre les PR 9 et 7 (sur 2,0 km), de Magny-sur-Tille à Fauverney, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "383abbaf85d0",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-04T18:20:00",
+    "date_maj": "2026-12-04T18:31:20",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      5.17198,
+      47.27442
+     ],
+     [
+      5.14636,
+      47.26316
+     ]
+    ]
+   }
+  }
+ ]
 }
