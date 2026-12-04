@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T13:50:00",
- "date_maj": "2026-12-04T14:01:29",
+ "date_publication": "2026-12-04T14:05:00",
+ "date_maj": "2026-12-04T14:15:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T13:50:00",
-    "date_maj": "2026-12-04T14:01:29",
+    "date_publication": "2026-12-04T14:05:00",
+    "date_maj": "2026-12-04T14:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -45,64 +45,64 @@
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A31",
+    "route": "A6",
     "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "16",
+    "direction": "Lyon → Paris",
+    "pr_debut": "229+700",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Boncourt-le-Bois",
+    "commune": "Vic-de-Chassenay",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 16, à Boncourt-le-Bois, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "30ce861879a9",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 229+700, à Vic-de-Chassenay, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d45b9c69a8fa",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T13:50:00",
-    "date_maj": "2026-12-04T14:01:29",
+    "date_publication": "2026-12-04T14:05:00",
+    "date_maj": "2026-12-04T14:15:35",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.99633,
-     47.13882
+     4.2663,
+     47.47243
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "importance": 2,
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "111",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "173+200",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Le Miroir",
+    "commune": "Saint-Cyr-les-Colons",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 111, à Le Miroir, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "eb29038863a6",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-04T13:50:00",
-    "date_maj": "2026-12-04T14:01:29",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, toutes les voies, au PR 173+200, à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "05fb70a3473a",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-04T14:05:00",
+    "date_maj": "2026-12-04T14:15:35",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.3331,
-     46.5481
+     3.7738,
+     47.72967
     ]
    }
   }
