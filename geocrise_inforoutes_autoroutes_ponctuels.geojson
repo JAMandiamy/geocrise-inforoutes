@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T22:35:00",
- "date_maj": "2026-12-04T22:45:36",
+ "date_publication": "2026-12-04T22:50:00",
+ "date_maj": "2026-12-04T23:01:12",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T22:35:00",
-    "date_maj": "2026-12-04T22:45:36",
+    "date_publication": "2026-12-04T22:50:00",
+    "date_maj": "2026-12-04T23:01:12",
     "precision": "commune"
    },
    "geometry": {
@@ -42,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A77",
+    "signale": "non",
+    "route": "A6",
     "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "85",
+    "direction": "Paris → Lyon",
+    "pr_debut": "338",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Neuvy-sur-Loire",
+    "commune": "Sevrey",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL - Événement signalé, A77, de Paris vers Nevers (sens nord-sud), au PR 85, à Neuvy-sur-Loire, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d9537c813cdc",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-04T22:35:00",
-    "date_maj": "2026-12-04T22:45:36",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 338, à Sevrey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3bcb7e42de17",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-04T22:50:00",
+    "date_maj": "2026-12-04T23:01:12",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     2.88663,
-     47.52914
+     4.83164,
+     46.73669
     ]
    }
   }
