@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T11:50:00",
- "date_maj": "2026-12-04T12:01:26",
+ "date_publication": "2026-12-04T12:05:00",
+ "date_maj": "2026-12-04T12:15:38",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "70+50",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Til-Châtel",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 70+50, à Til-Châtel, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "86515927a4d2",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T11:50:00",
-    "date_maj": "2026-12-04T12:01:26",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.19545,
-     47.5234
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T11:50:00",
-    "date_maj": "2026-12-04T12:01:26",
+    "date_publication": "2026-12-04T12:05:00",
+    "date_maj": "2026-12-04T12:15:38",
     "precision": "commune"
    },
    "geometry": {
