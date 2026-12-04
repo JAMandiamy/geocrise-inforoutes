@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-04T10:35:00",
- "date_maj": "2026-12-04T10:45:57",
+ "date_publication": "2026-12-04T10:50:00",
+ "date_maj": "2026-12-04T11:01:11",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-04T10:35:00",
-    "date_maj": "2026-12-04T10:45:57",
+    "date_publication": "2026-12-04T10:50:00",
+    "date_maj": "2026-12-04T11:01:11",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A5",
-    "sens": "ouest-est",
-    "direction": "Paris → Dijon",
-    "pr_debut": "49",
-    "pr_fin": "49+550",
-    "longueur_km": 0.6,
-    "commune": "Vinneuf",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A5, de Paris vers Dijon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, entre les PR 49 et 49+550 (sur 0,6 km), à Vinneuf, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b337e3478132",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-04T10:35:00",
-    "date_maj": "2026-12-04T10:45:57",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.13118,
-     48.35314
     ]
    }
   }
