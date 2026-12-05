@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T08:35:00",
- "date_maj": "2026-12-05T08:45:35",
+ "date_publication": "2026-12-05T08:50:00",
+ "date_maj": "2026-12-05T09:01:05",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "12",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Genlis",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 12, à Genlis ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2fd38a753872",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T08:35:00",
-    "date_maj": "2026-12-05T08:45:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.22033,
-     47.24075
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T08:35:00",
-    "date_maj": "2026-12-05T08:45:35",
+    "date_publication": "2026-12-05T08:50:00",
+    "date_maj": "2026-12-05T09:01:05",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "47+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Arc-sur-Tille",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 47+500, à Arc-sur-Tille, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c4af6b9ed11d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T08:35:00",
-    "date_maj": "2026-12-05T08:45:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.20203,
-     47.33945
     ]
    }
   },
@@ -128,8 +60,8 @@
     "evt_id": "57c0147d2b1b",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-05T08:35:00",
-    "date_maj": "2026-12-05T08:45:35",
+    "date_publication": "2026-12-05T08:50:00",
+    "date_maj": "2026-12-05T09:01:05",
     "precision": "commune"
    },
    "geometry": {
