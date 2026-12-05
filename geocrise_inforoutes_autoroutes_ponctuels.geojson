@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T20:50:00",
- "date_maj": "2026-12-05T21:01:02",
+ "date_publication": "2026-12-05T21:05:00",
+ "date_maj": "2026-12-05T21:15:38",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "6+24",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Crimolois",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A39 (deux sens), au PR 6+24, à Crimolois ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "6aa6cd62806d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T20:50:00",
-    "date_maj": "2026-12-05T21:01:02",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.12376,
-     47.26877
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T20:50:00",
-    "date_maj": "2026-12-05T21:01:02",
+    "date_publication": "2026-12-05T21:05:00",
+    "date_maj": "2026-12-05T21:15:38",
     "precision": "commune"
    },
    "geometry": {
