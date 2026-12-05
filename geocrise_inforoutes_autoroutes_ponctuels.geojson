@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T15:35:00",
- "date_maj": "2026-12-05T15:45:34",
+ "date_publication": "2026-12-05T15:50:00",
+ "date_maj": "2026-12-05T16:01:09",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T15:35:00",
-    "date_maj": "2026-12-05T15:45:34",
+    "date_publication": "2026-12-05T15:50:00",
+    "date_maj": "2026-12-05T16:01:09",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,74 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "153",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Appoigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 153, à Appoigny, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "231bdeb58ba9",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-05T15:50:00",
+    "date_maj": "2026-12-05T16:01:09",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.52221,
+     47.86718
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "127+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sépeaux",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens est-ouest), au PR 127+500, à Sépeaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f41113dd78a6",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-05T15:50:00",
+    "date_maj": "2026-12-05T16:01:09",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.2402,
+     47.9346
     ]
    }
   }
