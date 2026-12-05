@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T10:50:00",
- "date_maj": "2026-12-05T11:01:06",
+ "date_publication": "2026-12-05T11:05:00",
+ "date_maj": "2026-12-05T11:15:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T10:50:00",
-    "date_maj": "2026-12-05T11:01:06",
+    "date_publication": "2026-12-05T11:05:00",
+    "date_maj": "2026-12-05T11:15:39",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "341+300",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Ambreuil",
-    "commune_fin": "",
-    "heure_evt": "2026-12-05T03:34:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 3h34, Accident, 1 PL, A6, de Paris vers Lyon (sens nord-sud), au PR 341+300, à Saint-Ambreuil, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; À 3h49, Route fermée, applicable à tous les véhicules, au PR 341+100, à Varennes-le-Grand, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "57c0147d2b1b",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-05T10:50:00",
-    "date_maj": "2026-12-05T11:01:06",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.81486,
-     46.67905
     ]
    }
   }
