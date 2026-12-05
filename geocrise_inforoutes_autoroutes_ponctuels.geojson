@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T22:05:00",
- "date_maj": "2026-12-05T22:15:50",
+ "date_publication": "2026-12-05T22:20:00",
+ "date_maj": "2026-12-05T22:22:34",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T22:05:00",
-    "date_maj": "2026-12-05T22:15:50",
+    "date_publication": "2026-12-05T22:20:00",
+    "date_maj": "2026-12-05T22:22:34",
     "precision": "commune"
    },
    "geometry": {
@@ -41,10 +41,10 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 291+300, à Savigny-lès-Beaune, Sur voie véhicules lents ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1ba1fb9dfb93",
+    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 291+300, à Savigny-lès-Beaune, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "501b79932eb9",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T22:05:00",
-    "date_maj": "2026-12-05T22:15:50",
+    "date_publication": "2026-12-05T22:20:00",
+    "date_maj": "2026-12-05T22:22:34",
     "precision": "commune"
    },
    "geometry": {
