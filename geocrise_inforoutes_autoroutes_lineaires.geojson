@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-05T00:05:00",
- "date_maj": "2026-12-05T00:45:35",
- "features": []
+ "date_publication": "2026-12-05T00:50:00",
+ "date_maj": "2026-12-05T01:01:19",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Produit sur chaussée(Route rendue glissante)",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "110",
+    "pr_fin": "122",
+    "longueur_km": 12.0,
+    "commune": "Savigny-sur-Clairis",
+    "commune_fin": "Cudot",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Produit sur chaussée(Route rendue glissante) - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, entre les PR 110 et 122 (sur 12,0 km), de Savigny-sur-Clairis à Cudot ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "70be2b31f8ba",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-05T00:50:00",
+    "date_maj": "2026-12-05T01:01:19",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      3.0804,
+      48.07721
+     ],
+     [
+      3.16747,
+      47.98066
+     ]
+    ]
+   }
+  }
+ ]
 }
