@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-05T01:50:00",
- "date_maj": "2026-12-05T02:15:39",
+ "date_publication": "2026-12-05T02:20:00",
+ "date_maj": "2026-12-05T02:30:53",
  "features": [
   {
    "type": "Feature",
@@ -19,15 +19,15 @@
     "longueur_km": 0.3,
     "commune": "Cudot",
     "commune_fin": "Précy-sur-Vrin",
-    "heure_evt": "",
+    "heure_evt": "2026-12-05T02:13:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Produit sur chaussée(Route rendue glissante), A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, entre les PR 122+300 et 122+600 (sur 0,3 km), de Cudot à Précy-sur-Vrin ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "44f9dbcb8b8d",
+    "texte": "À 2h13, Produit sur chaussée(Route rendue glissante), A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 122+300 et 122+600 (sur 0,3 km), de Cudot à Précy-sur-Vrin ; À 2h19, Accident, entre les PR 122+300 et 122+600 (sur 0,3 km) ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ce76c21ccd35",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-05T01:50:00",
-    "date_maj": "2026-12-05T02:15:39",
+    "date_publication": "2026-12-05T02:20:00",
+    "date_maj": "2026-12-05T02:30:53",
     "precision": "communes (début → fin)"
    },
    "geometry": {
