@@ -1,15 +1,15 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-05T15:05:00",
- "date_maj": "2026-12-05T15:15:43",
+ "date_publication": "2026-12-05T15:20:00",
+ "date_maj": "2026-12-05T15:30:54",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A31",
     "sens": "nord-sud",
@@ -19,15 +19,15 @@
     "longueur_km": 0.8,
     "commune": "Bressey-sur-Tille",
     "commune_fin": "Magny-sur-Tille",
-    "heure_evt": "2026-12-05T14:11:00",
+    "heure_evt": "2026-12-05T14:28:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h11, Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 42+350, à Magny-sur-Tille, Sur bande d'arrêt d'urgence ; À 14h23, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 43 et 42+200 (sur 0,8 km), de Bressey-sur-Tille à Magny-sur-Tille, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e7cb11a6c5d4",
+    "texte": "À 14h28, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 43 et 42+200 (sur 0,8 km), de Bressey-sur-Tille à Magny-sur-Tille, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a8ba20bfc2d0",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T15:05:00",
-    "date_maj": "2026-12-05T15:15:43",
+    "date_publication": "2026-12-05T15:20:00",
+    "date_maj": "2026-12-05T15:30:54",
     "precision": "communes (début → fin)"
    },
    "geometry": {
