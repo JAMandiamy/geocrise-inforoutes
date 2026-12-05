@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-05T01:05:00",
- "date_maj": "2026-12-05T01:15:36",
+ "date_publication": "2026-12-05T01:20:00",
+ "date_maj": "2026-12-05T01:30:54",
  "features": [
   {
    "type": "Feature",
@@ -10,36 +10,36 @@
     "importance": 2,
     "type_evt": "Produit sur chaussée(Route rendue glissante)",
     "groupe": "2 - Météo et environnement",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "110",
-    "pr_fin": "122",
-    "longueur_km": 12.0,
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "Cudot",
+    "pr_debut": "122+300",
+    "pr_fin": "122+600",
+    "longueur_km": 0.3,
+    "commune": "Cudot",
+    "commune_fin": "Précy-sur-Vrin",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Produit sur chaussée(Route rendue glissante) - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, entre les PR 110 et 122 (sur 12,0 km), de Savigny-sur-Clairis à Cudot ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "70be2b31f8ba",
+    "texte": "Produit sur chaussée(Route rendue glissante), A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, entre les PR 122+300 et 122+600 (sur 0,3 km), de Cudot à Précy-sur-Vrin ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "44f9dbcb8b8d",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-05T01:05:00",
-    "date_maj": "2026-12-05T01:15:36",
+    "date_publication": "2026-12-05T01:20:00",
+    "date_maj": "2026-12-05T01:30:54",
     "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      3.0804,
-      48.07721
-     ],
-     [
       3.16747,
       47.98066
+     ],
+     [
+      3.23369,
+      47.97565
      ]
     ]
    }
