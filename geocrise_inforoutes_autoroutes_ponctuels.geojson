@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-05T13:05:00",
- "date_maj": "2026-12-05T13:15:35",
+ "date_publication": "2026-12-05T13:20:00",
+ "date_maj": "2026-12-05T13:30:52",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "195+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chamblanc",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Route fermée, applicable à tous les véhicules, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 195+100, à Chamblanc, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b96d0d8aba82",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T13:05:00",
-    "date_maj": "2026-12-05T13:15:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.16414,
-     47.0223
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-05T13:05:00",
-    "date_maj": "2026-12-05T13:15:35",
+    "date_publication": "2026-12-05T13:20:00",
+    "date_maj": "2026-12-05T13:30:52",
     "precision": "commune"
    },
    "geometry": {
