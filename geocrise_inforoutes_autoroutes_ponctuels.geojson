@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T13:20:00",
- "date_maj": "2026-12-06T13:30:55",
+ "date_publication": "2026-12-06T13:35:00",
+ "date_maj": "2026-12-06T13:45:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T13:20:00",
-    "date_maj": "2026-12-06T13:30:55",
+    "date_publication": "2026-12-06T13:35:00",
+    "date_maj": "2026-12-06T13:45:40",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "10",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Corgoloin",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 10, à Corgoloin, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e827b4e5af36",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T13:20:00",
-    "date_maj": "2026-12-06T13:30:55",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.93205,
-     47.08151
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "333",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Rémy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 333, à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0befdaa8ac66",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-06T13:20:00",
-    "date_maj": "2026-12-06T13:30:55",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.82616,
-     46.75889
     ]
    }
   }
