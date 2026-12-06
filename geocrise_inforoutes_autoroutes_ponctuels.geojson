@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T00:20:00",
- "date_maj": "2026-12-07T00:30:46",
+ "date_publication": "2026-12-07T00:35:00",
+ "date_maj": "2026-12-07T00:45:54",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T00:20:00",
-    "date_maj": "2026-12-07T00:30:46",
+    "date_publication": "2026-12-07T00:35:00",
+    "date_maj": "2026-12-07T00:45:54",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "282+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Thorey-sur-Ouche",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 282+800, à Thorey-sur-Ouche, Sur voie véhicules lents ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "de07a97fb22c",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T00:20:00",
-    "date_maj": "2026-12-07T00:30:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.69167,
-     47.14811
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "9fb348cb22f2",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T00:20:00",
-    "date_maj": "2026-12-07T00:30:46",
+    "date_publication": "2026-12-07T00:35:00",
+    "date_maj": "2026-12-07T00:45:54",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +69,40 @@
     "coordinates": [
      4.2663,
      47.47243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "282+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thorey-sur-Ouche",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 282+800, à Thorey-sur-Ouche, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "83aef5d6a30a",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-07T00:35:00",
+    "date_maj": "2026-12-07T00:45:54",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.69167,
+     47.14811
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "c66c21d58d8b",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-07T00:20:00",
-    "date_maj": "2026-12-07T00:30:46",
+    "date_publication": "2026-12-07T00:35:00",
+    "date_maj": "2026-12-07T00:45:54",
     "precision": "commune"
    },
    "geometry": {
