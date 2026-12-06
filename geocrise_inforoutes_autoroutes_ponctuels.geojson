@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T21:20:00",
- "date_maj": "2026-12-06T21:30:47",
+ "date_publication": "2026-12-06T21:35:00",
+ "date_maj": "2026-12-06T21:45:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T21:20:00",
-    "date_maj": "2026-12-06T21:30:47",
+    "date_publication": "2026-12-06T21:35:00",
+    "date_maj": "2026-12-06T21:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "5bc16a33f6ae",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-06T21:20:00",
-    "date_maj": "2026-12-06T21:30:47",
+    "date_publication": "2026-12-06T21:35:00",
+    "date_maj": "2026-12-06T21:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -76,33 +76,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Obstacle",
+    "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "124",
+    "pr_debut": "128",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Précy-sur-Vrin",
+    "commune": "Sépeaux",
     "commune_fin": "",
-    "heure_evt": "2026-12-06T20:39:00",
+    "heure_evt": "2026-12-06T21:20:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 20h39, Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 124, à Précy-sur-Vrin ; À 21h10, Accident, 1 VL, au PR 128, à Sépeaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ea080588162f",
+    "texte": "À 21h20, Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 128, à Sépeaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3bb18fa4e7f8",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-06T21:20:00",
-    "date_maj": "2026-12-06T21:30:47",
+    "date_publication": "2026-12-06T21:35:00",
+    "date_maj": "2026-12-06T21:45:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.23369,
-     47.97565
+     3.2402,
+     47.9346
     ]
    }
   }
