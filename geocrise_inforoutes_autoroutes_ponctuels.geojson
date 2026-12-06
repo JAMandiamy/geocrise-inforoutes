@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T10:20:00",
- "date_maj": "2026-12-06T10:30:51",
+ "date_publication": "2026-12-06T10:35:00",
+ "date_maj": "2026-12-06T10:45:36",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "40",
+    "pr_fin": "24",
+    "longueur_km": 16.0,
+    "commune": "Choisey",
+    "commune_fin": "Champdôtre",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 40 et 24 (sur 16,0 km), entre les départements 39 (Jura) et 21 (Côte-d'Or), de Choisey à Champdôtre ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "03af85480ad3",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-06T10:35:00",
+    "date_maj": "2026-12-06T10:45:36",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.30826,
+     47.18458
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T10:20:00",
-    "date_maj": "2026-12-06T10:30:51",
+    "date_publication": "2026-12-06T10:35:00",
+    "date_maj": "2026-12-06T10:45:36",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
-    "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "92+430",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "La Celle-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A77, de Paris vers Nevers (sens nord-sud), au PR 92+430, à La Celle-sur-Loire, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "fc018f0d2c66",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-06T10:20:00",
-    "date_maj": "2026-12-06T10:30:51",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.9403,
-     47.4835
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "ef4cdf62443e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-06T10:20:00",
-    "date_maj": "2026-12-06T10:30:51",
+    "date_publication": "2026-12-06T10:35:00",
+    "date_maj": "2026-12-06T10:45:36",
     "precision": "commune"
    },
    "geometry": {
