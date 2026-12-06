@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T18:35:00",
- "date_maj": "2026-12-06T18:45:34",
+ "date_publication": "2026-12-06T18:50:00",
+ "date_maj": "2026-12-06T19:01:08",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T18:35:00",
-    "date_maj": "2026-12-06T18:45:34",
+    "date_publication": "2026-12-06T18:50:00",
+    "date_maj": "2026-12-06T19:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 290, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "925d73d43761",
+    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 290, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "714a3422cc4b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T18:35:00",
-    "date_maj": "2026-12-06T18:45:34",
+    "date_publication": "2026-12-06T18:50:00",
+    "date_maj": "2026-12-06T19:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "169a5a356fd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-06T18:35:00",
-    "date_maj": "2026-12-06T18:45:34",
+    "date_publication": "2026-12-06T18:50:00",
+    "date_maj": "2026-12-06T19:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -109,27 +109,27 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A6",
+    "route": "A19",
     "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "112+310",
+    "direction": "Orléans (A10) → Sens (A5)",
+    "pr_debut": "30",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Piffonds",
     "commune_fin": "",
     "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
+    "origine": "SCA Cofiroute",
     "concession": "oui",
-    "texte": "Accident, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 112+310, à Piffonds, situé sur bretelle de l'échangeur, Hors voie de circulation, sur accotement, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2552609240e6",
+    "texte": "Véhicule arrêté - VL, A19, de Orléans (A10) vers Sens (A5) (sens ouest-est), au PR 30, à Piffonds, Sur bande d'arrêt d'urgence ; [Origine : SCA Cofiroute]",
+    "evt_id": "30dd21a0f0ad",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-06T18:35:00",
-    "date_maj": "2026-12-06T18:45:34",
+    "date_publication": "2026-12-06T18:50:00",
+    "date_maj": "2026-12-06T19:01:08",
     "precision": "commune"
    },
    "geometry": {
