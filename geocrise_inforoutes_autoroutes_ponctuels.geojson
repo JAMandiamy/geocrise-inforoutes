@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T10:05:00",
- "date_maj": "2026-12-06T10:15:41",
+ "date_publication": "2026-12-06T10:20:00",
+ "date_maj": "2026-12-06T10:30:51",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T10:05:00",
-    "date_maj": "2026-12-06T10:15:41",
+    "date_publication": "2026-12-06T10:20:00",
+    "date_maj": "2026-12-06T10:30:51",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "fc018f0d2c66",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-06T10:05:00",
-    "date_maj": "2026-12-06T10:15:41",
+    "date_publication": "2026-12-06T10:20:00",
+    "date_maj": "2026-12-06T10:30:51",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      2.9403,
      47.4835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "209+807",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sauvigny-le-Bois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens ouest-est), au PR 209+807, à Sauvigny-le-Bois, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ef4cdf62443e",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-06T10:20:00",
+    "date_maj": "2026-12-06T10:30:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.96242,
+     47.5131
     ]
    }
   }
