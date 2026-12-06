@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T22:35:00",
- "date_maj": "2026-12-06T22:45:36",
+ "date_publication": "2026-12-06T22:50:00",
+ "date_maj": "2026-12-06T23:00:58",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule à contre-sens",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "195",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chamblanc",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule à contre-sens - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), au PR 195, à Chamblanc ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e8aa6e4d746e",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T22:35:00",
-    "date_maj": "2026-12-06T22:45:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.16414,
-     47.0223
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T22:35:00",
-    "date_maj": "2026-12-06T22:45:36",
+    "date_publication": "2026-12-06T22:50:00",
+    "date_maj": "2026-12-06T23:00:58",
     "precision": "commune"
    },
    "geometry": {
