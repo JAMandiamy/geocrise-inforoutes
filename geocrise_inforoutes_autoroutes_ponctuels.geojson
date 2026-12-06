@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-06T21:50:00",
- "date_maj": "2026-12-06T22:15:34",
+ "date_publication": "2026-12-06T22:20:00",
+ "date_maj": "2026-12-06T22:30:47",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "est-ouest",
+    "direction": "Mulhouse → Beaune",
+    "pr_debut": "195",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chamblanc",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule à contre-sens - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), au PR 195, à Chamblanc ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e8aa6e4d746e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-06T22:20:00",
+    "date_maj": "2026-12-06T22:30:47",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.16414,
+     47.0223
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-06T21:50:00",
-    "date_maj": "2026-12-06T22:15:34",
+    "date_publication": "2026-12-06T22:20:00",
+    "date_maj": "2026-12-06T22:30:47",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "403",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Symphorien-d'Ancelles",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 403, à Saint-Symphorien-d'Ancelles, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5bc16a33f6ae",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-06T21:50:00",
-    "date_maj": "2026-12-06T22:15:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.76985,
-     46.19241
     ]
    }
   }
