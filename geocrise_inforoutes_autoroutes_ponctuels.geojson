@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T23:05:00",
- "date_maj": "2026-12-07T23:15:39",
+ "date_publication": "2026-12-07T23:20:00",
+ "date_maj": "2026-12-07T23:30:49",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T23:05:00",
-    "date_maj": "2026-12-07T23:15:39",
+    "date_publication": "2026-12-07T23:20:00",
+    "date_maj": "2026-12-07T23:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +53,15 @@
     "longueur_km": "",
     "commune": "Quincey",
     "commune_fin": "",
-    "heure_evt": "2026-12-07T22:44:00",
+    "heure_evt": "2026-12-07T22:45:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 22h44, Véhicule arrêté, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 12+900, à Quincey, Sur bande d'arrêt d'urgence ; À 22h45, Obstacle, au PR 13+500 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ab6aa44a4e30",
+    "texte": "À 22h45, Véhicule arrêté, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 12+900, à Quincey, Sur bande d'arrêt d'urgence ; À 23h07, Obstacle, au PR 13+500 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e8c37831dd62",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T23:05:00",
-    "date_maj": "2026-12-07T23:15:39",
+    "date_publication": "2026-12-07T23:20:00",
+    "date_maj": "2026-12-07T23:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.97262,
      47.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A77",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "113+965",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Pouilly-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A77 (deux sens), au PR 113+965, à Pouilly-sur-Loire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5093b600f41f",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-07T23:05:00",
-    "date_maj": "2026-12-07T23:15:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.98989,
-     47.28065
     ]
    }
   }
