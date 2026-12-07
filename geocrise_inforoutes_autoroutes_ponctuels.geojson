@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T18:20:00",
- "date_maj": "2026-12-07T18:30:48",
+ "date_publication": "2026-12-07T18:35:00",
+ "date_maj": "2026-12-07T18:45:47",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T18:20:00",
-    "date_maj": "2026-12-07T18:30:48",
+    "date_publication": "2026-12-07T18:35:00",
+    "date_maj": "2026-12-07T18:45:47",
     "precision": "commune"
    },
    "geometry": {
@@ -44,31 +44,31 @@
     "importance": 2,
     "type_evt": "Animal errant",
     "groupe": "2 - Météo et environnement",
-    "signale": "oui",
+    "signale": "non",
     "route": "A39",
     "sens": "deux sens",
     "direction": "",
-    "pr_debut": "109+345",
+    "pr_debut": "108+662",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Le Miroir",
+    "commune": "Frontenaud",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A39 (deux sens), au PR 109+345, à Le Miroir ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3e78798e291a",
+    "texte": "Animal errant, A39 (deux sens), au PR 108+662, à Frontenaud ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6d1351d79046",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-07T18:20:00",
-    "date_maj": "2026-12-07T18:30:48",
+    "date_publication": "2026-12-07T18:35:00",
+    "date_maj": "2026-12-07T18:45:47",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.3331,
-     46.5481
+     5.29817,
+     46.55071
     ]
    }
   }
