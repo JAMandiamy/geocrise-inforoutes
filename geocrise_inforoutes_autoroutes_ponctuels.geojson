@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T13:50:00",
- "date_maj": "2026-12-07T14:01:15",
+ "date_publication": "2026-12-07T14:05:00",
+ "date_maj": "2026-12-07T14:15:51",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A36",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "174+817",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "2026-12-07T13:47:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 13h47, Accident, 1 PL, A36 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 174+817, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0c22d1db5422",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-07T14:05:00",
+    "date_maj": "2026-12-07T14:15:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T13:50:00",
-    "date_maj": "2026-12-07T14:01:15",
+    "date_publication": "2026-12-07T14:05:00",
+    "date_maj": "2026-12-07T14:15:51",
     "precision": "commune"
    },
    "geometry": {
