@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T13:35:00",
- "date_maj": "2026-12-07T13:45:38",
+ "date_publication": "2026-12-07T13:50:00",
+ "date_maj": "2026-12-07T14:01:15",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T13:35:00",
-    "date_maj": "2026-12-07T13:45:38",
+    "date_publication": "2026-12-07T13:50:00",
+    "date_maj": "2026-12-07T14:01:15",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "152",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Appoigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 152, à Appoigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3799b88c72b0",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-07T13:35:00",
-    "date_maj": "2026-12-07T13:45:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.52221,
-     47.86718
     ]
    }
   }
