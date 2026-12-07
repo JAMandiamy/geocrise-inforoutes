@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T16:20:00",
- "date_maj": "2026-12-07T16:30:55",
+ "date_publication": "2026-12-07T16:35:00",
+ "date_maj": "2026-12-07T16:45:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T16:20:00",
-    "date_maj": "2026-12-07T16:30:55",
+    "date_publication": "2026-12-07T16:35:00",
+    "date_maj": "2026-12-07T16:45:44",
     "precision": "commune"
    },
    "geometry": {
