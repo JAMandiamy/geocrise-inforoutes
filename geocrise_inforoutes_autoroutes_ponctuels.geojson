@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T22:35:00",
- "date_maj": "2026-12-07T22:45:49",
+ "date_publication": "2026-12-07T22:50:00",
+ "date_maj": "2026-12-07T23:01:01",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T22:35:00",
-    "date_maj": "2026-12-07T22:45:49",
+    "date_publication": "2026-12-07T22:50:00",
+    "date_maj": "2026-12-07T23:01:01",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "12+900",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Quincey",
+    "commune_fin": "",
+    "heure_evt": "2026-12-07T22:44:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 22h44, Véhicule arrêté, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 12+900, à Quincey, Sur bande d'arrêt d'urgence ; À 22h45, Obstacle, au PR 13+500 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ab6aa44a4e30",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-07T22:50:00",
+    "date_maj": "2026-12-07T23:01:01",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.97262,
+     47.1085
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "5093b600f41f",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-07T22:35:00",
-    "date_maj": "2026-12-07T22:45:49",
+    "date_publication": "2026-12-07T22:50:00",
+    "date_maj": "2026-12-07T23:01:01",
     "precision": "commune"
    },
    "geometry": {
