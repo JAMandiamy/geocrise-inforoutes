@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-07T12:50:00",
- "date_maj": "2026-12-07T13:01:10",
+ "date_publication": "2026-12-07T13:05:00",
+ "date_maj": "2026-12-07T13:15:36",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T12:50:00",
-    "date_maj": "2026-12-07T13:01:10",
+    "date_publication": "2026-12-07T13:05:00",
+    "date_maj": "2026-12-07T13:15:36",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.45739,
      47.33208
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "290+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bessey-en-Chaume",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 290+600, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dccdadb37d3c",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-07T12:50:00",
-    "date_maj": "2026-12-07T13:01:10",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.73968,
-     47.09154
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "225142981fc2",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-07T12:50:00",
-    "date_maj": "2026-12-07T13:01:10",
+    "date_publication": "2026-12-07T13:05:00",
+    "date_maj": "2026-12-07T13:15:36",
     "precision": "commune"
    },
    "geometry": {
