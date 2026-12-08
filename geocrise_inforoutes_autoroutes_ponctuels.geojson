@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T14:20:00",
- "date_maj": "2026-12-08T14:31:04",
+ "date_publication": "2026-12-08T14:35:00",
+ "date_maj": "2026-12-08T14:45:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T14:20:00",
-    "date_maj": "2026-12-08T14:31:04",
+    "date_publication": "2026-12-08T14:35:00",
+    "date_maj": "2026-12-08T14:45:40",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "85531492a584",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T14:20:00",
-    "date_maj": "2026-12-08T14:31:04",
+    "date_publication": "2026-12-08T14:35:00",
+    "date_maj": "2026-12-08T14:45:40",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      5.01306,
      47.20447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "74",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Fontaine-la-Gaillarde",
+    "commune_fin": "",
+    "heure_evt": "2026-12-08T14:30:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 14h30, Accident - Événement signalé, A5, de Dijon vers Paris (sens est-ouest), au PR 74, à Fontaine-la-Gaillarde ; À 14h31, Obstacle - Événement signalé, au PR 74 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d59906d09ecb",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-08T14:35:00",
+    "date_maj": "2026-12-08T14:45:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.40515,
+     48.22404
     ]
    }
   }
