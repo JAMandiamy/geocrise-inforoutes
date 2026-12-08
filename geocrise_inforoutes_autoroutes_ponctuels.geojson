@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T15:20:00",
- "date_maj": "2026-12-08T15:31:00",
+ "date_publication": "2026-12-08T15:35:00",
+ "date_maj": "2026-12-08T15:45:42",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
+    "date_publication": "2026-12-08T15:35:00",
+    "date_maj": "2026-12-08T15:45:42",
     "precision": "commune"
    },
    "geometry": {
@@ -35,108 +35,6 @@
     "coordinates": [
      4.97262,
      47.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "23+420",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Philibert",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 23+420, à Saint-Philibert, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "85531492a584",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.01306,
-     47.20447
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "350+600",
-    "pr_fin": "346+600",
-    "longueur_km": 4.0,
-    "commune": "Jugy",
-    "commune_fin": "Laives",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 350+600 et 346+600 (sur 4,0 km), de Jugy à Laives ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d5398eeb06aa",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.848755,
-     46.629904999999994
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "339+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Loup-de-Varennes",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 339+200, à Saint-Loup-de-Varennes, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "18e24e8dd233",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.84895,
-     46.72173
     ]
    }
   },
@@ -162,8 +60,8 @@
     "evt_id": "74c68b559180",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
+    "date_publication": "2026-12-08T15:35:00",
+    "date_maj": "2026-12-08T15:45:42",
     "precision": "commune"
    },
    "geometry": {
@@ -171,40 +69,6 @@
     "coordinates": [
      4.87944,
      46.47085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "386+300",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 386+300, à Mâcon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7ad784ffd2b1",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83514,
-     46.36224
     ]
    }
   },
@@ -230,8 +94,8 @@
     "evt_id": "64699b62dfba",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-08T15:20:00",
-    "date_maj": "2026-12-08T15:31:00",
+    "date_publication": "2026-12-08T15:35:00",
+    "date_maj": "2026-12-08T15:45:42",
     "precision": "commune"
    },
    "geometry": {
@@ -239,6 +103,40 @@
     "coordinates": [
      3.40515,
      48.22404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "153+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Appoigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 153+100, à Appoigny, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2109e596178a",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-08T15:35:00",
+    "date_maj": "2026-12-08T15:45:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.52221,
+     47.86718
     ]
    }
   }
