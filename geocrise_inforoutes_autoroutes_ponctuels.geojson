@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T11:50:00",
- "date_maj": "2026-12-08T12:01:07",
+ "date_publication": "2026-12-08T12:05:00",
+ "date_maj": "2026-12-08T12:15:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T11:50:00",
-    "date_maj": "2026-12-08T12:01:07",
+    "date_publication": "2026-12-08T12:05:00",
+    "date_maj": "2026-12-08T12:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.97262,
      47.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "208+300",
-    "pr_fin": "207+900",
-    "longueur_km": 0.4,
-    "commune": "Argilly",
-    "commune_fin": "",
-    "heure_evt": "2026-12-08T09:06:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 9h06, Réduction du nombre de voies, applicable à tous les véhicules, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 208+300 et 207+900 (sur 0,4 km), à Argilly, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 9h13, Accident, 1 PL, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 208, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1354e64a2056",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T11:50:00",
-    "date_maj": "2026-12-08T12:01:07",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.02386,
-     47.0655
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T11:50:00",
-    "date_maj": "2026-12-08T12:01:07",
+    "date_publication": "2026-12-08T12:05:00",
+    "date_maj": "2026-12-08T12:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "85531492a584",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T11:50:00",
-    "date_maj": "2026-12-08T12:01:07",
+    "date_publication": "2026-12-08T12:05:00",
+    "date_maj": "2026-12-08T12:15:38",
     "precision": "commune"
    },
    "geometry": {
