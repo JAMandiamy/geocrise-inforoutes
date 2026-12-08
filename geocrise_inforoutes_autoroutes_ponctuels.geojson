@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T19:50:00",
- "date_maj": "2026-12-08T20:01:14",
+ "date_publication": "2026-12-08T20:05:00",
+ "date_maj": "2026-12-08T20:15:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T19:50:00",
-    "date_maj": "2026-12-08T20:01:14",
+    "date_publication": "2026-12-08T20:05:00",
+    "date_maj": "2026-12-08T20:15:39",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.97262,
      47.1085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A19",
+    "sens": "nord-sud",
+    "direction": "Sens (A5) → Orléans (A10)",
+    "pr_debut": "23+59",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Vernoy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), au PR 23+59, à Vernoy, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c358101c69ce",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-08T20:05:00",
+    "date_maj": "2026-12-08T20:15:39",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.1253,
+     48.09402
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "32c106146543",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-08T19:50:00",
-    "date_maj": "2026-12-08T20:01:14",
+    "date_publication": "2026-12-08T20:05:00",
+    "date_maj": "2026-12-08T20:15:39",
     "precision": "commune"
    },
    "geometry": {
