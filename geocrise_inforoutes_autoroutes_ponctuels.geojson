@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T14:35:00",
- "date_maj": "2026-12-08T14:45:40",
+ "date_publication": "2026-12-08T14:50:00",
+ "date_maj": "2026-12-08T15:01:19",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T14:35:00",
-    "date_maj": "2026-12-08T14:45:40",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "85531492a584",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T14:35:00",
-    "date_maj": "2026-12-08T14:45:40",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
     "precision": "commune"
    },
    "geometry": {
@@ -75,10 +75,112 @@
   {
    "type": "Feature",
    "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "30+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Labergement-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 30+100, à Labergement-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "5338818cc664",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.37781,
+     47.16058
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "350+600",
+    "pr_fin": "346+600",
+    "longueur_km": 4.0,
+    "commune": "Jugy",
+    "commune_fin": "Laives",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 350+600 et 346+600 (sur 4,0 km), de Jugy à Laives ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d5398eeb06aa",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.848755,
+     46.629904999999994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "368+400",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Montbellet",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 368+400, à Montbellet, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f50c14a322f8",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87944,
+     46.47085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A5",
     "sens": "est-ouest",
     "direction": "Dijon → Paris",
@@ -87,15 +189,15 @@
     "longueur_km": "",
     "commune": "Fontaine-la-Gaillarde",
     "commune_fin": "",
-    "heure_evt": "2026-12-08T14:30:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h30, Accident - Événement signalé, A5, de Dijon vers Paris (sens est-ouest), au PR 74, à Fontaine-la-Gaillarde ; À 14h31, Obstacle - Événement signalé, au PR 74 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d59906d09ecb",
+    "texte": "Accident, A5, de Dijon vers Paris (sens est-ouest), au PR 74, à Fontaine-la-Gaillarde ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "124849dd6c9f",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-08T14:35:00",
-    "date_maj": "2026-12-08T14:45:40",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
     "precision": "commune"
    },
    "geometry": {

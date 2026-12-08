@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-08T14:35:00",
- "date_maj": "2026-12-08T14:45:40",
- "features": []
+ "date_publication": "2026-12-08T14:50:00",
+ "date_maj": "2026-12-08T15:01:19",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "350+600",
+    "pr_fin": "346+600",
+    "longueur_km": 4.0,
+    "commune": "Jugy",
+    "commune_fin": "Laives",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 350+600 et 346+600 (sur 4,0 km), de Jugy à Laives ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d5398eeb06aa",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-08T14:50:00",
+    "date_maj": "2026-12-08T15:01:19",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.8618,
+      46.60538
+     ],
+     [
+      4.83571,
+      46.65443
+     ]
+    ]
+   }
+  }
+ ]
 }
