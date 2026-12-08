@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T21:20:00",
- "date_maj": "2026-12-08T21:30:54",
+ "date_publication": "2026-12-08T21:35:00",
+ "date_maj": "2026-12-08T21:43:26",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T21:20:00",
-    "date_maj": "2026-12-08T21:30:54",
+    "date_publication": "2026-12-08T21:35:00",
+    "date_maj": "2026-12-08T21:43:26",
     "precision": "commune"
    },
    "geometry": {
@@ -44,7 +44,7 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 374+800, à Saint-Albain, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a7c62af346c9",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 374+800, à Saint-Albain, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "04f46de807e0",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T21:20:00",
-    "date_maj": "2026-12-08T21:30:54",
+    "date_publication": "2026-12-08T21:35:00",
+    "date_maj": "2026-12-08T21:43:26",
     "precision": "commune"
    },
    "geometry": {
