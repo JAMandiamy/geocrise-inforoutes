@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T09:50:00",
- "date_maj": "2026-12-08T10:01:14",
+ "date_publication": "2026-12-08T10:05:00",
+ "date_maj": "2026-12-08T10:15:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:50:00",
-    "date_maj": "2026-12-08T10:01:14",
+    "date_publication": "2026-12-08T10:05:00",
+    "date_maj": "2026-12-08T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "1354e64a2056",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:50:00",
-    "date_maj": "2026-12-08T10:01:14",
+    "date_publication": "2026-12-08T10:05:00",
+    "date_maj": "2026-12-08T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:50:00",
-    "date_maj": "2026-12-08T10:01:14",
+    "date_publication": "2026-12-08T10:05:00",
+    "date_maj": "2026-12-08T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "fd09ee311dbe",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:50:00",
-    "date_maj": "2026-12-08T10:01:14",
+    "date_publication": "2026-12-08T10:05:00",
+    "date_maj": "2026-12-08T10:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -143,34 +143,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Produit sur chaussée(Route rendue glissante)",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "380",
+    "pr_debut": "400",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Martin-Belle-Roche",
+    "commune": "La Chapelle-de-Guinchay",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Produit sur chaussée(Route rendue glissante), A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 380, à Saint-Martin-Belle-Roche, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d32742f1b7a2",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 400, à La Chapelle-de-Guinchay ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "bf224c659779",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T09:50:00",
-    "date_maj": "2026-12-08T10:01:14",
+    "date_publication": "2026-12-08T10:05:00",
+    "date_maj": "2026-12-08T10:15:38",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.85571,
-     46.3805
+     4.7586,
+     46.2177
     ]
    }
   }
