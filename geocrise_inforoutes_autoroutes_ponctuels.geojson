@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T07:20:00",
- "date_maj": "2026-12-08T07:45:41",
+ "date_publication": "2026-12-08T07:50:00",
+ "date_maj": "2026-12-08T08:01:03",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule en feu",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "4+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Ladoix-Serrigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule en feu, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 4+700, à Ladoix-Serrigny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8bd6274ebace",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-08T07:50:00",
+    "date_maj": "2026-12-08T08:01:03",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.90773,
+     47.06759
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T07:20:00",
-    "date_maj": "2026-12-08T07:45:41",
+    "date_publication": "2026-12-08T07:50:00",
+    "date_maj": "2026-12-08T08:01:03",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +94,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T07:20:00",
-    "date_maj": "2026-12-08T07:45:41",
+    "date_publication": "2026-12-08T07:50:00",
+    "date_maj": "2026-12-08T08:01:03",
     "precision": "commune"
    },
    "geometry": {
