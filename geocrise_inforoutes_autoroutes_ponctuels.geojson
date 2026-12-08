@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T23:05:00",
- "date_maj": "2026-12-08T23:15:59",
+ "date_publication": "2026-12-08T23:20:00",
+ "date_maj": "2026-12-08T23:31:06",
  "features": [
   {
    "type": "Feature",
@@ -19,15 +19,15 @@
     "longueur_km": 0.3,
     "commune": "Quincey",
     "commune_fin": "",
-    "heure_evt": "2026-12-07T23:19:00",
+    "heure_evt": "2026-12-08T23:19:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
     "texte": "À 23h19, Véhicule arrêté, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 12+900, à Quincey, Sur bande d'arrêt d'urgence ; À 23h34, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 13+200 et 12+900 (sur 0,3 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T23:05:00",
-    "date_maj": "2026-12-08T23:15:59",
+    "date_publication": "2026-12-08T23:20:00",
+    "date_maj": "2026-12-08T23:31:06",
     "precision": "commune"
    },
    "geometry": {
