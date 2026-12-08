@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T03:50:00",
- "date_maj": "2026-12-08T04:01:07",
+ "date_publication": "2026-12-08T04:05:00",
+ "date_maj": "2026-12-08T04:16:11",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T03:50:00",
-    "date_maj": "2026-12-08T04:01:07",
+    "date_publication": "2026-12-08T04:05:00",
+    "date_maj": "2026-12-08T04:16:11",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T03:50:00",
-    "date_maj": "2026-12-08T04:01:07",
+    "date_publication": "2026-12-08T04:05:00",
+    "date_maj": "2026-12-08T04:16:11",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "36+450",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Rouvres-en-Plaine",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 36+450, à Rouvres-en-Plaine, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2f855d2a116b",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-08T04:05:00",
+    "date_maj": "2026-12-08T04:16:11",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.14434,
+     47.23915
     ]
    }
   }
