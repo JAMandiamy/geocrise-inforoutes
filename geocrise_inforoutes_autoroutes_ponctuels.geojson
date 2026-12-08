@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T16:35:00",
- "date_maj": "2026-12-08T16:45:59",
+ "date_publication": "2026-12-08T16:50:00",
+ "date_maj": "2026-12-08T17:01:08",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T16:35:00",
-    "date_maj": "2026-12-08T16:45:59",
+    "date_publication": "2026-12-08T16:50:00",
+    "date_maj": "2026-12-08T17:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "6f8f492df581",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-08T16:35:00",
-    "date_maj": "2026-12-08T16:45:59",
+    "date_publication": "2026-12-08T16:50:00",
+    "date_maj": "2026-12-08T17:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.82616,
      46.75889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A19",
-    "sens": "sud-nord",
-    "direction": "Orléans (A10) → Sens (A5)",
-    "pr_debut": "22+488",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Vernoy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 22+488, à Vernoy, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "11e1a10116db",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-08T16:35:00",
-    "date_maj": "2026-12-08T16:45:59",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.1253,
-     48.09402
     ]
    }
   }
