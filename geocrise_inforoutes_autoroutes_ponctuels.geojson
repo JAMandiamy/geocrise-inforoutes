@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-08T09:05:00",
- "date_maj": "2026-12-08T09:15:39",
+ "date_publication": "2026-12-08T09:20:00",
+ "date_maj": "2026-12-08T09:28:01",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule en feu",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "4+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Ladoix-Serrigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule en feu, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 4+700, à Ladoix-Serrigny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8bd6274ebace",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:05:00",
-    "date_maj": "2026-12-08T09:15:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.90773,
-     47.06759
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "433b95839146",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:05:00",
-    "date_maj": "2026-12-08T09:15:39",
+    "date_publication": "2026-12-08T09:20:00",
+    "date_maj": "2026-12-08T09:28:01",
     "precision": "commune"
    },
    "geometry": {
@@ -76,26 +42,26 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A36",
     "sens": "ouest-est",
     "direction": "Beaune → Mulhouse",
-    "pr_debut": "208+600",
+    "pr_debut": "208+300",
     "pr_fin": "207+900",
-    "longueur_km": 0.7,
+    "longueur_km": 0.4,
     "commune": "Argilly",
     "commune_fin": "",
-    "heure_evt": "2026-12-08T08:59:00",
+    "heure_evt": "2026-12-08T09:06:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 8h59, Accident, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, au PR 208, à Argilly, Sur voie de droite ; À 9h00, Réduction du nombre de voies, applicable à tous les véhicules, A36, de Beaune vers Mulhouse (sens ouest-est), entre les PR 208+600 et 207+900 (sur 0,7 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "df4a8c391865",
+    "texte": "À 9h06, Réduction du nombre de voies, applicable à tous les véhicules, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 208+300 et 207+900 (sur 0,4 km), à Argilly, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 9h13, Accident, 1 PL, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 208, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1354e64a2056",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:05:00",
-    "date_maj": "2026-12-08T09:15:39",
+    "date_publication": "2026-12-08T09:20:00",
+    "date_maj": "2026-12-08T09:28:01",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "adb338ada489",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-08T09:05:00",
-    "date_maj": "2026-12-08T09:15:39",
+    "date_publication": "2026-12-08T09:20:00",
+    "date_maj": "2026-12-08T09:28:01",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +103,74 @@
     "coordinates": [
      4.45739,
      47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "31",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 31, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f3fadbae2f60",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-08T09:20:00",
+    "date_maj": "2026-12-08T09:28:01",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "347",
+    "pr_fin": "346",
+    "longueur_km": 1.0,
+    "commune": "Laives",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, entre les PR 347 et 346 (sur 1,0 km), à Laives ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "985dd14fd3c5",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-08T09:20:00",
+    "date_maj": "2026-12-08T09:28:01",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83571,
+     46.65443
     ]
    }
   }
