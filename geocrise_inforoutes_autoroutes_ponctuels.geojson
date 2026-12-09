@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T08:05:00",
- "date_maj": "2026-12-09T08:15:37",
+ "date_publication": "2026-12-09T08:20:00",
+ "date_maj": "2026-12-09T08:30:53",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "353201bd4df5",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T08:05:00",
-    "date_maj": "2026-12-09T08:15:37",
+    "date_publication": "2026-12-09T08:20:00",
+    "date_maj": "2026-12-09T08:30:53",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "d056e011a14d",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-09T08:05:00",
-    "date_maj": "2026-12-09T08:15:37",
+    "date_publication": "2026-12-09T08:20:00",
+    "date_maj": "2026-12-09T08:30:53",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      3.20625,
      48.16786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "49",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Vinneuf",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A5, de Dijon vers Paris (sens est-ouest), Impact : voies neutralisées, toutes les voies, au PR 49, à Vinneuf ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "639b1b0f7ae4",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-09T08:20:00",
+    "date_maj": "2026-12-09T08:30:53",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.13118,
+     48.35314
     ]
    }
   }
