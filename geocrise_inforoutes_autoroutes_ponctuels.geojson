@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T15:05:00",
- "date_maj": "2026-12-09T15:15:48",
+ "date_publication": "2026-12-09T15:20:00",
+ "date_maj": "2026-12-09T15:30:56",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "397",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Crêches-sur-Saône",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 397, à Crêches-sur-Saône ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "110b188eb713",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T15:05:00",
-    "date_maj": "2026-12-09T15:15:48",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.78705,
-     46.23918
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "6522035fddad",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T15:05:00",
-    "date_maj": "2026-12-09T15:15:48",
+    "date_publication": "2026-12-09T15:20:00",
+    "date_maj": "2026-12-09T15:30:56",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +35,74 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "397",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Crêches-sur-Saône",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 397, à Crêches-sur-Saône ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "110b188eb713",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-09T15:20:00",
+    "date_maj": "2026-12-09T15:30:56",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.78705,
+     46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "331+600",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Châtenoy-le-Royal",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 331+600, à Châtenoy-le-Royal, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "828cefae7683",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-09T15:20:00",
+    "date_maj": "2026-12-09T15:30:56",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.81066,
+     46.78994
     ]
    }
   }
