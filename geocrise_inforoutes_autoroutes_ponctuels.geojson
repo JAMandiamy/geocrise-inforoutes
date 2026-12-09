@@ -1,42 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T12:20:00",
- "date_maj": "2026-12-09T12:30:54",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "290+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bessey-en-Chaume",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 290+600, à Bessey-en-Chaume, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9f1ea47a43ce",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-09T12:20:00",
-    "date_maj": "2026-12-09T12:30:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.73968,
-     47.09154
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-09T12:35:00",
+ "date_maj": "2026-12-09T12:45:41",
+ "features": []
 }
