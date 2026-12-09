@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T16:50:00",
- "date_maj": "2026-12-09T17:01:14",
+ "date_publication": "2026-12-09T17:05:00",
+ "date_maj": "2026-12-09T17:15:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T16:50:00",
-    "date_maj": "2026-12-09T17:01:14",
+    "date_publication": "2026-12-09T17:05:00",
+    "date_maj": "2026-12-09T17:15:40",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,74 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A40",
+    "sens": "ouest-est",
+    "direction": "Mâcon → Chamonix-Mont-Blanc",
+    "pr_debut": "206+727",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Mâcon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A40, de Mâcon vers Chamonix-Mont-Blanc (sens ouest-est), au PR 206+727, à Mâcon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ef84a59c9fb7",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-09T17:05:00",
+    "date_maj": "2026-12-09T17:15:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83514,
+     46.36224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "153+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Appoigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 153+100, à Appoigny, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "37259e6ade91",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-09T17:05:00",
+    "date_maj": "2026-12-09T17:15:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.52221,
+     47.86718
     ]
    }
   }
