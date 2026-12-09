@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T13:35:00",
- "date_maj": "2026-12-09T13:45:50",
- "features": []
+ "date_publication": "2026-12-09T13:50:00",
+ "date_maj": "2026-12-09T14:01:12",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "281",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thorey-sur-Ouche",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 281, à Thorey-sur-Ouche, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ee1b49c110d2",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-09T13:50:00",
+    "date_maj": "2026-12-09T14:01:12",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.69167,
+     47.14811
+    ]
+   }
+  }
+ ]
 }
