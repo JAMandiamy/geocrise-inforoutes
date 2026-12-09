@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T15:50:00",
- "date_maj": "2026-12-09T16:01:27",
+ "date_publication": "2026-12-09T16:05:00",
+ "date_maj": "2026-12-09T16:15:57",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "331+500",
-    "pr_fin": "331+600",
-    "longueur_km": 0.1,
-    "commune": "Châtenoy-le-Royal",
-    "commune_fin": "",
-    "heure_evt": "2026-12-09T15:29:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h29, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 331+600, à Châtenoy-le-Royal, Sur bande d'arrêt d'urgence ; À 15h32, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 331+500 et 331+600 (sur 0,1 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "124f555f084b",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T15:50:00",
-    "date_maj": "2026-12-09T16:01:27",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.81066,
-     46.78994
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T15:50:00",
-    "date_maj": "2026-12-09T16:01:27",
+    "date_publication": "2026-12-09T16:05:00",
+    "date_maj": "2026-12-09T16:15:57",
     "precision": "commune"
    },
    "geometry": {
