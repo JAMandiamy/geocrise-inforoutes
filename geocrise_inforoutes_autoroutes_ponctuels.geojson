@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T10:05:00",
- "date_maj": "2026-12-09T10:15:39",
- "features": []
+ "date_publication": "2026-12-09T10:20:00",
+ "date_maj": "2026-12-09T10:31:01",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "374+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Albain",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 PL, A6, de Lyon vers Paris (sens sud-nord), au PR 374+800, à Saint-Albain, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3c0a4494b336",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-09T10:20:00",
+    "date_maj": "2026-12-09T10:31:01",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86993,
+     46.42525
+    ]
+   }
+  }
+ ]
 }
