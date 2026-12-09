@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-09T06:05:00",
- "date_maj": "2026-12-09T06:30:54",
+ "date_publication": "2026-12-09T06:35:00",
+ "date_maj": "2026-12-09T06:45:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "353201bd4df5",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-09T06:05:00",
-    "date_maj": "2026-12-09T06:30:54",
+    "date_publication": "2026-12-09T06:35:00",
+    "date_maj": "2026-12-09T06:45:37",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.38979,
      46.63608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A19",
+    "sens": "sud-nord",
+    "direction": "Orléans (A10) → Sens (A5)",
+    "pr_debut": "16",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Subligny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 16, à Subligny ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d056e011a14d",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-09T06:35:00",
+    "date_maj": "2026-12-09T06:45:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.20625,
+     48.16786
     ]
    }
   }
