@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T00:20:00",
- "date_maj": "2026-12-11T00:30:53",
+ "date_publication": "2026-12-11T00:35:00",
+ "date_maj": "2026-12-11T00:45:34",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "375+850",
-    "pr_fin": "376",
-    "longueur_km": 0.2,
-    "commune": "La Salle",
-    "commune_fin": "",
-    "heure_evt": "2026-12-10T23:09:00",
+    "pr_debut": "374+900",
+    "pr_fin": "376+100",
+    "longueur_km": 1.2,
+    "commune": "Saint-Albain",
+    "commune_fin": "La Salle",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 23h09, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 376, à La Salle, Sur bande d'arrêt d'urgence ; À 23h13, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 375+850 et 376 (sur 0,2 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dcef9d11d187",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 374+900 et 376+100 (sur 1,2 km), de Saint-Albain à La Salle, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7e8b46e861c9",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T00:20:00",
-    "date_maj": "2026-12-11T00:30:53",
-    "precision": "commune"
+    "date_publication": "2026-12-11T00:35:00",
+    "date_maj": "2026-12-11T00:45:34",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.8597,
-     46.4079
+     4.864815,
+     46.416574999999995
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T00:20:00",
-    "date_maj": "2026-12-11T00:30:53",
+    "date_publication": "2026-12-11T00:35:00",
+    "date_maj": "2026-12-11T00:45:34",
     "precision": "commune"
    },
    "geometry": {
