@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T19:50:00",
- "date_maj": "2026-12-10T20:01:08",
+ "date_publication": "2026-12-10T20:05:00",
+ "date_maj": "2026-12-10T20:15:59",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
+    "signale": "oui",
+    "route": "A39",
     "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "97+400",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "2",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Myennes",
+    "commune": "Sennecey-lès-Dijon",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A77, de Paris vers Nevers (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 97+400, à Myennes, situé à un Péage, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "125bda87ca9f",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-10T19:50:00",
-    "date_maj": "2026-12-10T20:01:08",
+    "texte": "Accident - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 2, à Sennecey-lès-Dijon, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "03342cbe389b",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-10T20:05:00",
+    "date_maj": "2026-12-10T20:15:59",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     2.93882,
-     47.45526
+     5.10504,
+     47.29184
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T19:50:00",
-    "date_maj": "2026-12-10T20:01:08",
+    "date_publication": "2026-12-10T20:05:00",
+    "date_maj": "2026-12-10T20:15:59",
     "precision": "commune"
    },
    "geometry": {
