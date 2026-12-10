@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T20:05:00",
- "date_maj": "2026-12-10T20:15:59",
+ "date_publication": "2026-12-10T20:20:00",
+ "date_maj": "2026-12-10T20:30:54",
  "features": [
   {
    "type": "Feature",
@@ -10,11 +10,11 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "2",
+    "pr_debut": "2+60",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Sennecey-lès-Dijon",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 2, à Sennecey-lès-Dijon, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "03342cbe389b",
+    "texte": "Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 2+60, à Sennecey-lès-Dijon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "071361e80622",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-10T20:05:00",
-    "date_maj": "2026-12-10T20:15:59",
+    "date_publication": "2026-12-10T20:20:00",
+    "date_maj": "2026-12-10T20:30:54",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T20:05:00",
-    "date_maj": "2026-12-10T20:15:59",
+    "date_publication": "2026-12-10T20:20:00",
+    "date_maj": "2026-12-10T20:30:54",
     "precision": "commune"
    },
    "geometry": {
