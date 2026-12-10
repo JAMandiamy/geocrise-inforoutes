@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T16:20:00",
- "date_maj": "2026-12-10T16:31:00",
+ "date_publication": "2026-12-10T16:35:00",
+ "date_maj": "2026-12-10T16:45:41",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - bus",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "247+400",
+    "pr_fin": "247+600",
+    "longueur_km": 0.2,
+    "commune": "Normier",
+    "commune_fin": "",
+    "heure_evt": "2026-12-10T16:32:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 16h32, Véhicule arrêté - bus, A6, de Paris vers Lyon (sens nord-sud), au PR 247+500, à Normier, Sur bande d'arrêt d'urgence, sur accotement ; À 16h33, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 247+400 et 247+600 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1dfbce443d19",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-10T16:35:00",
+    "date_maj": "2026-12-10T16:45:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.43236,
+     47.36424
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T16:20:00",
-    "date_maj": "2026-12-10T16:31:00",
+    "date_publication": "2026-12-10T16:35:00",
+    "date_maj": "2026-12-10T16:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -41,34 +75,68 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Chaussée dégradée",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "108+900",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "117+400",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Savigny-sur-Clairis",
+    "commune": "Saint-Loup-d'Ordon",
     "commune_fin": "",
-    "heure_evt": "2026-12-10T09:11:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h11, Chaussée dégradée, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 108+900, à Savigny-sur-Clairis ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dd2cf79d7b65",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens ouest-est), au PR 117+400, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3489b24bee6b",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T16:20:00",
-    "date_maj": "2026-12-10T16:31:00",
+    "date_publication": "2026-12-10T16:35:00",
+    "date_maj": "2026-12-10T16:45:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.0804,
-     48.07721
+     3.14955,
+     48.00995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "194",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Joux-la-Ville",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens ouest-est), au PR 194, à Joux-la-Ville, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "07117df73120",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-10T16:35:00",
+    "date_maj": "2026-12-10T16:45:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.86054,
+     47.61768
     ]
    }
   }
