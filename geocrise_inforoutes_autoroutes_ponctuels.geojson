@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T12:35:00",
- "date_maj": "2026-12-10T12:45:42",
+ "date_publication": "2026-12-10T12:50:00",
+ "date_maj": "2026-12-10T13:01:20",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T12:35:00",
-    "date_maj": "2026-12-10T12:45:42",
+    "date_publication": "2026-12-10T12:50:00",
+    "date_maj": "2026-12-10T13:01:20",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "dd2cf79d7b65",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T12:35:00",
-    "date_maj": "2026-12-10T12:45:42",
+    "date_publication": "2026-12-10T12:50:00",
+    "date_maj": "2026-12-10T13:01:20",
     "precision": "commune"
    },
    "geometry": {
