@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T17:05:00",
- "date_maj": "2026-12-10T17:15:46",
+ "date_publication": "2026-12-10T17:20:00",
+ "date_maj": "2026-12-10T17:31:00",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "1dfbce443d19",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-10T17:05:00",
-    "date_maj": "2026-12-10T17:15:46",
+    "date_publication": "2026-12-10T17:20:00",
+    "date_maj": "2026-12-10T17:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -42,8 +42,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
@@ -53,15 +53,15 @@
     "longueur_km": 0.6,
     "commune": "Tournus",
     "commune_fin": "",
-    "heure_evt": "2026-12-10T16:58:00",
+    "heure_evt": "2026-12-10T17:04:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 16h58, Accident, avec PL, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 357+100, à Tournus, Sur bande d'arrêt d'urgence ; À 17h01, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 356+650 et 357+200 (sur 0,6 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0aa9e5f8d591",
+    "texte": "À 17h04, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 356+650 et 357+200 (sur 0,6 km), à Tournus, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 17h13, Accident, 1 PL, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 357+100, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "77c5aa357ff3",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T17:05:00",
-    "date_maj": "2026-12-10T17:15:46",
+    "date_publication": "2026-12-10T17:20:00",
+    "date_maj": "2026-12-10T17:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T17:05:00",
-    "date_maj": "2026-12-10T17:15:46",
+    "date_publication": "2026-12-10T17:20:00",
+    "date_maj": "2026-12-10T17:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "117+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens ouest-est), au PR 117+400, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c1c81248a06a",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T17:05:00",
-    "date_maj": "2026-12-10T17:15:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14955,
-     48.00995
     ]
    }
   }
