@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T05:50:00",
- "date_maj": "2026-12-10T06:01:06",
+ "date_publication": "2026-12-10T06:05:00",
+ "date_maj": "2026-12-10T06:15:42",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "41",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Magny-sur-Tille",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 41, à Magny-sur-Tille, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "880b1586ce83",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-10T06:05:00",
+    "date_maj": "2026-12-10T06:15:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.17198,
+     47.27442
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T05:50:00",
-    "date_maj": "2026-12-10T06:01:06",
+    "date_publication": "2026-12-10T06:05:00",
+    "date_maj": "2026-12-10T06:15:42",
     "precision": "commune"
    },
    "geometry": {
