@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T16:50:00",
- "date_maj": "2026-12-10T17:01:22",
+ "date_publication": "2026-12-10T17:05:00",
+ "date_maj": "2026-12-10T17:15:46",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "1dfbce443d19",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-10T16:50:00",
-    "date_maj": "2026-12-10T17:01:22",
+    "date_publication": "2026-12-10T17:05:00",
+    "date_maj": "2026-12-10T17:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -48,20 +48,20 @@
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "357+100",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "356+650",
+    "pr_fin": "357+200",
+    "longueur_km": 0.6,
     "commune": "Tournus",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-10T16:58:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 357+100, à Tournus, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2a543db48291",
+    "texte": "À 16h58, Accident, avec PL, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 357+100, à Tournus, Sur bande d'arrêt d'urgence ; À 17h01, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 356+650 et 357+200 (sur 0,6 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0aa9e5f8d591",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T16:50:00",
-    "date_maj": "2026-12-10T17:01:22",
+    "date_publication": "2026-12-10T17:05:00",
+    "date_maj": "2026-12-10T17:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T16:50:00",
-    "date_maj": "2026-12-10T17:01:22",
+    "date_publication": "2026-12-10T17:05:00",
+    "date_maj": "2026-12-10T17:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "c1c81248a06a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T16:50:00",
-    "date_maj": "2026-12-10T17:01:22",
+    "date_publication": "2026-12-10T17:05:00",
+    "date_maj": "2026-12-10T17:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +137,6 @@
     "coordinates": [
      3.14955,
      48.00995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "194",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Joux-la-Ville",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens ouest-est), au PR 194, à Joux-la-Ville, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "07117df73120",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T16:50:00",
-    "date_maj": "2026-12-10T17:01:22",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.86054,
-     47.61768
     ]
    }
   }
