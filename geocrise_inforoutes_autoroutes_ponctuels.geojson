@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T16:05:00",
- "date_maj": "2026-12-10T16:15:52",
+ "date_publication": "2026-12-10T16:20:00",
+ "date_maj": "2026-12-10T16:31:00",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T16:05:00",
-    "date_maj": "2026-12-10T16:15:52",
+    "date_publication": "2026-12-10T16:20:00",
+    "date_maj": "2026-12-10T16:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "dd2cf79d7b65",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T16:05:00",
-    "date_maj": "2026-12-10T16:15:52",
+    "date_publication": "2026-12-10T16:20:00",
+    "date_maj": "2026-12-10T16:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      3.0804,
      48.07721
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "118",
-    "pr_fin": "118+300",
-    "longueur_km": 0.3,
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "",
-    "heure_evt": "2026-12-10T15:18:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h18, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 118 et 118+300 (sur 0,3 km), à Saint-Loup-d'Ordon, Sur voie de gauche, sur la voie du milieu, La mesure est obligatoire ; À 15h38, Accident, 3 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 118+300 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "20ec2fab034d",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T16:05:00",
-    "date_maj": "2026-12-10T16:15:52",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14955,
-     48.00995
     ]
    }
   }
