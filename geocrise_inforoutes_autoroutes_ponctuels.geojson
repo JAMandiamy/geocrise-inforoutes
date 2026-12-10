@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T10:05:00",
- "date_maj": "2026-12-10T10:15:39",
+ "date_publication": "2026-12-10T10:20:00",
+ "date_maj": "2026-12-10T10:31:03",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "355+315",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Tournus",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 355+315, à Tournus ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "6f197c29c9cd",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T10:05:00",
-    "date_maj": "2026-12-10T10:15:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.89504,
-     46.56883
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T10:05:00",
-    "date_maj": "2026-12-10T10:15:39",
+    "date_publication": "2026-12-10T10:20:00",
+    "date_maj": "2026-12-10T10:31:03",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "dd2cf79d7b65",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T10:05:00",
-    "date_maj": "2026-12-10T10:15:39",
+    "date_publication": "2026-12-10T10:20:00",
+    "date_maj": "2026-12-10T10:31:03",
     "precision": "commune"
    },
    "geometry": {
