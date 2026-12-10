@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T14:20:00",
- "date_maj": "2026-12-10T14:30:55",
+ "date_publication": "2026-12-10T14:35:00",
+ "date_maj": "2026-12-10T14:45:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T14:20:00",
-    "date_maj": "2026-12-10T14:30:55",
+    "date_publication": "2026-12-10T14:35:00",
+    "date_maj": "2026-12-10T14:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "dd2cf79d7b65",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T14:20:00",
-    "date_maj": "2026-12-10T14:30:55",
+    "date_publication": "2026-12-10T14:35:00",
+    "date_maj": "2026-12-10T14:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      3.0804,
      48.07721
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "187+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Nitry",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 187+700, à Nitry, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9473f2131748",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T14:20:00",
-    "date_maj": "2026-12-10T14:30:55",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.8787,
-     47.67598
     ]
    }
   }
