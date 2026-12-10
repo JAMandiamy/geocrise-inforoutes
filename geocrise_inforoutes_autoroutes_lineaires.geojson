@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-10T20:20:00",
- "date_maj": "2026-12-10T20:30:54",
- "features": []
+ "date_publication": "2026-12-10T20:35:00",
+ "date_maj": "2026-12-10T20:45:50",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "1+850",
+    "pr_fin": "2+60",
+    "longueur_km": 0.3,
+    "commune": "Dijon",
+    "commune_fin": "Sennecey-lès-Dijon",
+    "heure_evt": "2026-12-10T20:20:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 20h20, Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 2+60, à Sennecey-lès-Dijon, Sur bande d'arrêt d'urgence ; À 20h22, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), entre les PR 1+850 et 2+60 (sur 0,3 km), de Dijon à Sennecey-lès-Dijon, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7c8002e0f441",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-10T20:35:00",
+    "date_maj": "2026-12-10T20:45:50",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      5.04476,
+      47.33199
+     ],
+     [
+      5.10504,
+      47.29184
+     ]
+    ]
+   }
+  }
+ ]
 }
