@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-10T08:50:00",
- "date_maj": "2026-12-10T09:01:04",
+ "date_publication": "2026-12-10T09:05:00",
+ "date_maj": "2026-12-10T09:15:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-10T08:50:00",
-    "date_maj": "2026-12-10T09:01:04",
+    "date_publication": "2026-12-10T09:05:00",
+    "date_maj": "2026-12-10T09:15:39",
     "precision": "commune"
    },
    "geometry": {
@@ -42,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
     "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "122",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Cudot",
-    "commune_fin": "",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "137+500",
+    "pr_fin": "136",
+    "longueur_km": 1.5,
+    "commune": "Senan",
+    "commune_fin": "Volgré",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 122, à Cudot ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1d32fd0661f9",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 137+500 et 136 (sur 1,5 km), de Senan à Volgré, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3c31a861561d",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-10T08:50:00",
-    "date_maj": "2026-12-10T09:01:04",
+    "date_publication": "2026-12-10T09:05:00",
+    "date_maj": "2026-12-10T09:15:39",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.16747,
-     47.98066
+     3.36699,
+     47.91877
     ]
    }
   }
