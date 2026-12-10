@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
  "date_publication": "2026-12-10T18:20:00",
- "date_maj": "2026-12-10T18:30:59",
+ "date_maj": "2026-12-10T18:45:39",
  "features": [
   {
    "type": "Feature",
@@ -27,7 +27,7 @@
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
     "date_publication": "2026-12-10T18:20:00",
-    "date_maj": "2026-12-10T18:30:59",
+    "date_maj": "2026-12-10T18:45:39",
     "precision": "commune"
    },
    "geometry": {
