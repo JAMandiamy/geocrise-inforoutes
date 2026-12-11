@@ -1,33 +1,33 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T13:20:00",
- "date_maj": "2026-12-11T13:30:52",
+ "date_publication": "2026-12-11T13:35:00",
+ "date_maj": "2026-12-11T13:45:43",
  "features": [
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "309+300",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "308+700",
+    "pr_fin": "309",
+    "longueur_km": 0.3,
     "commune": "Montagny-lès-Beaune",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-11T13:12:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 309+300, à Montagny-lès-Beaune, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5f4e0005ca0a",
+    "texte": "À 13h12, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 309+300, à Montagny-lès-Beaune, Sur bande d'arrêt d'urgence ; À 13h32, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 308+700 et 309 (sur 0,3 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "88b2e6fb43b4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T13:20:00",
-    "date_maj": "2026-12-11T13:30:52",
+    "date_publication": "2026-12-11T13:35:00",
+    "date_maj": "2026-12-11T13:45:43",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.8546,
      46.98437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A77",
+    "sens": "sud-nord",
+    "direction": "Nevers → Paris",
+    "pr_debut": "97+250",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Myennes",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A77, de Nevers vers Paris (sens sud-nord), au PR 97+250, à Myennes, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "02c986df3276",
+    "dep": "58",
+    "nom_dep": "Nièvre",
+    "date_publication": "2026-12-11T13:35:00",
+    "date_maj": "2026-12-11T13:45:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.93882,
+     47.45526
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T13:20:00",
-    "date_maj": "2026-12-11T13:30:52",
+    "date_publication": "2026-12-11T13:35:00",
+    "date_maj": "2026-12-11T13:45:43",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +103,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "382+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Mâcon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 382+700, à Mâcon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "712ee4337e25",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-11T13:35:00",
+    "date_maj": "2026-12-11T13:45:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83514,
+     46.36224
     ]
    }
   }
