@@ -1,9 +1,77 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T08:20:00",
- "date_maj": "2026-12-11T08:30:52",
+ "date_publication": "2026-12-11T08:35:00",
+ "date_maj": "2026-12-11T08:45:37",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "355",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Tournus",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 355, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e9203f2b3493",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-11T08:35:00",
+    "date_maj": "2026-12-11T08:45:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89504,
+     46.56883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "359+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Tournus",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 359+700, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "47218ab31def",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-11T08:35:00",
+    "date_maj": "2026-12-11T08:45:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89504,
+     46.56883
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T08:20:00",
-    "date_maj": "2026-12-11T08:30:52",
+    "date_publication": "2026-12-11T08:35:00",
+    "date_maj": "2026-12-11T08:45:37",
     "precision": "commune"
    },
    "geometry": {
