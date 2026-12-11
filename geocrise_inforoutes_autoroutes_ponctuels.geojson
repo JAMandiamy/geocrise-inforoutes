@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T21:50:00",
- "date_maj": "2026-12-11T22:01:01",
+ "date_publication": "2026-12-11T22:05:00",
+ "date_maj": "2026-12-11T22:15:54",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "71+175",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Til-Châtel",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A31 (deux sens), au PR 71+175, à Til-Châtel ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c074eaf451de",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-11T22:05:00",
+    "date_maj": "2026-12-11T22:15:54",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.19545,
+     47.5234
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T21:50:00",
-    "date_maj": "2026-12-11T22:01:01",
+    "date_publication": "2026-12-11T22:05:00",
+    "date_maj": "2026-12-11T22:15:54",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A19",
-    "sens": "nord-sud",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "0+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "La Chapelle-sur-Oreuse",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), au PR 0+800, à La Chapelle-sur-Oreuse ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "975f291628c7",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-11T21:50:00",
-    "date_maj": "2026-12-11T22:01:01",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.3016,
-     48.2955
     ]
    }
   }
