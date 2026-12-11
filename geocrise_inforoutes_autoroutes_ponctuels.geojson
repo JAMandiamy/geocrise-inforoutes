@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T19:35:00",
- "date_maj": "2026-12-11T19:45:41",
+ "date_publication": "2026-12-11T19:50:00",
+ "date_maj": "2026-12-11T20:01:13",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "1+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Vignoles",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 1+400, à Vignoles, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "86b0da713230",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T19:35:00",
-    "date_maj": "2026-12-11T19:45:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.88104,
-     47.02533
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T19:35:00",
-    "date_maj": "2026-12-11T19:45:41",
+    "date_publication": "2026-12-11T19:50:00",
+    "date_maj": "2026-12-11T20:01:13",
     "precision": "commune"
    },
    "geometry": {
