@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T17:20:00",
- "date_maj": "2026-12-11T17:31:04",
+ "date_publication": "2026-12-11T17:35:00",
+ "date_maj": "2026-12-11T17:45:18",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "5b107522e706",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T17:20:00",
-    "date_maj": "2026-12-11T17:31:04",
+    "date_publication": "2026-12-11T17:35:00",
+    "date_maj": "2026-12-11T17:45:18",
     "precision": "commune"
    },
    "geometry": {
@@ -35,108 +35,6 @@
     "coordinates": [
      5.20479,
      47.60363
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "313",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Merceuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 313, à Merceuil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c1707897e9a9",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T17:20:00",
-    "date_maj": "2026-12-11T17:31:04",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86142,
-     46.95491
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A77",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "114+764",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Pouilly-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A77 (deux sens), au PR 114+764, à Pouilly-sur-Loire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ce5cbd1ea672",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-11T17:20:00",
-    "date_maj": "2026-12-11T17:31:04",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.98989,
-     47.28065
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "319",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chagny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 319, à Chagny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "14fe9ca6c811",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T17:20:00",
-    "date_maj": "2026-12-11T17:31:04",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.78101,
-     46.89984
     ]
    }
   },
@@ -162,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T17:20:00",
-    "date_maj": "2026-12-11T17:31:04",
+    "date_publication": "2026-12-11T17:35:00",
+    "date_maj": "2026-12-11T17:45:18",
     "precision": "commune"
    },
    "geometry": {
