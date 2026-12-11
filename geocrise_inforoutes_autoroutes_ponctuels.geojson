@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T13:50:00",
- "date_maj": "2026-12-11T14:01:09",
+ "date_publication": "2026-12-11T14:05:00",
+ "date_maj": "2026-12-11T14:15:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "88b2e6fb43b4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T13:50:00",
-    "date_maj": "2026-12-11T14:01:09",
+    "date_publication": "2026-12-11T14:05:00",
+    "date_maj": "2026-12-11T14:15:44",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.8546,
      46.98437
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
-    "sens": "sud-nord",
-    "direction": "Nevers → Paris",
-    "pr_debut": "97+250",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Myennes",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A77, de Nevers vers Paris (sens sud-nord), au PR 97+250, à Myennes, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "02c986df3276",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-11T13:50:00",
-    "date_maj": "2026-12-11T14:01:09",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.93882,
-     47.45526
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T13:50:00",
-    "date_maj": "2026-12-11T14:01:09",
+    "date_publication": "2026-12-11T14:05:00",
+    "date_maj": "2026-12-11T14:15:44",
     "precision": "commune"
    },
    "geometry": {
