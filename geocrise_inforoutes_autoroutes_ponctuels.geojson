@@ -1,40 +1,74 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T09:35:00",
- "date_maj": "2026-12-11T09:45:41",
+ "date_publication": "2026-12-11T09:50:00",
+ "date_maj": "2026-12-11T10:01:15",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
     "signale": "non",
     "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "359+500",
-    "pr_fin": "359+600",
-    "longueur_km": 0.1,
-    "commune": "Tournus",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "251+175",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thorey-sous-Charny",
     "commune_fin": "",
-    "heure_evt": "2026-12-11T08:57:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 8h57, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 359+500 et 359+600 (sur 0,1 km), à Tournus, Sur voie de gauche, La mesure est obligatoire ; À 8h58, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 359+700 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d99f8478a41a",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T09:35:00",
-    "date_maj": "2026-12-11T09:45:41",
+    "texte": "Animal errant, A6 (deux sens), au PR 251+175, à Thorey-sous-Charny ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ddc26bfb58cf",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-11T09:50:00",
+    "date_maj": "2026-12-11T10:01:15",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.89504,
-     46.56883
+     4.45739,
+     47.33208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "292+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Savigny-lès-Beaune",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 292+300, à Savigny-lès-Beaune ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "dc25b3a47334",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-11T09:50:00",
+    "date_maj": "2026-12-11T10:01:15",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.79446,
+     47.07968
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T09:35:00",
-    "date_maj": "2026-12-11T09:45:41",
+    "date_publication": "2026-12-11T09:50:00",
+    "date_maj": "2026-12-11T10:01:15",
     "precision": "commune"
    },
    "geometry": {
