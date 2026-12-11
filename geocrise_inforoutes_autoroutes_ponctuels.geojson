@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T02:20:00",
- "date_maj": "2026-12-11T02:30:53",
+ "date_publication": "2026-12-11T02:35:00",
+ "date_maj": "2026-12-11T02:45:36",
  "features": [
   {
    "type": "Feature",
@@ -10,7 +10,7 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A36",
     "sens": "est-ouest",
     "direction": "Mulhouse → Beaune",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 175+290, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9aec4e1750cb",
+    "texte": "Obstacle, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 175+290, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "19b17a246df7",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T02:20:00",
-    "date_maj": "2026-12-11T02:30:53",
+    "date_publication": "2026-12-11T02:35:00",
+    "date_maj": "2026-12-11T02:45:36",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "7e8b46e861c9",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T02:20:00",
-    "date_maj": "2026-12-11T02:30:53",
+    "date_publication": "2026-12-11T02:35:00",
+    "date_maj": "2026-12-11T02:45:36",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T02:20:00",
-    "date_maj": "2026-12-11T02:30:53",
+    "date_publication": "2026-12-11T02:35:00",
+    "date_maj": "2026-12-11T02:45:36",
     "precision": "commune"
    },
    "geometry": {
