@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T22:20:00",
- "date_maj": "2026-12-11T22:30:51",
+ "date_publication": "2026-12-11T22:35:00",
+ "date_maj": "2026-12-11T22:45:36",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "71+175",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Til-Châtel",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A31 (deux sens), au PR 71+175, à Til-Châtel ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c074eaf451de",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T22:20:00",
-    "date_maj": "2026-12-11T22:30:51",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.19545,
-     47.5234
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T22:20:00",
-    "date_maj": "2026-12-11T22:30:51",
+    "date_publication": "2026-12-11T22:35:00",
+    "date_maj": "2026-12-11T22:45:36",
     "precision": "commune"
    },
    "geometry": {
