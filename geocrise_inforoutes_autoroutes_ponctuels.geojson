@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T14:35:00",
- "date_maj": "2026-12-11T14:45:40",
+ "date_publication": "2026-12-11T14:50:00",
+ "date_maj": "2026-12-11T15:01:13",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "308+700",
-    "pr_fin": "309",
-    "longueur_km": 0.3,
-    "commune": "Montagny-lès-Beaune",
-    "commune_fin": "",
-    "heure_evt": "2026-12-11T13:33:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 13h33, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 308+700 et 309 (sur 0,3 km), à Montagny-lès-Beaune, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ee74d2d7bb84",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T14:35:00",
-    "date_maj": "2026-12-11T14:45:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.8546,
-     46.98437
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T14:35:00",
-    "date_maj": "2026-12-11T14:45:40",
+    "date_publication": "2026-12-11T14:50:00",
+    "date_maj": "2026-12-11T15:01:13",
     "precision": "commune"
    },
    "geometry": {
