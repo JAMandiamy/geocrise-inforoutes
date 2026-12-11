@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-11T05:20:00",
- "date_maj": "2026-12-11T05:30:49",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "374+900",
-    "pr_fin": "376+100",
-    "longueur_km": 1.2,
-    "commune": "Saint-Albain",
-    "commune_fin": "La Salle",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 374+900 et 376+100 (sur 1,2 km), de Saint-Albain à La Salle, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7e8b46e861c9",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T05:20:00",
-    "date_maj": "2026-12-11T05:30:49",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      4.86993,
-      46.42525
-     ],
-     [
-      4.8597,
-      46.4079
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-11T05:35:00",
+ "date_maj": "2026-12-11T05:45:50",
+ "features": []
 }
