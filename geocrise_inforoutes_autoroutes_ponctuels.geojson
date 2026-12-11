@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T13:35:00",
- "date_maj": "2026-12-11T13:45:43",
+ "date_publication": "2026-12-11T13:50:00",
+ "date_maj": "2026-12-11T14:01:09",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "88b2e6fb43b4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T13:35:00",
-    "date_maj": "2026-12-11T13:45:43",
+    "date_publication": "2026-12-11T13:50:00",
+    "date_maj": "2026-12-11T14:01:09",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "02c986df3276",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-11T13:35:00",
-    "date_maj": "2026-12-11T13:45:43",
+    "date_publication": "2026-12-11T13:50:00",
+    "date_maj": "2026-12-11T14:01:09",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T13:35:00",
-    "date_maj": "2026-12-11T13:45:43",
+    "date_publication": "2026-12-11T13:50:00",
+    "date_maj": "2026-12-11T14:01:09",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "382+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 382+700, à Mâcon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "712ee4337e25",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T13:35:00",
-    "date_maj": "2026-12-11T13:45:43",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83514,
-     46.36224
     ]
    }
   }
