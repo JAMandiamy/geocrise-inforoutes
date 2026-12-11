@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T16:50:00",
- "date_maj": "2026-12-11T17:01:05",
+ "date_publication": "2026-12-11T17:05:00",
+ "date_maj": "2026-12-11T17:15:36",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "5b107522e706",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-11T16:50:00",
-    "date_maj": "2026-12-11T17:01:05",
+    "date_publication": "2026-12-11T17:05:00",
+    "date_maj": "2026-12-11T17:15:36",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.20479,
      47.60363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A77",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "114+764",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Pouilly-sur-Loire",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A77 (deux sens), au PR 114+764, à Pouilly-sur-Loire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ce5cbd1ea672",
+    "dep": "58",
+    "nom_dep": "Nièvre",
+    "date_publication": "2026-12-11T17:05:00",
+    "date_maj": "2026-12-11T17:15:36",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.98989,
+     47.28065
     ]
    }
   },
@@ -56,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Paris vers Lyon (sens nord-sud), au PR 319, à Chagny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "41e1f66e97e3",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 319, à Chagny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "14fe9ca6c811",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T16:50:00",
-    "date_maj": "2026-12-11T17:01:05",
+    "date_publication": "2026-12-11T17:05:00",
+    "date_maj": "2026-12-11T17:15:36",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T16:50:00",
-    "date_maj": "2026-12-11T17:01:05",
+    "date_publication": "2026-12-11T17:05:00",
+    "date_maj": "2026-12-11T17:15:36",
     "precision": "commune"
    },
    "geometry": {
