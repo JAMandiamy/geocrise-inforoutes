@@ -1,9 +1,77 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T15:35:00",
- "date_maj": "2026-12-11T15:45:37",
+ "date_publication": "2026-12-11T15:50:00",
+ "date_maj": "2026-12-11T16:01:10",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "191+600",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Pagny-le-Château",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 191+600, à Pagny-le-Château ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "875097c4a107",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-11T15:50:00",
+    "date_maj": "2026-12-11T16:01:10",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.20436,
+     47.04816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "222+600",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Époisses",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 222+600, à Époisses, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9fb16d146240",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-11T15:50:00",
+    "date_maj": "2026-12-11T16:01:10",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1703,
+     47.50621
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T15:35:00",
-    "date_maj": "2026-12-11T15:45:37",
+    "date_publication": "2026-12-11T15:50:00",
+    "date_maj": "2026-12-11T16:01:10",
     "precision": "commune"
    },
    "geometry": {
