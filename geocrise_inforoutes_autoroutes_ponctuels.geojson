@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-11T04:50:00",
- "date_maj": "2026-12-11T05:01:08",
+ "date_publication": "2026-12-11T05:05:00",
+ "date_maj": "2026-12-11T05:15:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "7e8b46e861c9",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T04:50:00",
-    "date_maj": "2026-12-11T05:01:08",
+    "date_publication": "2026-12-11T05:05:00",
+    "date_maj": "2026-12-11T05:15:39",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-11T04:50:00",
-    "date_maj": "2026-12-11T05:01:08",
+    "date_publication": "2026-12-11T05:05:00",
+    "date_maj": "2026-12-11T05:15:39",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "165",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Venoy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 165, à Venoy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a540491ab9be",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-11T05:05:00",
+    "date_maj": "2026-12-11T05:15:39",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.64874,
+     47.80811
     ]
    }
   }
