@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T09:50:00",
- "date_maj": "2026-12-12T10:01:00",
+ "date_publication": "2026-12-12T10:05:00",
+ "date_maj": "2026-12-12T10:15:36",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T09:50:00",
-    "date_maj": "2026-12-12T10:01:00",
+    "date_publication": "2026-12-12T10:05:00",
+    "date_maj": "2026-12-12T10:15:36",
     "precision": "commune"
    },
    "geometry": {
@@ -44,31 +44,31 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "112",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Piffonds",
-    "commune_fin": "",
+    "pr_debut": "111",
+    "pr_fin": "112",
+    "longueur_km": 1.0,
+    "commune": "Savigny-sur-Clairis",
+    "commune_fin": "Piffonds",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 112, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "12079bac46b8",
+    "texte": "Accident, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, au PR 112, à Piffonds, Sur voie de droite ; Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111 et 112 (sur 1,0 km), de Savigny-sur-Clairis à Piffonds, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "28701e20c338",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-12T09:50:00",
-    "date_maj": "2026-12-12T10:01:00",
-    "precision": "commune"
+    "date_publication": "2026-12-12T10:05:00",
+    "date_maj": "2026-12-12T10:15:36",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.14669,
-     48.05714
+     3.1135450000000002,
+     48.067175
     ]
    }
   }
