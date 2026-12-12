@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
  "date_publication": "2026-12-12T18:35:00",
- "date_maj": "2026-12-12T18:45:37",
+ "date_maj": "2026-12-12T19:00:59",
  "features": [
   {
    "type": "Feature",
@@ -27,7 +27,7 @@
     "dep": "58",
     "nom_dep": "Nièvre",
     "date_publication": "2026-12-12T18:35:00",
-    "date_maj": "2026-12-12T18:45:37",
+    "date_maj": "2026-12-12T19:00:59",
     "precision": "commune"
    },
    "geometry": {
@@ -61,7 +61,7 @@
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
     "date_publication": "2026-12-12T18:35:00",
-    "date_maj": "2026-12-12T18:45:37",
+    "date_maj": "2026-12-12T19:00:59",
     "precision": "commune"
    },
    "geometry": {
@@ -95,7 +95,7 @@
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
     "date_publication": "2026-12-12T18:35:00",
-    "date_maj": "2026-12-12T18:45:37",
+    "date_maj": "2026-12-12T19:00:59",
     "precision": "commune"
    },
    "geometry": {
