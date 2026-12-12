@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T02:35:00",
- "date_maj": "2026-12-12T02:45:45",
+ "date_publication": "2026-12-12T02:50:00",
+ "date_maj": "2026-12-12T03:01:08",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T02:35:00",
-    "date_maj": "2026-12-12T02:45:45",
+    "date_publication": "2026-12-12T02:50:00",
+    "date_maj": "2026-12-12T03:01:08",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "119",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Condal",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 119, à Condal, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4fbe676a1e82",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T02:35:00",
-    "date_maj": "2026-12-12T02:45:45",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.27961,
-     46.46851
     ]
    }
   },
@@ -94,8 +60,42 @@
     "evt_id": "c6a68fb7b665",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T02:35:00",
-    "date_maj": "2026-12-12T02:45:45",
+    "date_publication": "2026-12-12T02:50:00",
+    "date_maj": "2026-12-12T03:01:08",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.27961,
+     46.46851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "119",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Condal",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 119, à Condal, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4fbe676a1e82",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-12T02:50:00",
+    "date_maj": "2026-12-12T03:01:08",
     "precision": "commune"
    },
    "geometry": {
