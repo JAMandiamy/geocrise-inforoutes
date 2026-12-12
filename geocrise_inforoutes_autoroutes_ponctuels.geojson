@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T15:05:00",
- "date_maj": "2026-12-12T15:15:39",
+ "date_publication": "2026-12-12T15:20:00",
+ "date_maj": "2026-12-12T15:30:49",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "207+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Argilly",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 207+700, à Argilly ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9380331e9976",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T15:05:00",
-    "date_maj": "2026-12-12T15:15:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.02386,
-     47.0655
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "742180703ed0",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T15:05:00",
-    "date_maj": "2026-12-12T15:15:39",
+    "date_publication": "2026-12-12T15:20:00",
+    "date_maj": "2026-12-12T15:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +35,40 @@
     "coordinates": [
      5.16414,
      47.0223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "358+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Tournus",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 358+700, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3a904be3c6b7",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-12T15:20:00",
+    "date_maj": "2026-12-12T15:30:49",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89504,
+     46.56883
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T15:05:00",
-    "date_maj": "2026-12-12T15:15:39",
+    "date_publication": "2026-12-12T15:20:00",
+    "date_maj": "2026-12-12T15:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "92d829530a88",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T15:05:00",
-    "date_maj": "2026-12-12T15:15:39",
+    "date_publication": "2026-12-12T15:20:00",
+    "date_maj": "2026-12-12T15:30:49",
     "precision": "commune"
    },
    "geometry": {
