@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T13:50:00",
- "date_maj": "2026-12-12T14:01:01",
+ "date_publication": "2026-12-12T14:05:00",
+ "date_maj": "2026-12-12T14:15:36",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté - bus",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "244",
-    "pr_fin": "244+200",
-    "longueur_km": 0.2,
-    "commune": "Nan-sous-Thil",
-    "commune_fin": "Clamerey",
-    "heure_evt": "2026-12-12T12:49:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 12h49, Véhicule arrêté - bus, A6, de Paris vers Lyon (sens nord-sud), au PR 244+100, à Clamerey, Sur bande d'arrêt d'urgence ; À 12h50, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 244 et 244+200 (sur 0,2 km), de Nan-sous-Thil à Clamerey, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0fe022faf58a",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T13:50:00",
-    "date_maj": "2026-12-12T14:01:01",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.401104999999999,
-     47.386984999999996
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T13:50:00",
-    "date_maj": "2026-12-12T14:01:01",
+    "date_publication": "2026-12-12T14:05:00",
+    "date_maj": "2026-12-12T14:15:36",
     "precision": "commune"
    },
    "geometry": {
