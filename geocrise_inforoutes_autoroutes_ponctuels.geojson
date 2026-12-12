@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T14:35:00",
- "date_maj": "2026-12-12T14:45:43",
+ "date_publication": "2026-12-12T14:50:00",
+ "date_maj": "2026-12-12T15:00:59",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "302+550",
-    "pr_fin": "302+400",
-    "longueur_km": 0.2,
-    "commune": "Beaune",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "207+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Argilly",
     "commune_fin": "",
-    "heure_evt": "2026-12-12T14:14:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h14, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 302+400, à Beaune, Sur bande d'arrêt d'urgence ; À 14h22, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 302+550 et 302+400 (sur 0,2 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "11932f44a30f",
+    "texte": "Obstacle, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 207+700, à Argilly ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9380331e9976",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T14:35:00",
-    "date_maj": "2026-12-12T14:45:43",
+    "date_publication": "2026-12-12T14:50:00",
+    "date_maj": "2026-12-12T15:00:59",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.83008,
-     47.02744
+     5.02386,
+     47.0655
     ]
    }
   },
@@ -42,7 +42,7 @@
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A36",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 196+100, à Chamblanc, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b971106f2cad",
+    "texte": "Véhicule arrêté - VL, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 196+100, à Chamblanc, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "742180703ed0",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T14:35:00",
-    "date_maj": "2026-12-12T14:45:43",
+    "date_publication": "2026-12-12T14:50:00",
+    "date_maj": "2026-12-12T15:00:59",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T14:35:00",
-    "date_maj": "2026-12-12T14:45:43",
+    "date_publication": "2026-12-12T14:50:00",
+    "date_maj": "2026-12-12T15:00:59",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "346+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Laives",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 346+800, à Laives, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "92d829530a88",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-12T14:50:00",
+    "date_maj": "2026-12-12T15:00:59",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83571,
+     46.65443
     ]
    }
   }
