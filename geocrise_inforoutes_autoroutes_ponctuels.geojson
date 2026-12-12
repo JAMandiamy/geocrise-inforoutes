@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T22:35:00",
- "date_maj": "2026-12-12T22:45:39",
+ "date_publication": "2026-12-12T22:50:00",
+ "date_maj": "2026-12-12T23:00:59",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T22:35:00",
-    "date_maj": "2026-12-12T22:45:39",
+    "date_publication": "2026-12-12T22:50:00",
+    "date_maj": "2026-12-12T23:00:59",
     "precision": "commune"
    },
    "geometry": {
@@ -41,7 +41,41 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A5",
+    "sens": "ouest-est",
+    "direction": "Paris → Dijon",
+    "pr_debut": "62+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "La Chapelle-sur-Oreuse",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A5, de Paris vers Dijon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 62+500, à La Chapelle-sur-Oreuse, Sur voie de droite, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e4b4f00d3a12",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-12T22:50:00",
+    "date_maj": "2026-12-12T23:00:59",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.3016,
+     48.2955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
     "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
@@ -53,15 +87,15 @@
     "longueur_km": "",
     "commune": "Nitry",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-12T22:45:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 184, à Nitry, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "92b7ded9a1be",
+    "texte": "À 22h45, Véhicule arrêté - VL, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 184, à Nitry, Sur bande d'arrêt d'urgence ; À 22h47, Réduction du nombre de voies, applicable à tous les véhicules, au PR 184, Sur voie de droite, sur bande d'arrêt d'urgence, sur accotement, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9967b227f25f",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-12T22:35:00",
-    "date_maj": "2026-12-12T22:45:39",
+    "date_publication": "2026-12-12T22:50:00",
+    "date_maj": "2026-12-12T23:00:59",
     "precision": "commune"
    },
    "geometry": {
