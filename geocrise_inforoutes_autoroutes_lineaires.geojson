@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-12T10:50:00",
- "date_maj": "2026-12-12T11:15:34",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "111",
-    "pr_fin": "112",
-    "longueur_km": 1.0,
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "Piffonds",
-    "heure_evt": "2026-12-12T10:01:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 10h01, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 111 et 112 (sur 1,0 km), de Savigny-sur-Clairis à Piffonds, Sur voie de droite, La mesure est obligatoire ; À 10h21, Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 112, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ffd494cd9b9e",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-12T10:50:00",
-    "date_maj": "2026-12-12T11:15:34",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      3.0804,
-      48.07721
-     ],
-     [
-      3.14669,
-      48.05714
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-12T11:20:00",
+ "date_maj": "2026-12-12T11:30:54",
+ "features": []
 }

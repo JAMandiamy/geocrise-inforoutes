@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T10:50:00",
- "date_maj": "2026-12-12T11:15:34",
+ "date_publication": "2026-12-12T11:20:00",
+ "date_maj": "2026-12-12T11:30:54",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "238+500",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "45+600",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Roilly",
+    "commune": "Arc-sur-Tille",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 238+500, à Roilly, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "23197d43f0e5",
+    "texte": "Obstacle - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 45+600, à Arc-sur-Tille ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "65d8863779eb",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-12T10:50:00",
-    "date_maj": "2026-12-12T11:15:34",
+    "date_publication": "2026-12-12T11:20:00",
+    "date_maj": "2026-12-12T11:30:54",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.34029,
-     47.41654
+     5.20203,
+     47.33945
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T10:50:00",
-    "date_maj": "2026-12-12T11:15:34",
+    "date_publication": "2026-12-12T11:20:00",
+    "date_maj": "2026-12-12T11:30:54",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "111",
-    "pr_fin": "112",
-    "longueur_km": 1.0,
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "Piffonds",
-    "heure_evt": "2026-12-12T10:01:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 10h01, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 111 et 112 (sur 1,0 km), de Savigny-sur-Clairis à Piffonds, Sur voie de droite, La mesure est obligatoire ; À 10h21, Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 112, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ffd494cd9b9e",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-12T10:50:00",
-    "date_maj": "2026-12-12T11:15:34",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.1135450000000002,
-     48.067175
     ]
    }
   }
