@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-12T22:05:00",
- "date_maj": "2026-12-12T22:30:48",
+ "date_publication": "2026-12-12T22:35:00",
+ "date_maj": "2026-12-12T22:45:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-12T22:05:00",
-    "date_maj": "2026-12-12T22:30:48",
+    "date_publication": "2026-12-12T22:35:00",
+    "date_maj": "2026-12-12T22:45:39",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "184",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Nitry",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 184, à Nitry, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "92b7ded9a1be",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-12T22:35:00",
+    "date_maj": "2026-12-12T22:45:39",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.8787,
+     47.67598
     ]
    }
   }
