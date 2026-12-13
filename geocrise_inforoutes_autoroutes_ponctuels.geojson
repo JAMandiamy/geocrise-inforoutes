@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T23:20:00",
- "date_maj": "2026-12-13T23:30:54",
+ "date_publication": "2026-12-13T23:35:00",
+ "date_maj": "2026-12-13T23:45:34",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal écrasé",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "367+217",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Montbellet",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal écrasé - Événement signalé, A6 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 367+217, à Montbellet ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "992d30b22f98",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-13T23:35:00",
+    "date_maj": "2026-12-13T23:45:34",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87944,
+     46.47085
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T23:20:00",
-    "date_maj": "2026-12-13T23:30:54",
+    "date_publication": "2026-12-13T23:35:00",
+    "date_maj": "2026-12-13T23:45:34",
     "precision": "commune"
    },
    "geometry": {
