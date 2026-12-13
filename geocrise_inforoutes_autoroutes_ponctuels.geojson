@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T17:05:00",
- "date_maj": "2026-12-13T17:15:36",
+ "date_publication": "2026-12-13T17:20:00",
+ "date_maj": "2026-12-13T17:30:48",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "320+110",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Demigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 320+110, à Demigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4cb2005b0e3d",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T17:05:00",
-    "date_maj": "2026-12-13T17:15:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.85392,
-     46.91382
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T17:05:00",
-    "date_maj": "2026-12-13T17:15:36",
+    "date_publication": "2026-12-13T17:20:00",
+    "date_maj": "2026-12-13T17:30:48",
     "precision": "commune"
    },
    "geometry": {
