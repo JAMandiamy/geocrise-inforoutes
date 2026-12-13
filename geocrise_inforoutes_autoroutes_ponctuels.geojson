@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T18:35:00",
- "date_maj": "2026-12-13T19:01:01",
+ "date_publication": "2026-12-13T19:05:00",
+ "date_maj": "2026-12-13T19:15:35",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "30+900",
-    "pr_fin": "31+400",
-    "longueur_km": 0.5,
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "2026-12-13T18:14:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 18h14, Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 31+400, à Flagey-lès-Auxonne, Sur voie de droite, sur bande d'arrêt d'urgence ; À 18h18, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), entre les PR 30+900 et 31+400 (sur 0,5 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "72c82c7fe27e",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-13T18:35:00",
-    "date_maj": "2026-12-13T19:01:01",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,42 @@
     "evt_id": "ace04f91bbb9",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-13T18:35:00",
-    "date_maj": "2026-12-13T19:01:01",
+    "date_publication": "2026-12-13T19:05:00",
+    "date_maj": "2026-12-13T19:15:35",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "30+900",
+    "pr_fin": "31+350",
+    "longueur_km": 0.5,
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "2026-12-13T18:35:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 18h35, Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 31+400, à Flagey-lès-Auxonne, Sur voie de droite, sur bande d'arrêt d'urgence ; À 18h39, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), entre les PR 30+900 et 31+350 (sur 0,5 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6d62599ad14b",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-13T19:05:00",
+    "date_maj": "2026-12-13T19:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T18:35:00",
-    "date_maj": "2026-12-13T19:01:01",
+    "date_publication": "2026-12-13T19:05:00",
+    "date_maj": "2026-12-13T19:15:35",
     "precision": "commune"
    },
    "geometry": {
