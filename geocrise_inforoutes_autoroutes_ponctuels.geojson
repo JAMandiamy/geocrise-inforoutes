@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T04:50:00",
- "date_maj": "2026-12-13T05:01:04",
+ "date_publication": "2026-12-13T05:05:00",
+ "date_maj": "2026-12-13T05:15:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T04:50:00",
-    "date_maj": "2026-12-13T05:01:04",
+    "date_publication": "2026-12-13T05:05:00",
+    "date_maj": "2026-12-13T05:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -42,9 +42,9 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 190+100, à Nitry, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9a7540e8f2a7",
+    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 190+100, à Nitry, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "73943cf173ff",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-13T04:50:00",
-    "date_maj": "2026-12-13T05:01:04",
+    "date_publication": "2026-12-13T05:05:00",
+    "date_maj": "2026-12-13T05:15:35",
     "precision": "commune"
    },
    "geometry": {
