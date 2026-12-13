@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T20:05:00",
- "date_maj": "2026-12-13T20:15:37",
+ "date_publication": "2026-12-13T20:20:00",
+ "date_maj": "2026-12-13T20:30:48",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "343",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Ambreuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 343, à Saint-Ambreuil ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c019a285d880",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-13T20:20:00",
+    "date_maj": "2026-12-13T20:30:48",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.81486,
+     46.67905
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T20:05:00",
-    "date_maj": "2026-12-13T20:15:37",
+    "date_publication": "2026-12-13T20:20:00",
+    "date_maj": "2026-12-13T20:30:48",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +69,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "320",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Demigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 320, à Demigny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f8ae16a9663f",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T20:05:00",
-    "date_maj": "2026-12-13T20:15:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.85392,
-     46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule à contre-sens",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A19",
-    "sens": "sud-nord",
-    "direction": "Orléans (A10) → Sens (A5)",
-    "pr_debut": "28+140",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule à contre-sens - Événement signalé, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 28+140, à Savigny-sur-Clairis ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "508881aa8d38",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-13T20:05:00",
-    "date_maj": "2026-12-13T20:15:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.0804,
-     48.07721
     ]
    }
   }
