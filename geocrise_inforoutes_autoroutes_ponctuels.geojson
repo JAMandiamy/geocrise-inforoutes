@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T12:05:00",
- "date_maj": "2026-12-13T12:15:37",
+ "date_publication": "2026-12-13T12:20:00",
+ "date_maj": "2026-12-13T12:30:49",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T12:05:00",
-    "date_maj": "2026-12-13T12:15:37",
+    "date_publication": "2026-12-13T12:20:00",
+    "date_maj": "2026-12-13T12:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -42,67 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "136+900",
-    "pr_fin": "135+480",
-    "longueur_km": 1.5,
-    "commune": "Senan",
-    "commune_fin": "Volgré",
-    "heure_evt": "2026-12-13T11:07:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 11h07, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernée, entre les PR 136+900 et 135+480 (sur 1,5 km), de Senan à Volgré, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5de499408647",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-13T12:05:00",
-    "date_maj": "2026-12-13T12:15:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.36699,
-     47.91877
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "150+800",
+    "pr_debut": "145+300",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Appoigny",
+    "commune": "Fleury-la-Vallée",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 150+800, à Appoigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2f7093b5b101",
+    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 145+300, à Fleury-la-Vallée ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1367aa411857",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-13T12:05:00",
-    "date_maj": "2026-12-13T12:15:37",
+    "date_publication": "2026-12-13T12:20:00",
+    "date_maj": "2026-12-13T12:30:49",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.52221,
-     47.86718
+     3.44777,
+     47.86455
     ]
    }
   }
