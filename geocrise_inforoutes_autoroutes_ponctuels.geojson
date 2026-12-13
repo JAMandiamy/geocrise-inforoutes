@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T11:05:00",
- "date_maj": "2026-12-13T11:15:49",
+ "date_publication": "2026-12-13T11:20:00",
+ "date_maj": "2026-12-13T11:30:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T11:05:00",
-    "date_maj": "2026-12-13T11:15:49",
+    "date_publication": "2026-12-13T11:20:00",
+    "date_maj": "2026-12-13T11:30:48",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "136+900",
+    "pr_fin": "135+480",
+    "longueur_km": 1.5,
+    "commune": "Senan",
+    "commune_fin": "Volgré",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 136+900 et 135+480 (sur 1,5 km), de Senan à Volgré, Sur voie de droite, La mesure est obligatoire ; Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 135+480, à Volgré, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "dc5bec81870f",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-13T11:20:00",
+    "date_maj": "2026-12-13T11:30:48",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.36699,
+     47.91877
     ]
    }
   }
