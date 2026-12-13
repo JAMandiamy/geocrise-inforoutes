@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T20:50:00",
- "date_maj": "2026-12-13T21:01:01",
+ "date_publication": "2026-12-13T21:05:00",
+ "date_maj": "2026-12-13T21:15:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "59978b2e4c5a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-13T20:50:00",
-    "date_maj": "2026-12-13T21:01:01",
+    "date_publication": "2026-12-13T21:05:00",
+    "date_maj": "2026-12-13T21:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.20203,
      47.33945
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "343",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Ambreuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 343, à Saint-Ambreuil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c019a285d880",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T20:50:00",
-    "date_maj": "2026-12-13T21:01:01",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.81486,
-     46.67905
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T20:50:00",
-    "date_maj": "2026-12-13T21:01:01",
+    "date_publication": "2026-12-13T21:05:00",
+    "date_maj": "2026-12-13T21:15:38",
     "precision": "commune"
    },
    "geometry": {
