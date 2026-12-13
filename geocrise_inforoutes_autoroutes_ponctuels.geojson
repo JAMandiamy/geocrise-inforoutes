@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T13:05:00",
- "date_maj": "2026-12-13T13:15:35",
+ "date_publication": "2026-12-13T13:20:00",
+ "date_maj": "2026-12-13T13:30:56",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T13:05:00",
-    "date_maj": "2026-12-13T13:15:35",
+    "date_publication": "2026-12-13T13:20:00",
+    "date_maj": "2026-12-13T13:30:56",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "145+300",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Fleury-la-Vallée",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 145+300, à Fleury-la-Vallée ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1367aa411857",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-13T13:05:00",
-    "date_maj": "2026-12-13T13:15:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.44777,
-     47.86455
     ]
    }
   }
