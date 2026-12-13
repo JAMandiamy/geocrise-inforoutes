@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T19:50:00",
- "date_maj": "2026-12-13T20:01:02",
+ "date_publication": "2026-12-13T20:05:00",
+ "date_maj": "2026-12-13T20:15:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T19:50:00",
-    "date_maj": "2026-12-13T20:01:02",
+    "date_publication": "2026-12-13T20:05:00",
+    "date_maj": "2026-12-13T20:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "f8ae16a9663f",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T19:50:00",
-    "date_maj": "2026-12-13T20:01:02",
+    "date_publication": "2026-12-13T20:05:00",
+    "date_maj": "2026-12-13T20:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A19",
+    "sens": "sud-nord",
+    "direction": "Orléans (A10) → Sens (A5)",
+    "pr_debut": "28+140",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Savigny-sur-Clairis",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule à contre-sens - Événement signalé, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 28+140, à Savigny-sur-Clairis ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "508881aa8d38",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-13T20:05:00",
+    "date_maj": "2026-12-13T20:15:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.0804,
+     48.07721
     ]
    }
   }
