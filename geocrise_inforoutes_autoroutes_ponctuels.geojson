@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-13T21:05:00",
- "date_maj": "2026-12-13T21:15:38",
+ "date_publication": "2026-12-13T21:20:00",
+ "date_maj": "2026-12-13T21:30:54",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "47+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Arc-sur-Tille",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 47+100, à Arc-sur-Tille, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "59978b2e4c5a",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-13T21:05:00",
-    "date_maj": "2026-12-13T21:15:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.20203,
-     47.33945
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-13T21:05:00",
-    "date_maj": "2026-12-13T21:15:38",
+    "date_publication": "2026-12-13T21:20:00",
+    "date_maj": "2026-12-13T21:30:54",
     "precision": "commune"
    },
    "geometry": {
