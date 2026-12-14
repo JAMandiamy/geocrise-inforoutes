@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T15:35:00",
- "date_maj": "2026-12-14T15:45:46",
+ "date_publication": "2026-12-14T15:50:00",
+ "date_maj": "2026-12-14T16:01:13",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "2cd12ee0eff8",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T15:35:00",
-    "date_maj": "2026-12-14T15:45:46",
+    "date_publication": "2026-12-14T15:50:00",
+    "date_maj": "2026-12-14T16:01:13",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T15:35:00",
-    "date_maj": "2026-12-14T15:45:46",
+    "date_publication": "2026-12-14T15:50:00",
+    "date_maj": "2026-12-14T16:01:13",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A5",
-    "sens": "est-ouest",
-    "direction": "Dijon → Paris",
-    "pr_debut": "51+600",
-    "pr_fin": "51+250",
-    "longueur_km": 0.4,
-    "commune": "Courlon-sur-Yonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A5, de Dijon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 51+600 et 51+250 (sur 0,4 km), à Courlon-sur-Yonne, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; Véhicule arrêté, A5, de Dijon vers Paris (sens est-ouest), au PR 51+300, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "da079ed56b7a",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-14T15:35:00",
-    "date_maj": "2026-12-14T15:45:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.17619,
-     48.34398
     ]
    }
   }
