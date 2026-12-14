@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T12:35:00",
- "date_maj": "2026-12-14T12:45:41",
+ "date_publication": "2026-12-14T12:50:00",
+ "date_maj": "2026-12-14T13:01:26",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T12:35:00",
-    "date_maj": "2026-12-14T12:45:41",
+    "date_publication": "2026-12-14T12:50:00",
+    "date_maj": "2026-12-14T13:01:26",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A406",
-    "sens": "ouest-est",
-    "direction": "Mâcon → Bourg-en-Bresse",
-    "pr_debut": "10+67",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A406, de Mâcon vers Bourg-en-Bresse (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 10+67, à Mâcon, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "640e3e9d9b9d",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T12:35:00",
-    "date_maj": "2026-12-14T12:45:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83514,
-     46.36224
     ]
    }
   }
