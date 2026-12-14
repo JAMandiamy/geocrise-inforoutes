@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T21:05:00",
- "date_maj": "2026-12-14T21:15:36",
+ "date_publication": "2026-12-14T21:20:00",
+ "date_maj": "2026-12-14T21:30:52",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "67+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Til-Châtel",
+    "commune_fin": "",
+    "heure_evt": "2026-12-14T21:14:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 21h14, Accident, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 67+500, à Til-Châtel, Sur voie de droite, sur bande d'arrêt d'urgence ; À 21h17, Obstacle, au PR 67+500 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c4ba0fd002ba",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-14T21:20:00",
+    "date_maj": "2026-12-14T21:30:52",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.19545,
+     47.5234
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T21:05:00",
-    "date_maj": "2026-12-14T21:15:36",
+    "date_publication": "2026-12-14T21:20:00",
+    "date_maj": "2026-12-14T21:30:52",
     "precision": "commune"
    },
    "geometry": {
@@ -44,7 +78,7 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -56,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 114+949, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0902e792084f",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 114+949, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3052b4ca379c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-14T21:05:00",
-    "date_maj": "2026-12-14T21:15:36",
+    "date_publication": "2026-12-14T21:20:00",
+    "date_maj": "2026-12-14T21:30:52",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "7efc2f7d1935",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-14T21:05:00",
-    "date_maj": "2026-12-14T21:15:36",
+    "date_publication": "2026-12-14T21:20:00",
+    "date_maj": "2026-12-14T21:30:52",
     "precision": "commune"
    },
    "geometry": {
