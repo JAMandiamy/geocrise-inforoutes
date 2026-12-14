@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T08:35:00",
- "date_maj": "2026-12-14T08:45:44",
+ "date_publication": "2026-12-14T08:50:00",
+ "date_maj": "2026-12-14T09:01:11",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "320",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Demigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 320, à Demigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d40e993dc6d7",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T08:35:00",
-    "date_maj": "2026-12-14T08:45:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.85392,
-     46.91382
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T08:35:00",
-    "date_maj": "2026-12-14T08:45:44",
+    "date_publication": "2026-12-14T08:50:00",
+    "date_maj": "2026-12-14T09:01:11",
     "precision": "commune"
    },
    "geometry": {
