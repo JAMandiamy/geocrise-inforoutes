@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T09:05:00",
- "date_maj": "2026-12-14T09:15:43",
+ "date_publication": "2026-12-14T09:20:00",
+ "date_maj": "2026-12-14T09:30:51",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T09:05:00",
-    "date_maj": "2026-12-14T09:15:43",
+    "date_publication": "2026-12-14T09:20:00",
+    "date_maj": "2026-12-14T09:30:51",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "55+100",
+    "pr_fin": "54+500",
+    "longueur_km": 0.6,
+    "commune": "Serbonnes",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A5, de Dijon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernée, entre les PR 55+100 et 54+500 (sur 0,6 km), à Serbonnes, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ef1db23e3a3e",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-14T09:20:00",
+    "date_maj": "2026-12-14T09:30:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.20527,
+     48.3274
     ]
    }
   }
