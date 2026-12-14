@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T15:50:00",
- "date_maj": "2026-12-14T16:01:13",
+ "date_publication": "2026-12-14T16:05:00",
+ "date_maj": "2026-12-14T16:15:46",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "345+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Beaumont-sur-Grosne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 345+100, à Beaumont-sur-Grosne ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2cd12ee0eff8",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T15:50:00",
-    "date_maj": "2026-12-14T16:01:13",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86115,
-     46.66918
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T15:50:00",
-    "date_maj": "2026-12-14T16:01:13",
+    "date_publication": "2026-12-14T16:05:00",
+    "date_maj": "2026-12-14T16:15:46",
     "precision": "commune"
    },
    "geometry": {
