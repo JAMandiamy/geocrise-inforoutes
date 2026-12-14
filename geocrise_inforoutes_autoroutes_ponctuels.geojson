@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T20:35:00",
- "date_maj": "2026-12-14T20:45:48",
+ "date_publication": "2026-12-14T20:50:00",
+ "date_maj": "2026-12-14T21:01:02",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T20:35:00",
-    "date_maj": "2026-12-14T20:45:48",
+    "date_publication": "2026-12-14T20:50:00",
+    "date_maj": "2026-12-14T21:01:02",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "208+347",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sauvigny-le-Bois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 208+347, à Sauvigny-le-Bois ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7efc2f7d1935",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-14T20:50:00",
+    "date_maj": "2026-12-14T21:01:02",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.96242,
+     47.5131
     ]
    }
   }
