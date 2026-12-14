@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T05:05:00",
- "date_maj": "2026-12-14T05:15:35",
+ "date_publication": "2026-12-14T05:35:00",
+ "date_maj": "2026-12-14T05:36:59",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "388",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Charnay-lès-Mâcon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 388, à Charnay-lès-Mâcon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fb02d629022b",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-14T05:35:00",
+    "date_maj": "2026-12-14T05:36:59",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.79099,
+     46.30523
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T05:05:00",
-    "date_maj": "2026-12-14T05:15:35",
+    "date_publication": "2026-12-14T05:35:00",
+    "date_maj": "2026-12-14T05:36:59",
     "precision": "commune"
    },
    "geometry": {
