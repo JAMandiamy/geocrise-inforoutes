@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-14T16:35:00",
- "date_maj": "2026-12-14T16:45:37",
+ "date_publication": "2026-12-14T17:05:00",
+ "date_maj": "2026-12-14T17:07:20",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-14T16:35:00",
-    "date_maj": "2026-12-14T16:45:37",
+    "date_publication": "2026-12-14T17:05:00",
+    "date_maj": "2026-12-14T17:07:20",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A5",
+    "sens": "ouest-est",
+    "direction": "Paris → Dijon",
+    "pr_debut": "70+400",
+    "pr_fin": "70+500",
+    "longueur_km": 0.1,
+    "commune": "Voisines",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A5, de Paris vers Dijon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, entre les PR 70+400 et 70+500 (sur 0,1 km), à Voisines ; À 17h00, Véhicule arrêté, A5, de Paris vers Dijon (sens ouest-est), au PR 70+500, Sur bande d'arrêt d'urgence ; À 17h01, Réduction du nombre de voies, applicable à tous les véhicules, A5, de Paris vers Dijon (sens ouest-est), entre les PR 70+300 et 70+500 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "993c7318b2a0",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-14T17:05:00",
+    "date_maj": "2026-12-14T17:07:20",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.41112,
+     48.25547
     ]
    }
   }
