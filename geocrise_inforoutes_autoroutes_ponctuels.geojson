@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T20:20:00",
- "date_maj": "2026-12-15T20:30:44",
+ "date_publication": "2026-12-15T20:35:00",
+ "date_maj": "2026-12-15T20:45:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "d9b17aa053fd",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T20:20:00",
-    "date_maj": "2026-12-15T20:30:44",
+    "date_publication": "2026-12-15T20:35:00",
+    "date_maj": "2026-12-15T20:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.99316,
      47.17507
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "291",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Bessey-en-Chaume",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 291, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1f0ace3b277c",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-15T20:35:00",
+    "date_maj": "2026-12-15T20:45:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.73968,
+     47.09154
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T20:20:00",
-    "date_maj": "2026-12-15T20:30:44",
+    "date_publication": "2026-12-15T20:35:00",
+    "date_maj": "2026-12-15T20:45:33",
     "precision": "commune"
    },
    "geometry": {
