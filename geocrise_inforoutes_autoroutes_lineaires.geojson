@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-15T18:05:00",
- "date_maj": "2026-12-15T18:15:35",
- "features": []
+ "date_publication": "2026-12-15T18:20:00",
+ "date_maj": "2026-12-15T18:30:48",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "329",
+    "pr_fin": "329+150",
+    "longueur_km": 0.2,
+    "commune": "Champforgeuil",
+    "commune_fin": "Châtenoy-le-Royal",
+    "heure_evt": "2026-12-15T18:12:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 18h12, Accident, 1 PL, 2 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 329+240, à Châtenoy-le-Royal, Sur voie de droite, sur bande d'arrêt d'urgence ; À 18h13, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 329 et 329+150 (sur 0,2 km), de Champforgeuil à Châtenoy-le-Royal, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "afe755b58994",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-15T18:20:00",
+    "date_maj": "2026-12-15T18:30:48",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.82274,
+      46.81345
+     ],
+     [
+      4.81066,
+      46.78994
+     ]
+    ]
+   }
+  }
+ ]
 }
