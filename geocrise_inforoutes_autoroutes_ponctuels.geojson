@@ -1,15 +1,15 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T21:20:00",
- "date_maj": "2026-12-15T21:30:43",
+ "date_publication": "2026-12-15T21:35:00",
+ "date_maj": "2026-12-15T21:45:31",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A31",
     "sens": "nord-sud",
@@ -19,15 +19,15 @@
     "longueur_km": 0.4,
     "commune": "Gilly-lès-Cîteaux",
     "commune_fin": "",
-    "heure_evt": "2026-12-15T20:37:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 20h37, Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 20+300, à Gilly-lès-Cîteaux, Sur bande d'arrêt d'urgence ; À 20h51, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 20+550 et 20+200 (sur 0,4 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b1c5284876ab",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 20+550 et 20+200 (sur 0,4 km), à Gilly-lès-Cîteaux, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "466d234fb727",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T21:20:00",
-    "date_maj": "2026-12-15T21:30:43",
+    "date_publication": "2026-12-15T21:35:00",
+    "date_maj": "2026-12-15T21:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.99316,
      47.17507
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "291+500",
-    "pr_fin": "291",
-    "longueur_km": 0.5,
-    "commune": "Savigny-lès-Beaune",
-    "commune_fin": "Bessey-en-Chaume",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 291, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 291+500 et 291 (sur 0,5 km), de Savigny-lès-Beaune à Bessey-en-Chaume, Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "75532fde8dae",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T21:20:00",
-    "date_maj": "2026-12-15T21:30:43",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.76707,
-     47.08561
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T21:20:00",
-    "date_maj": "2026-12-15T21:30:43",
+    "date_publication": "2026-12-15T21:35:00",
+    "date_maj": "2026-12-15T21:45:31",
     "precision": "commune"
    },
    "geometry": {
