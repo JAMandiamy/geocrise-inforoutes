@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T20:50:00",
- "date_maj": "2026-12-15T21:00:56",
+ "date_publication": "2026-12-15T21:05:00",
+ "date_maj": "2026-12-15T21:15:34",
  "features": [
   {
    "type": "Feature",
@@ -14,20 +14,20 @@
     "route": "A31",
     "sens": "nord-sud",
     "direction": "Luxembourg → Lyon",
-    "pr_debut": "20+650",
-    "pr_fin": "20+300",
+    "pr_debut": "20+550",
+    "pr_fin": "20+200",
     "longueur_km": 0.4,
     "commune": "Gilly-lès-Cîteaux",
     "commune_fin": "",
-    "heure_evt": "2026-12-15T20:33:00",
+    "heure_evt": "2026-12-15T20:37:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 20h33, Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 20+300, à Gilly-lès-Cîteaux, Sur bande d'arrêt d'urgence ; À 20h37, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 20+650 et 20+300 (sur 0,4 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1cd0d021561a",
+    "texte": "À 20h37, Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 20+300, à Gilly-lès-Cîteaux, Sur bande d'arrêt d'urgence ; À 20h51, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 20+550 et 20+200 (sur 0,4 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b1c5284876ab",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T20:50:00",
-    "date_maj": "2026-12-15T21:00:56",
+    "date_publication": "2026-12-15T21:05:00",
+    "date_maj": "2026-12-15T21:15:34",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "75532fde8dae",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T20:50:00",
-    "date_maj": "2026-12-15T21:00:56",
+    "date_publication": "2026-12-15T21:05:00",
+    "date_maj": "2026-12-15T21:15:34",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T20:50:00",
-    "date_maj": "2026-12-15T21:00:56",
+    "date_publication": "2026-12-15T21:05:00",
+    "date_maj": "2026-12-15T21:15:34",
     "precision": "commune"
    },
    "geometry": {
