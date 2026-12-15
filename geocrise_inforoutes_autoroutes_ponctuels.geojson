@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T19:50:00",
- "date_maj": "2026-12-15T20:00:48",
+ "date_publication": "2026-12-15T20:05:00",
+ "date_maj": "2026-12-15T20:15:33",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "20+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Gilly-lès-Cîteaux",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 20+300, à Gilly-lès-Cîteaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d9b17aa053fd",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-15T20:05:00",
+    "date_maj": "2026-12-15T20:15:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.99316,
+     47.17507
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T19:50:00",
-    "date_maj": "2026-12-15T20:00:48",
+    "date_publication": "2026-12-15T20:05:00",
+    "date_maj": "2026-12-15T20:15:33",
     "precision": "commune"
    },
    "geometry": {
