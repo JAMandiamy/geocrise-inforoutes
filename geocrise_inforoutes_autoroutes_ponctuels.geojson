@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T11:50:00",
- "date_maj": "2026-12-15T12:15:35",
+ "date_publication": "2026-12-15T12:20:00",
+ "date_maj": "2026-12-15T12:30:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "d66d4928e6e6",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T11:50:00",
-    "date_maj": "2026-12-15T12:15:35",
+    "date_publication": "2026-12-15T12:20:00",
+    "date_maj": "2026-12-15T12:30:44",
     "precision": "commune"
    },
    "geometry": {
@@ -49,19 +49,19 @@
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
     "pr_debut": "303+200",
-    "pr_fin": "303+300",
-    "longueur_km": 0.1,
+    "pr_fin": "303+450",
+    "longueur_km": 0.3,
     "commune": "Vignoles",
     "commune_fin": "",
-    "heure_evt": "2026-12-15T11:47:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h47, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernéesImpact : voies neutralisées, 2 voies concernées, au PR 303+300, à Vignoles ; À 11h50, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 303+200 et 303+300 (sur 0,1 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1fc2b8f86afa",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernéesImpact : voies neutralisées, 2 voies concernées, au PR 303+450, à Vignoles ; Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 303+200 et 303+450 (sur 0,3 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f117ccd9befa",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T11:50:00",
-    "date_maj": "2026-12-15T12:15:35",
+    "date_publication": "2026-12-15T12:20:00",
+    "date_maj": "2026-12-15T12:30:44",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T11:50:00",
-    "date_maj": "2026-12-15T12:15:35",
+    "date_publication": "2026-12-15T12:20:00",
+    "date_maj": "2026-12-15T12:30:44",
     "precision": "commune"
    },
    "geometry": {
