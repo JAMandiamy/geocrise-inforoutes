@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T04:20:00",
- "date_maj": "2026-12-15T04:45:35",
+ "date_publication": "2026-12-15T04:50:00",
+ "date_maj": "2026-12-15T05:00:59",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "347+900",
+    "pr_fin": "348+100",
+    "longueur_km": 0.2,
+    "commune": "Sennecey-le-Grand",
+    "commune_fin": "",
+    "heure_evt": "2026-12-15T04:48:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 4h48, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 348+35, à Sennecey-le-Grand, Sur bande d'arrêt d'urgence ; À 4h49, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 347+900 et 348+100 (sur 0,2 km), Sur voie de droite, sur bande d'arrêt d'urgence, sur accotement, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "69fc6998934e",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-15T04:50:00",
+    "date_maj": "2026-12-15T05:00:59",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89148,
+     46.63728
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T04:20:00",
-    "date_maj": "2026-12-15T04:45:35",
+    "date_publication": "2026-12-15T04:50:00",
+    "date_maj": "2026-12-15T05:00:59",
     "precision": "commune"
    },
    "geometry": {
