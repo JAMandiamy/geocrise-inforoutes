@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T13:05:00",
- "date_maj": "2026-12-15T13:15:31",
+ "date_publication": "2026-12-15T13:20:00",
+ "date_maj": "2026-12-15T13:30:56",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "d66d4928e6e6",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T13:05:00",
-    "date_maj": "2026-12-15T13:15:31",
+    "date_publication": "2026-12-15T13:20:00",
+    "date_maj": "2026-12-15T13:30:56",
     "precision": "commune"
    },
    "geometry": {
@@ -42,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "274+900",
+    "pr_debut": "353",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Bouhey",
+    "commune": "Boyer",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 274+900, à Bouhey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f6dcf3eb81e2",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T13:05:00",
-    "date_maj": "2026-12-15T13:15:31",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 353, à Boyer ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6ad434a5cf68",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-15T13:20:00",
+    "date_maj": "2026-12-15T13:30:56",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.67545,
-     47.20107
+     4.90365,
+     46.59927
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T13:05:00",
-    "date_maj": "2026-12-15T13:15:31",
+    "date_publication": "2026-12-15T13:20:00",
+    "date_maj": "2026-12-15T13:30:56",
     "precision": "commune"
    },
    "geometry": {
