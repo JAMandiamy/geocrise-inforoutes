@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-15T20:35:00",
- "date_maj": "2026-12-15T20:45:33",
- "features": []
+ "date_publication": "2026-12-15T20:50:00",
+ "date_maj": "2026-12-15T21:00:56",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "291+500",
+    "pr_fin": "291",
+    "longueur_km": 0.5,
+    "commune": "Savigny-lès-Beaune",
+    "commune_fin": "Bessey-en-Chaume",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 291, à Bessey-en-Chaume, Sur bande d'arrêt d'urgence ; Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 291+500 et 291 (sur 0,5 km), de Savigny-lès-Beaune à Bessey-en-Chaume, Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "75532fde8dae",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-15T20:50:00",
+    "date_maj": "2026-12-15T21:00:56",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.79446,
+      47.07968
+     ],
+     [
+      4.73968,
+      47.09154
+     ]
+    ]
+   }
+  }
+ ]
 }
