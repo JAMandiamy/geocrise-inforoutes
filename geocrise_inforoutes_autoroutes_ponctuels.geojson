@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T07:05:00",
- "date_maj": "2026-12-15T07:15:33",
+ "date_publication": "2026-12-15T07:20:00",
+ "date_maj": "2026-12-15T07:30:50",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "296+450",
-    "pr_fin": "296+300",
-    "longueur_km": 0.2,
-    "commune": "Savigny-lès-Beaune",
-    "commune_fin": "",
-    "heure_evt": "2026-12-15T05:37:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 5h37, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 296+450 et 296+300 (sur 0,2 km), à Savigny-lès-Beaune, Sur voie de gauche, La mesure est obligatoire ; À 5h39, Accident, 1 PL, A6, de Lyon vers Paris (sens sud-nord), au PR 296+300 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "29cff8f3fbaf",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-15T07:05:00",
-    "date_maj": "2026-12-15T07:15:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.79446,
-     47.07968
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T07:05:00",
-    "date_maj": "2026-12-15T07:15:33",
+    "date_publication": "2026-12-15T07:20:00",
+    "date_maj": "2026-12-15T07:30:50",
     "precision": "commune"
    },
    "geometry": {
