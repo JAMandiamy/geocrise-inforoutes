@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-15T17:20:00",
- "date_maj": "2026-12-15T17:30:46",
+ "date_publication": "2026-12-15T17:35:00",
+ "date_maj": "2026-12-15T17:45:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-15T17:20:00",
-    "date_maj": "2026-12-15T17:30:46",
+    "date_publication": "2026-12-15T17:35:00",
+    "date_maj": "2026-12-15T17:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "112+400",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 112+400, à Piffonds, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9ba4d526a527",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-15T17:35:00",
+    "date_maj": "2026-12-15T17:45:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "aef22bb1b304",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-15T17:20:00",
-    "date_maj": "2026-12-15T17:30:46",
+    "date_publication": "2026-12-15T17:35:00",
+    "date_maj": "2026-12-15T17:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "03aea90f2b64",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-15T17:20:00",
-    "date_maj": "2026-12-15T17:30:46",
+    "date_publication": "2026-12-15T17:35:00",
+    "date_maj": "2026-12-15T17:45:30",
     "precision": "commune"
    },
    "geometry": {
