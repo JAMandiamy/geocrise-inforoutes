@@ -1,20 +1,20 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-16T11:20:00",
- "date_maj": "2026-12-16T11:30:40",
+ "date_publication": "2026-12-16T11:35:00",
+ "date_maj": "2026-12-16T11:45:43",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "19+500",
+    "pr_debut": "19+100",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Collonges-lès-Premières",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 19+500, à Collonges-lès-Premières, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "312bc76ad219",
+    "texte": "Véhicule arrêté - VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 19+100, à Collonges-lès-Premières, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d5aa3efe5755",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-16T11:20:00",
-    "date_maj": "2026-12-16T11:30:40",
+    "date_publication": "2026-12-16T11:35:00",
+    "date_maj": "2026-12-16T11:45:43",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "1815dd321fd4",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-16T11:20:00",
-    "date_maj": "2026-12-16T11:30:40",
+    "date_publication": "2026-12-16T11:35:00",
+    "date_maj": "2026-12-16T11:45:43",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-16T11:20:00",
-    "date_maj": "2026-12-16T11:30:40",
+    "date_publication": "2026-12-16T11:35:00",
+    "date_maj": "2026-12-16T11:45:43",
     "precision": "commune"
    },
    "geometry": {
