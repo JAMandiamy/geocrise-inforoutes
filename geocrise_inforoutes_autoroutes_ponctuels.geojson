@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-16T11:05:00",
- "date_maj": "2026-12-16T11:15:34",
+ "date_publication": "2026-12-16T11:20:00",
+ "date_maj": "2026-12-16T11:30:40",
  "features": [
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
+    "importance": 1,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "oui",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "21+10",
+    "pr_debut": "19+500",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Soirans",
+    "commune": "Collonges-lès-Premières",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 21+10, à Soirans, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "faaa5b8a737e",
+    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 19+500, à Collonges-lès-Premières, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "312bc76ad219",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-16T11:05:00",
-    "date_maj": "2026-12-16T11:15:34",
+    "date_publication": "2026-12-16T11:20:00",
+    "date_maj": "2026-12-16T11:30:40",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.2987,
-     47.2118
+     5.28959,
+     47.22468
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "1815dd321fd4",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-16T11:05:00",
-    "date_maj": "2026-12-16T11:15:34",
+    "date_publication": "2026-12-16T11:20:00",
+    "date_maj": "2026-12-16T11:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-16T11:05:00",
-    "date_maj": "2026-12-16T11:15:34",
+    "date_publication": "2026-12-16T11:20:00",
+    "date_maj": "2026-12-16T11:30:40",
     "precision": "commune"
    },
    "geometry": {
