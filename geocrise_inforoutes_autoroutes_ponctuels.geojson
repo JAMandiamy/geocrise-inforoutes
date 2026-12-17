@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T08:35:00",
- "date_maj": "2026-12-17T08:45:24",
+ "date_publication": "2026-12-17T08:50:00",
+ "date_maj": "2026-12-17T09:00:43",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "331",
+    "pr_debut": "334+300",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Châtenoy-le-Royal",
+    "commune": "Saint-Rémy",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 331, à Châtenoy-le-Royal, Sur bande d'arrêt d'urgence ; Accident, 1 VL, au PR 331+900, à Chalon-sur-Saône ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "74e39101f322",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 334+300, à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3de7a65049a3",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T08:35:00",
-    "date_maj": "2026-12-17T08:45:24",
+    "date_publication": "2026-12-17T08:50:00",
+    "date_maj": "2026-12-17T09:00:43",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.81066,
-     46.78994
+     4.82616,
+     46.75889
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T08:35:00",
-    "date_maj": "2026-12-17T08:45:24",
+    "date_publication": "2026-12-17T08:50:00",
+    "date_maj": "2026-12-17T09:00:43",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A19",
-    "sens": "sud-nord",
-    "direction": "Orléans (A10) → Sens (A5)",
-    "pr_debut": "15+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Villeroy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 15+500, à Villeroy, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "78d946f0a2d4",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-17T08:35:00",
-    "date_maj": "2026-12-17T08:45:24",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.18398,
-     48.18216
     ]
    }
   }
