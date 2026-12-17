@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T12:20:00",
- "date_maj": "2026-12-17T12:30:40",
+ "date_publication": "2026-12-17T12:35:00",
+ "date_maj": "2026-12-17T12:45:30",
  "features": [
   {
    "type": "Feature",
@@ -10,11 +10,11 @@
     "importance": 2,
     "type_evt": "Animal errant",
     "groupe": "2 - Météo et environnement",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
     "sens": "deux sens",
     "direction": "",
-    "pr_debut": "311+374",
+    "pr_debut": "311+282",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Merceuil",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal errant, A6 (deux sens), au PR 311+374, à Merceuil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b3fc65e08ae0",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 311+282, à Merceuil ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e7c2783b8683",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-17T12:20:00",
-    "date_maj": "2026-12-17T12:30:40",
+    "date_publication": "2026-12-17T12:35:00",
+    "date_maj": "2026-12-17T12:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T12:20:00",
-    "date_maj": "2026-12-17T12:30:40",
+    "date_publication": "2026-12-17T12:35:00",
+    "date_maj": "2026-12-17T12:45:30",
     "precision": "commune"
    },
    "geometry": {
