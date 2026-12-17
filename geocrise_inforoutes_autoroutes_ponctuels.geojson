@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T09:50:00",
- "date_maj": "2026-12-17T10:01:09",
+ "date_publication": "2026-12-17T10:05:00",
+ "date_maj": "2026-12-17T10:15:36",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
-    "sens": "sud-nord",
-    "direction": "Nevers → Paris",
-    "pr_debut": "97+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Myennes",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A77, de Nevers vers Paris (sens sud-nord), au PR 97+500, à Myennes, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "aa570934d579",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-17T09:50:00",
-    "date_maj": "2026-12-17T10:01:09",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.93882,
-     47.45526
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T09:50:00",
-    "date_maj": "2026-12-17T10:01:09",
+    "date_publication": "2026-12-17T10:05:00",
+    "date_maj": "2026-12-17T10:15:36",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +35,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "138",
-    "pr_fin": "128",
-    "longueur_km": 10.0,
-    "commune": "Senan",
-    "commune_fin": "Sépeaux",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), entre les PR 138 et 128 (sur 10,0 km), de Senan à Sépeaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2c513d58e989",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-17T09:50:00",
-    "date_maj": "2026-12-17T10:01:09",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.303595,
-     47.926685000000006
     ]
    }
   }
