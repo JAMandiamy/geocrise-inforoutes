@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T16:05:00",
- "date_maj": "2026-12-17T16:15:30",
+ "date_publication": "2026-12-17T16:20:00",
+ "date_maj": "2026-12-17T16:30:43",
  "features": [
   {
    "type": "Feature",
@@ -10,11 +10,11 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "358",
+    "pr_debut": "359+300",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Tournus",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 358, à Tournus ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2a16b76807e9",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 2 voies concernées, au PR 359+300, à Tournus ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "91b63fb4a2de",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T16:05:00",
-    "date_maj": "2026-12-17T16:15:30",
+    "date_publication": "2026-12-17T16:20:00",
+    "date_maj": "2026-12-17T16:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T16:05:00",
-    "date_maj": "2026-12-17T16:15:30",
+    "date_publication": "2026-12-17T16:20:00",
+    "date_maj": "2026-12-17T16:30:43",
     "precision": "commune"
    },
    "geometry": {
