@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-18T00:05:00",
- "date_maj": "2026-12-18T00:30:38",
+ "date_publication": "2026-12-18T00:35:00",
+ "date_maj": "2026-12-18T00:45:28",
  "features": [
   {
    "type": "Feature",
@@ -10,36 +10,76 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "372",
+    "pr_debut": "376",
     "pr_fin": "370",
-    "longueur_km": 2.0,
-    "commune": "Fleurville",
+    "longueur_km": 6.0,
+    "commune": "La Salle",
     "commune_fin": "Montbellet",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), entre les PR 372 et 370 (sur 2,0 km), de Fleurville à Montbellet ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "6d70d65b1b5c",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens sud-nord), entre les PR 376 et 370 (sur 6,0 km), de La Salle à Montbellet ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "19b5871d1a94",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T00:05:00",
-    "date_maj": "2026-12-18T00:30:38",
+    "date_publication": "2026-12-18T00:35:00",
+    "date_maj": "2026-12-18T00:45:28",
     "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      4.87882,
-      46.44301
+      4.8597,
+      46.4079
      ],
      [
       4.87944,
       46.47085
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Produit sur chaussée(Route rendue glissante)",
+    "groupe": "2 - Météo et environnement",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "376",
+    "pr_fin": "374",
+    "longueur_km": 2.0,
+    "commune": "La Salle",
+    "commune_fin": "Saint-Albain",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Produit sur chaussée(Route rendue glissante), A6, de Lyon vers Paris (sens sud-nord), entre les PR 376 et 374 (sur 2,0 km), de La Salle à Saint-Albain ; Accident, A6, de Lyon vers Paris (sens sud-nord), au PR 374+800, à Saint-Albain, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b821727021cb",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-18T00:35:00",
+    "date_maj": "2026-12-18T00:45:28",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.8597,
+      46.4079
+     ],
+     [
+      4.86993,
+      46.42525
      ]
     ]
    }
