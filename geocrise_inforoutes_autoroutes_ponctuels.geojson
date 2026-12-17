@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T05:05:00",
- "date_maj": "2026-12-17T05:15:34",
+ "date_publication": "2026-12-17T05:20:00",
+ "date_maj": "2026-12-17T05:30:38",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "sud-nord",
-    "direction": "Bourg-en-Bresse → Dijon",
-    "pr_debut": "97",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Savigny-en-Revermont",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 97, à Savigny-en-Revermont ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3d1e036ad6e5",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T05:05:00",
-    "date_maj": "2026-12-17T05:15:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.38979,
-     46.63608
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T05:05:00",
-    "date_maj": "2026-12-17T05:15:34",
+    "date_publication": "2026-12-17T05:20:00",
+    "date_maj": "2026-12-17T05:30:38",
     "precision": "commune"
    },
    "geometry": {
