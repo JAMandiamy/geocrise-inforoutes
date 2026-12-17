@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T23:35:00",
- "date_maj": "2026-12-17T23:45:33",
+ "date_publication": "2026-12-17T23:50:00",
+ "date_maj": "2026-12-18T00:00:43",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "372",
+    "pr_fin": "370",
+    "longueur_km": 2.0,
+    "commune": "Fleurville",
+    "commune_fin": "Montbellet",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), entre les PR 372 et 370 (sur 2,0 km), de Fleurville à Montbellet ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6d70d65b1b5c",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-17T23:50:00",
+    "date_maj": "2026-12-18T00:00:43",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87913,
+     46.45693
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T23:35:00",
-    "date_maj": "2026-12-17T23:45:33",
+    "date_publication": "2026-12-17T23:50:00",
+    "date_maj": "2026-12-18T00:00:43",
     "precision": "commune"
    },
    "geometry": {
