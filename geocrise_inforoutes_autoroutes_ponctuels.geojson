@@ -1,16 +1,16 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T05:50:00",
- "date_maj": "2026-12-17T06:00:54",
+ "date_publication": "2026-12-17T06:05:00",
+ "date_maj": "2026-12-17T06:15:25",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Obstacle",
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A36",
     "sens": "ouest-est",
     "direction": "Beaune → Mulhouse",
@@ -19,15 +19,15 @@
     "longueur_km": "",
     "commune": "Losne",
     "commune_fin": "",
-    "heure_evt": "2026-12-17T05:46:00",
+    "heure_evt": "2026-12-17T06:03:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 5h46, Obstacle - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 188+146, à Losne ; À 5h48, Véhicule arrêté, au PR 188+146, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0e77518c449a",
+    "texte": "À 6h03, Véhicule arrêté, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 188+146, à Losne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "42e9d37160c2",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-17T05:50:00",
-    "date_maj": "2026-12-17T06:00:54",
+    "date_publication": "2026-12-17T06:05:00",
+    "date_maj": "2026-12-17T06:15:25",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.28441,
      47.08011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "10+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Premeaux-Prissey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 10+500, à Premeaux-Prissey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f4d40ed28fc4",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-17T06:05:00",
+    "date_maj": "2026-12-17T06:15:25",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.94409,
+     47.10247
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T05:50:00",
-    "date_maj": "2026-12-17T06:00:54",
+    "date_publication": "2026-12-17T06:05:00",
+    "date_maj": "2026-12-17T06:15:25",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "78d946f0a2d4",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-17T05:50:00",
-    "date_maj": "2026-12-17T06:00:54",
+    "date_publication": "2026-12-17T06:05:00",
+    "date_maj": "2026-12-17T06:15:25",
     "precision": "commune"
    },
    "geometry": {
