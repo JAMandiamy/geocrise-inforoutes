@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-17T02:50:00",
- "date_maj": "2026-12-17T03:00:39",
+ "date_publication": "2026-12-17T03:05:00",
+ "date_maj": "2026-12-17T03:15:35",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "70+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Til-Châtel",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies rétrécies, toutes les voies, au PR 70+200, à Til-Châtel, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "955755c665d6",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-17T02:50:00",
-    "date_maj": "2026-12-17T03:00:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.19545,
-     47.5234
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-17T02:50:00",
-    "date_maj": "2026-12-17T03:00:39",
+    "date_publication": "2026-12-17T03:05:00",
+    "date_maj": "2026-12-17T03:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "832edb52d62c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-17T02:50:00",
-    "date_maj": "2026-12-17T03:00:39",
+    "date_publication": "2026-12-17T03:05:00",
+    "date_maj": "2026-12-17T03:15:35",
     "precision": "commune"
    },
    "geometry": {
