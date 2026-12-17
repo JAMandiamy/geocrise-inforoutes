@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-17T03:05:00",
- "date_maj": "2026-12-17T03:15:35",
- "features": []
+ "date_publication": "2026-12-17T03:20:00",
+ "date_maj": "2026-12-17T03:30:39",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "299+500",
+    "pr_fin": "299+200",
+    "longueur_km": 0.3,
+    "commune": "Beaune",
+    "commune_fin": "Savigny-lès-Beaune",
+    "heure_evt": "2026-12-17T03:11:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 3h11, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 299+200, à Savigny-lès-Beaune, Sur voie véhicules lents ; À 3h17, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 299+500 et 299+200 (sur 0,3 km), de Beaune à Savigny-lès-Beaune, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "bf6b393d58c4",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-17T03:20:00",
+    "date_maj": "2026-12-17T03:30:39",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.83008,
+      47.02744
+     ],
+     [
+      4.79446,
+      47.07968
+     ]
+    ]
+   }
+  }
+ ]
 }
