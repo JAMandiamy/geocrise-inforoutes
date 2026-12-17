@@ -1,15 +1,15 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-17T03:20:00",
- "date_maj": "2026-12-17T03:30:39",
+ "date_publication": "2026-12-17T03:35:00",
+ "date_maj": "2026-12-17T03:45:28",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
@@ -19,15 +19,15 @@
     "longueur_km": 0.3,
     "commune": "Beaune",
     "commune_fin": "Savigny-lès-Beaune",
-    "heure_evt": "2026-12-17T03:11:00",
+    "heure_evt": "2026-12-17T03:23:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 3h11, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 299+200, à Savigny-lès-Beaune, Sur voie véhicules lents ; À 3h17, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 299+500 et 299+200 (sur 0,3 km), de Beaune à Savigny-lès-Beaune, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bf6b393d58c4",
+    "texte": "À 3h23, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 299+500 et 299+200 (sur 0,3 km), de Beaune à Savigny-lès-Beaune, Sur voie véhicules lents, La mesure est obligatoire ; À 3h24, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 299+100, à Savigny-lès-Beaune ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1f4d34518e28",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-17T03:20:00",
-    "date_maj": "2026-12-17T03:30:39",
+    "date_publication": "2026-12-17T03:35:00",
+    "date_maj": "2026-12-17T03:45:28",
     "precision": "communes (début → fin)"
    },
    "geometry": {
