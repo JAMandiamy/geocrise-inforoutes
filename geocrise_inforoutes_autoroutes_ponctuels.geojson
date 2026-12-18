@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T23:20:00",
- "date_maj": "2026-12-18T23:30:36",
+ "date_publication": "2026-12-18T23:35:00",
+ "date_maj": "2026-12-18T23:45:31",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
-    "sens": "sud-nord",
-    "direction": "Nevers → Paris",
-    "pr_debut": "97+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Myennes",
-    "commune_fin": "",
-    "heure_evt": "2026-12-18T22:37:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 22h37, Obstacle, A77, de Nevers vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 97+500, à Myennes ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b06859a7fbd5",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-18T23:20:00",
-    "date_maj": "2026-12-18T23:30:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.93882,
-     47.45526
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T23:20:00",
-    "date_maj": "2026-12-18T23:30:36",
+    "date_publication": "2026-12-18T23:35:00",
+    "date_maj": "2026-12-18T23:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T23:20:00",
-    "date_maj": "2026-12-18T23:30:36",
+    "date_publication": "2026-12-18T23:35:00",
+    "date_maj": "2026-12-18T23:45:31",
     "precision": "commune"
    },
    "geometry": {
