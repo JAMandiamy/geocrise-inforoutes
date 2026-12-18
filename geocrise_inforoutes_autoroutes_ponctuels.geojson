@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T05:05:00",
- "date_maj": "2026-12-18T05:15:29",
+ "date_publication": "2026-12-18T05:20:00",
+ "date_maj": "2026-12-18T05:30:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T05:05:00",
-    "date_maj": "2026-12-18T05:15:29",
+    "date_publication": "2026-12-18T05:20:00",
+    "date_maj": "2026-12-18T05:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Produit sur chaussée(Route rendue glissante)",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A19",
-    "sens": "nord-sud",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "24+400",
-    "pr_fin": "24+700",
-    "longueur_km": 0.3,
-    "commune": "Vernoy",
-    "commune_fin": "",
-    "heure_evt": "2026-12-18T04:07:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 4h07, Produit sur chaussée(Route rendue glissante), A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, au PR 24+700, à Vernoy ; À 4h08, Réduction du nombre de voies, applicable à tous les véhicules, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), entre les PR 24+400 et 24+700 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "60a698d2b83d",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-18T05:05:00",
-    "date_maj": "2026-12-18T05:15:29",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.1253,
-     48.09402
     ]
    }
   }
