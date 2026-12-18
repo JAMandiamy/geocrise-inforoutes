@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T07:20:00",
- "date_maj": "2026-12-18T07:30:48",
+ "date_publication": "2026-12-18T07:35:00",
+ "date_maj": "2026-12-18T07:45:32",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T07:20:00",
-    "date_maj": "2026-12-18T07:30:48",
+    "date_publication": "2026-12-18T07:35:00",
+    "date_maj": "2026-12-18T07:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -42,7 +42,7 @@
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Véhicule arrêté - PL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "oui",
     "route": "A39",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 119, à Condal, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1facb4a8541f",
+    "texte": "Véhicule arrêté - PL - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 119, à Condal, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8bd1796aa511",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T07:20:00",
-    "date_maj": "2026-12-18T07:30:48",
+    "date_publication": "2026-12-18T07:35:00",
+    "date_maj": "2026-12-18T07:45:32",
     "precision": "commune"
    },
    "geometry": {
