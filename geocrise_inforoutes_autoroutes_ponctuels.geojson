@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T03:05:00",
- "date_maj": "2026-12-18T03:15:26",
+ "date_publication": "2026-12-18T03:20:00",
+ "date_maj": "2026-12-18T03:30:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "61364d03798a",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T03:05:00",
-    "date_maj": "2026-12-18T03:15:26",
+    "date_publication": "2026-12-18T03:20:00",
+    "date_maj": "2026-12-18T03:30:33",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T03:05:00",
-    "date_maj": "2026-12-18T03:15:26",
+    "date_publication": "2026-12-18T03:20:00",
+    "date_maj": "2026-12-18T03:30:33",
     "precision": "commune"
    },
    "geometry": {
@@ -82,7 +82,7 @@
     "route": "A19",
     "sens": "nord-sud",
     "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "26",
+    "pr_debut": "24+700",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Vernoy",
@@ -90,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Produit sur chaussée(Route rendue glissante), A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 26, à Vernoy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "885a6bc6acac",
+    "texte": "Produit sur chaussée(Route rendue glissante), A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 24+700, à Vernoy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3de093ed4a30",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-18T03:05:00",
-    "date_maj": "2026-12-18T03:15:26",
+    "date_publication": "2026-12-18T03:20:00",
+    "date_maj": "2026-12-18T03:30:33",
     "precision": "commune"
    },
    "geometry": {
