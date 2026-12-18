@@ -1,9 +1,77 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T11:35:00",
- "date_maj": "2026-12-18T11:45:30",
+ "date_publication": "2026-12-18T11:50:00",
+ "date_maj": "2026-12-18T12:00:49",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "5",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chevigny-Saint-Sauveur",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 5, à Chevigny-Saint-Sauveur, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "14e66e4dd81d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-18T11:50:00",
+    "date_maj": "2026-12-18T12:00:49",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.13806,
+     47.2985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "306",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Beaune",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 306, à Beaune, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a079bde7a6fc",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-18T11:50:00",
+    "date_maj": "2026-12-18T12:00:49",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83008,
+     47.02744
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T11:35:00",
-    "date_maj": "2026-12-18T11:45:30",
+    "date_publication": "2026-12-18T11:50:00",
+    "date_maj": "2026-12-18T12:00:49",
     "precision": "commune"
    },
    "geometry": {
