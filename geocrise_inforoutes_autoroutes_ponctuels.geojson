@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T16:35:00",
- "date_maj": "2026-12-18T16:45:42",
+ "date_publication": "2026-12-18T16:50:00",
+ "date_maj": "2026-12-18T17:00:51",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "363",
-    "pr_fin": "362+600",
-    "longueur_km": 0.4,
-    "commune": "Le Villars",
-    "commune_fin": "",
-    "heure_evt": "2026-12-18T16:23:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 16h23, Accident, 4 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 2 voies concernées, au PR 362+700, à Le Villars, Sur voie de gauche ; À 15h25, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 363 et 362+600 (sur 0,4 km), Sur voie de gauche, sur la voie du milieu, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d09891c89c6e",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T16:35:00",
-    "date_maj": "2026-12-18T16:45:42",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.9205,
-     46.5302
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T16:35:00",
-    "date_maj": "2026-12-18T16:45:42",
+    "date_publication": "2026-12-18T16:50:00",
+    "date_maj": "2026-12-18T17:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T16:35:00",
-    "date_maj": "2026-12-18T16:45:42",
+    "date_publication": "2026-12-18T16:50:00",
+    "date_maj": "2026-12-18T17:00:51",
     "precision": "commune"
    },
    "geometry": {
