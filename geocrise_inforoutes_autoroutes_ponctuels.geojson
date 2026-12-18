@@ -1,40 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T12:05:00",
- "date_maj": "2026-12-18T12:15:31",
+ "date_publication": "2026-12-18T12:35:00",
+ "date_maj": "2026-12-18T12:36:46",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "sud-nord",
-    "direction": "Bourg-en-Bresse → Dijon",
-    "pr_debut": "5",
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "311+300",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Chevigny-Saint-Sauveur",
+    "commune": "Merceuil",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 5, à Chevigny-Saint-Sauveur, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "14e66e4dd81d",
+    "texte": "Animal errant - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "25f6a57ebe20",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-18T12:05:00",
-    "date_maj": "2026-12-18T12:15:31",
+    "date_publication": "2026-12-18T12:35:00",
+    "date_maj": "2026-12-18T12:36:46",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.13806,
-     47.2985
+     4.86142,
+     46.95491
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T12:05:00",
-    "date_maj": "2026-12-18T12:15:31",
+    "date_publication": "2026-12-18T12:35:00",
+    "date_maj": "2026-12-18T12:36:46",
     "precision": "commune"
    },
    "geometry": {
