@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T22:20:00",
- "date_maj": "2026-12-18T22:45:33",
+ "date_publication": "2026-12-18T22:50:00",
+ "date_maj": "2026-12-18T23:00:44",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "79+168",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Selongey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 79+168, à Selongey, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "267a7528d186",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-18T22:20:00",
-    "date_maj": "2026-12-18T22:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.20479,
-     47.60363
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -53,15 +19,15 @@
     "longueur_km": "",
     "commune": "Myennes",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-18T22:19:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A77, de Nevers vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 97+500, à Myennes ; Accident, au PR 97+500 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "91bd404ebfb1",
+    "texte": "À 22h19, Obstacle, A77, de Nevers vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, au PR 97+500, à Myennes ; À 22h31, Accident, 1 VL, au PR 97+500, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "99514c1a2f58",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-18T22:20:00",
-    "date_maj": "2026-12-18T22:45:33",
+    "date_publication": "2026-12-18T22:50:00",
+    "date_maj": "2026-12-18T23:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T22:20:00",
-    "date_maj": "2026-12-18T22:45:33",
+    "date_publication": "2026-12-18T22:50:00",
+    "date_maj": "2026-12-18T23:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T22:20:00",
-    "date_maj": "2026-12-18T22:45:33",
+    "date_publication": "2026-12-18T22:50:00",
+    "date_maj": "2026-12-18T23:00:44",
     "precision": "commune"
    },
    "geometry": {
