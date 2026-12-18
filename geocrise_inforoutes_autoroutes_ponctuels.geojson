@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T15:50:00",
- "date_maj": "2026-12-18T16:00:53",
+ "date_publication": "2026-12-18T16:05:00",
+ "date_maj": "2026-12-18T16:15:34",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "25f6a57ebe20",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-18T15:50:00",
-    "date_maj": "2026-12-18T16:00:53",
+    "date_publication": "2026-12-18T16:05:00",
+    "date_maj": "2026-12-18T16:15:34",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +53,15 @@
     "longueur_km": 0.4,
     "commune": "Le Villars",
     "commune_fin": "",
-    "heure_evt": "2026-12-18T15:45:00",
+    "heure_evt": "2026-12-18T15:59:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 15h45, Accident, 4 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 2 voies concernées, au PR 362+700, à Le Villars, Sur voie de gauche ; À 15h25, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 363 et 362+600 (sur 0,4 km), Sur voie de gauche, sur la voie du milieu, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a3217034be90",
+    "texte": "À 15h59, Accident, 4 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 2 voies concernées, au PR 362+700, à Le Villars, Sur voie de gauche ; À 15h25, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 363 et 362+600 (sur 0,4 km), Sur voie de gauche, sur la voie du milieu, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "640320f81af7",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T15:50:00",
-    "date_maj": "2026-12-18T16:00:53",
+    "date_publication": "2026-12-18T16:05:00",
+    "date_maj": "2026-12-18T16:15:34",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T15:50:00",
-    "date_maj": "2026-12-18T16:00:53",
+    "date_publication": "2026-12-18T16:05:00",
+    "date_maj": "2026-12-18T16:15:34",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T15:50:00",
-    "date_maj": "2026-12-18T16:00:53",
+    "date_publication": "2026-12-18T16:05:00",
+    "date_maj": "2026-12-18T16:15:34",
     "precision": "commune"
    },
    "geometry": {
