@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T13:20:00",
- "date_maj": "2026-12-18T13:45:54",
+ "date_publication": "2026-12-18T13:50:00",
+ "date_maj": "2026-12-18T14:00:51",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "284+550",
+    "pr_fin": "284+800",
+    "longueur_km": 0.3,
+    "commune": "Bligny-sur-Ouche",
+    "commune_fin": "",
+    "heure_evt": "2026-12-18T13:42:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 13h42, Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 284+700, à Bligny-sur-Ouche, Sur voie véhicules lents ; À 13h44, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 284+550 et 284+800 (sur 0,3 km), Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e11a69738602",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-18T13:50:00",
+    "date_maj": "2026-12-18T14:00:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.68927,
+     47.11676
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "25f6a57ebe20",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-18T13:20:00",
-    "date_maj": "2026-12-18T13:45:54",
+    "date_publication": "2026-12-18T13:50:00",
+    "date_maj": "2026-12-18T14:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +87,15 @@
     "longueur_km": "",
     "commune": "Demigny",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-18T13:11:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 318+500, à Demigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2ccda09b013b",
+    "texte": "À 13h11, Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernéesImpact : voies rétrécies, 1 voie concernée, au PR 318+500, à Demigny ; À 13h23, Obstacle, A6, de Lyon vers Paris (sens sud-nord), au PR 318+100 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T13:20:00",
-    "date_maj": "2026-12-18T13:45:54",
+    "date_publication": "2026-12-18T13:50:00",
+    "date_maj": "2026-12-18T14:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T13:20:00",
-    "date_maj": "2026-12-18T13:45:54",
+    "date_publication": "2026-12-18T13:50:00",
+    "date_maj": "2026-12-18T14:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +137,40 @@
     "coordinates": [
      4.78705,
      46.23918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "173",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chitry",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 173, à Chitry ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "93904a8b4aa9",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-18T13:50:00",
+    "date_maj": "2026-12-18T14:00:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.69754,
+     47.77004
     ]
    }
   }
