@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T12:35:00",
- "date_maj": "2026-12-18T12:45:31",
+ "date_publication": "2026-12-18T12:50:00",
+ "date_maj": "2026-12-18T13:00:47",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "25f6a57ebe20",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-18T12:35:00",
-    "date_maj": "2026-12-18T12:45:31",
+    "date_publication": "2026-12-18T12:50:00",
+    "date_maj": "2026-12-18T13:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.86142,
      46.95491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "318+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Demigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 318+500, à Demigny ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "257d07e99deb",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-18T12:50:00",
+    "date_maj": "2026-12-18T13:00:47",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.85392,
+     46.91382
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T12:35:00",
-    "date_maj": "2026-12-18T12:45:31",
+    "date_publication": "2026-12-18T12:50:00",
+    "date_maj": "2026-12-18T13:00:47",
     "precision": "commune"
    },
    "geometry": {
