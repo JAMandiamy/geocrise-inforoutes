@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-18T00:50:00",
- "date_maj": "2026-12-18T01:01:05",
+ "date_publication": "2026-12-18T01:05:00",
+ "date_maj": "2026-12-18T01:15:50",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "375",
-    "pr_fin": "370",
-    "longueur_km": 5.0,
-    "commune": "Saint-Albain",
-    "commune_fin": "Montbellet",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Lyon vers Paris (sens sud-nord), entre les PR 375 et 370 (sur 5,0 km), de Saint-Albain à Montbellet ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4b3650b956ea",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T00:50:00",
-    "date_maj": "2026-12-18T01:01:05",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.8746849999999995,
-     46.448049999999995
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "8e73ccd54ce6",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T00:50:00",
-    "date_maj": "2026-12-18T01:01:05",
+    "date_publication": "2026-12-18T01:05:00",
+    "date_maj": "2026-12-18T01:15:50",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-18T00:50:00",
-    "date_maj": "2026-12-18T01:01:05",
+    "date_publication": "2026-12-18T01:05:00",
+    "date_maj": "2026-12-18T01:15:50",
     "precision": "commune"
    },
    "geometry": {
