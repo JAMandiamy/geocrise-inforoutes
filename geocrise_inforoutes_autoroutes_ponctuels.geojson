@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T06:50:00",
- "date_maj": "2026-12-19T07:00:44",
+ "date_publication": "2026-12-19T07:05:00",
+ "date_maj": "2026-12-19T07:15:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T06:50:00",
-    "date_maj": "2026-12-19T07:00:44",
+    "date_publication": "2026-12-19T07:05:00",
+    "date_maj": "2026-12-19T07:15:29",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T06:50:00",
-    "date_maj": "2026-12-19T07:00:44",
+    "date_publication": "2026-12-19T07:05:00",
+    "date_maj": "2026-12-19T07:15:29",
     "precision": "commune"
    },
    "geometry": {
@@ -78,31 +78,31 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "111",
-    "pr_fin": "113",
-    "longueur_km": 2.0,
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "Piffonds",
+    "pr_debut": "112+310",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, entre les PR 111 et 113 (sur 2,0 km), de Savigny-sur-Clairis à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "37c1b7ae657c",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 112+310, à Piffonds, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3379dd6fcc53",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T06:50:00",
-    "date_maj": "2026-12-19T07:00:44",
-    "precision": "communes (début → fin)"
+    "date_publication": "2026-12-19T07:05:00",
+    "date_maj": "2026-12-19T07:15:29",
+    "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.1135450000000002,
-     48.067175
+     3.14669,
+     48.05714
     ]
    }
   }
