@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T16:50:00",
- "date_maj": "2026-12-19T17:05:01",
+ "date_publication": "2026-12-19T17:05:00",
+ "date_maj": "2026-12-19T17:15:31",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "31+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 31+100, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2c18bc3764df",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-19T17:05:00",
+    "date_maj": "2026-12-19T17:15:31",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-19T16:50:00",
-    "date_maj": "2026-12-19T17:05:01",
+    "date_publication": "2026-12-19T17:05:00",
+    "date_maj": "2026-12-19T17:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T16:50:00",
-    "date_maj": "2026-12-19T17:05:01",
+    "date_publication": "2026-12-19T17:05:00",
+    "date_maj": "2026-12-19T17:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "4782f35b6f25",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T16:50:00",
-    "date_maj": "2026-12-19T17:05:01",
+    "date_publication": "2026-12-19T17:05:00",
+    "date_maj": "2026-12-19T17:15:31",
     "precision": "commune"
    },
    "geometry": {
