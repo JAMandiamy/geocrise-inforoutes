@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T11:50:00",
- "date_maj": "2026-12-19T12:00:44",
+ "date_publication": "2026-12-19T12:05:00",
+ "date_maj": "2026-12-19T12:15:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "31ff07b9e588",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T11:50:00",
-    "date_maj": "2026-12-19T12:00:44",
+    "date_publication": "2026-12-19T12:05:00",
+    "date_maj": "2026-12-19T12:15:29",
     "precision": "commune"
    },
    "geometry": {
@@ -41,7 +41,7 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
@@ -60,8 +60,8 @@
     "evt_id": "607b6aa98f2c",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T11:50:00",
-    "date_maj": "2026-12-19T12:00:44",
+    "date_publication": "2026-12-19T12:05:00",
+    "date_maj": "2026-12-19T12:15:29",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T11:50:00",
-    "date_maj": "2026-12-19T12:00:44",
+    "date_publication": "2026-12-19T12:05:00",
+    "date_maj": "2026-12-19T12:15:29",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T11:50:00",
-    "date_maj": "2026-12-19T12:00:44",
+    "date_publication": "2026-12-19T12:05:00",
+    "date_maj": "2026-12-19T12:15:29",
     "precision": "commune"
    },
    "geometry": {
