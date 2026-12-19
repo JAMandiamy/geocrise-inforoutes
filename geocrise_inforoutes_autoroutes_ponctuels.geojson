@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T10:20:00",
- "date_maj": "2026-12-19T10:30:58",
+ "date_publication": "2026-12-19T10:35:00",
+ "date_maj": "2026-12-19T10:45:34",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "31ff07b9e588",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T10:20:00",
-    "date_maj": "2026-12-19T10:30:58",
+    "date_publication": "2026-12-19T10:35:00",
+    "date_maj": "2026-12-19T10:45:34",
     "precision": "commune"
    },
    "geometry": {
@@ -42,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "314+360",
+    "pr_debut": "277+300",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Merceuil",
+    "commune": "Crugey",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 314+360, à Merceuil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "47be85fd7578",
+    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 277+300, à Crugey ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0873734b72ad",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T10:20:00",
-    "date_maj": "2026-12-19T10:30:58",
+    "date_publication": "2026-12-19T10:35:00",
+    "date_maj": "2026-12-19T10:45:34",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.86142,
-     46.95491
+     4.6795,
+     47.1811
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T10:20:00",
-    "date_maj": "2026-12-19T10:30:58",
+    "date_publication": "2026-12-19T10:35:00",
+    "date_maj": "2026-12-19T10:45:34",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T10:20:00",
-    "date_maj": "2026-12-19T10:30:58",
+    "date_publication": "2026-12-19T10:35:00",
+    "date_maj": "2026-12-19T10:45:34",
     "precision": "commune"
    },
    "geometry": {
