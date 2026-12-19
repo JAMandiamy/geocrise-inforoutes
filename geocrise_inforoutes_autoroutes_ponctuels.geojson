@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T19:05:00",
- "date_maj": "2026-12-19T19:15:30",
+ "date_publication": "2026-12-19T19:20:00",
+ "date_maj": "2026-12-19T19:30:37",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "263+450",
-    "pr_fin": "263+100",
-    "longueur_km": 0.4,
-    "commune": "Pouilly-en-Auxois",
-    "commune_fin": "",
-    "heure_evt": "2026-12-19T18:37:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 18h37, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 263+200, à Pouilly-en-Auxois ; À 18h44, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 263+450 et 263+100 (sur 0,4 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "05a3cd7bab7e",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T19:05:00",
-    "date_maj": "2026-12-19T19:15:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.55378,
-     47.26349
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-19T19:05:00",
-    "date_maj": "2026-12-19T19:15:30",
+    "date_publication": "2026-12-19T19:20:00",
+    "date_maj": "2026-12-19T19:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T19:05:00",
-    "date_maj": "2026-12-19T19:15:30",
+    "date_publication": "2026-12-19T19:20:00",
+    "date_maj": "2026-12-19T19:30:37",
     "precision": "commune"
    },
    "geometry": {
