@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T09:05:00",
- "date_maj": "2026-12-19T09:15:27",
+ "date_publication": "2026-12-19T09:20:00",
+ "date_maj": "2026-12-19T09:30:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "31ff07b9e588",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T09:05:00",
-    "date_maj": "2026-12-19T09:15:27",
+    "date_publication": "2026-12-19T09:20:00",
+    "date_maj": "2026-12-19T09:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T09:05:00",
-    "date_maj": "2026-12-19T09:15:27",
+    "date_publication": "2026-12-19T09:20:00",
+    "date_maj": "2026-12-19T09:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T09:05:00",
-    "date_maj": "2026-12-19T09:15:27",
+    "date_publication": "2026-12-19T09:20:00",
+    "date_maj": "2026-12-19T09:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -112,7 +112,7 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -121,15 +121,15 @@
     "longueur_km": 1.1,
     "commune": "Chitry",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-19T09:06:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, entre les PR 170+200 et 171+270 (sur 1,1 km), à Chitry ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "acd7a9b4d512",
+    "texte": "À 9h06, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, entre les PR 170+200 et 171+270 (sur 1,1 km), à Chitry ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f42ca92bf6e9",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T09:05:00",
-    "date_maj": "2026-12-19T09:15:27",
+    "date_publication": "2026-12-19T09:20:00",
+    "date_maj": "2026-12-19T09:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +137,6 @@
     "coordinates": [
      3.69754,
      47.77004
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "203+900",
-    "pr_fin": "203+700",
-    "longueur_km": 0.2,
-    "commune": "Provency",
-    "commune_fin": "Sainte-Colombe",
-    "heure_evt": "2026-12-19T08:48:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 8h48, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 203+900 et 203+700 (sur 0,2 km), de Provency à Sainte-Colombe, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8bcc38d035f3",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T09:05:00",
-    "date_maj": "2026-12-19T09:15:27",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.95733,
-     47.557565
     ]
    }
   }
