@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T15:50:00",
- "date_maj": "2026-12-19T16:00:44",
+ "date_publication": "2026-12-19T16:05:00",
+ "date_maj": "2026-12-19T16:15:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-19T15:50:00",
-    "date_maj": "2026-12-19T16:00:44",
+    "date_publication": "2026-12-19T16:05:00",
+    "date_maj": "2026-12-19T16:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T15:50:00",
-    "date_maj": "2026-12-19T16:00:44",
+    "date_publication": "2026-12-19T16:05:00",
+    "date_maj": "2026-12-19T16:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -69,74 +69,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "334+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Rémy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 334+600, à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0cc0315589c3",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T15:50:00",
-    "date_maj": "2026-12-19T16:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.82616,
-     46.75889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "397",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Crêches-sur-Saône",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 397, à Crêches-sur-Saône ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "110b188eb713",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T15:50:00",
-    "date_maj": "2026-12-19T16:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.78705,
-     46.23918
     ]
    }
   }
