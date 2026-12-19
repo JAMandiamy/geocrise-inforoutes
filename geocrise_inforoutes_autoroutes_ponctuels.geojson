@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T18:35:00",
- "date_maj": "2026-12-19T18:45:31",
+ "date_publication": "2026-12-19T18:50:00",
+ "date_maj": "2026-12-19T19:00:47",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "30+600",
-    "pr_fin": "31+100",
-    "longueur_km": 0.5,
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "2026-12-19T17:36:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 17h36, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 30+600 et 31+100 (sur 0,5 km), à Flagey-lès-Auxonne, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2a453f667f76",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T18:35:00",
-    "date_maj": "2026-12-19T18:45:31",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -48,20 +14,20 @@
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "263+300",
+    "pr_debut": "263+450",
     "pr_fin": "263+100",
-    "longueur_km": 0.2,
+    "longueur_km": 0.4,
     "commune": "Pouilly-en-Auxois",
     "commune_fin": "",
-    "heure_evt": "2026-12-19T18:26:00",
+    "heure_evt": "2026-12-19T18:37:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 18h26, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 263+200, à Pouilly-en-Auxois ; À 18h34, Réduction du nombre de voies, applicable à tous les véhicules - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), entre les PR 263+300 et 263+100 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1618fb31abc4",
+    "texte": "À 18h37, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 263+200, à Pouilly-en-Auxois ; À 18h44, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 263+450 et 263+100 (sur 0,4 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "05a3cd7bab7e",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T18:35:00",
-    "date_maj": "2026-12-19T18:45:31",
+    "date_publication": "2026-12-19T18:50:00",
+    "date_maj": "2026-12-19T19:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-19T18:35:00",
-    "date_maj": "2026-12-19T18:45:31",
+    "date_publication": "2026-12-19T18:50:00",
+    "date_maj": "2026-12-19T19:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T18:35:00",
-    "date_maj": "2026-12-19T18:45:31",
+    "date_publication": "2026-12-19T18:50:00",
+    "date_maj": "2026-12-19T19:00:47",
     "precision": "commune"
    },
    "geometry": {
