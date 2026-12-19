@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T09:20:00",
- "date_maj": "2026-12-19T09:30:40",
+ "date_publication": "2026-12-19T09:35:00",
+ "date_maj": "2026-12-19T09:45:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "31ff07b9e588",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T09:20:00",
-    "date_maj": "2026-12-19T09:30:40",
+    "date_publication": "2026-12-19T09:35:00",
+    "date_maj": "2026-12-19T09:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.52148,
      47.24999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "313+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Merceuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, A6, de Paris vers Lyon (sens nord-sud), au PR 313+800, à Merceuil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1aa570f34d9e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-19T09:35:00",
+    "date_maj": "2026-12-19T09:45:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86142,
+     46.95491
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T09:20:00",
-    "date_maj": "2026-12-19T09:30:40",
+    "date_publication": "2026-12-19T09:35:00",
+    "date_maj": "2026-12-19T09:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T09:20:00",
-    "date_maj": "2026-12-19T09:30:40",
+    "date_publication": "2026-12-19T09:35:00",
+    "date_maj": "2026-12-19T09:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +137,6 @@
     "coordinates": [
      4.78705,
      46.23918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "170+200",
-    "pr_fin": "171+270",
-    "longueur_km": 1.1,
-    "commune": "Chitry",
-    "commune_fin": "",
-    "heure_evt": "2026-12-19T09:06:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 9h06, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, entre les PR 170+200 et 171+270 (sur 1,1 km), à Chitry ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f42ca92bf6e9",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T09:20:00",
-    "date_maj": "2026-12-19T09:30:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.69754,
-     47.77004
     ]
    }
   }
