@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T10:50:00",
- "date_maj": "2026-12-19T11:00:46",
+ "date_publication": "2026-12-19T11:05:00",
+ "date_maj": "2026-12-19T11:15:27",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "31ff07b9e588",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T10:50:00",
-    "date_maj": "2026-12-19T11:00:46",
+    "date_publication": "2026-12-19T11:05:00",
+    "date_maj": "2026-12-19T11:15:27",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.52148,
      47.24999
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "277+300",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Crugey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 277+300, à Crugey ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0873734b72ad",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T10:50:00",
-    "date_maj": "2026-12-19T11:00:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.6795,
-     47.1811
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T10:50:00",
-    "date_maj": "2026-12-19T11:00:46",
+    "date_publication": "2026-12-19T11:05:00",
+    "date_maj": "2026-12-19T11:15:27",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T10:50:00",
-    "date_maj": "2026-12-19T11:00:46",
+    "date_publication": "2026-12-19T11:05:00",
+    "date_maj": "2026-12-19T11:15:27",
     "precision": "commune"
    },
    "geometry": {
