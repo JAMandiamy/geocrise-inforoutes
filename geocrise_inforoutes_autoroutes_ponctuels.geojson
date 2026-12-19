@@ -1,77 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-19T14:35:00",
- "date_maj": "2026-12-19T14:45:34",
+ "date_publication": "2026-12-19T14:50:00",
+ "date_maj": "2026-12-19T15:00:42",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A311",
-    "sens": "sud-nord",
-    "direction": "Perrigny-les-Dijon (A31) → Dijon (N274)",
-    "pr_debut": "28",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Perrigny-lès-Dijon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A311, de Perrigny-les-Dijon (A31) vers Dijon (N274) (sens sud-nord), au PR 28, à Perrigny-lès-Dijon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "044688fcf999",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T14:35:00",
-    "date_maj": "2026-12-19T14:45:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.02072,
-     47.25659
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "206+800",
-    "pr_fin": "261+140",
-    "longueur_km": 54.4,
-    "commune": "Provency",
-    "commune_fin": "Thoisy-le-Désert",
-    "heure_evt": "2026-12-19T09:03:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 9h03, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert, La mesure est obligatoire ; À 8h25, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 9h04, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "31ff07b9e588",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-19T14:35:00",
-    "date_maj": "2026-12-19T14:45:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.52148,
-     47.24999
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -94,8 +26,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T14:35:00",
-    "date_maj": "2026-12-19T14:45:34",
+    "date_publication": "2026-12-19T14:50:00",
+    "date_maj": "2026-12-19T15:00:42",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +60,8 @@
     "evt_id": "110b188eb713",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-19T14:35:00",
-    "date_maj": "2026-12-19T14:45:34",
+    "date_publication": "2026-12-19T14:50:00",
+    "date_maj": "2026-12-19T15:00:42",
     "precision": "commune"
    },
    "geometry": {
@@ -146,7 +78,7 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -158,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 177+200, à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c0c36a232364",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 177+200, à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "643e6f9e96a8",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-19T14:35:00",
-    "date_maj": "2026-12-19T14:45:34",
+    "date_publication": "2026-12-19T14:50:00",
+    "date_maj": "2026-12-19T15:00:42",
     "precision": "commune"
    },
    "geometry": {
