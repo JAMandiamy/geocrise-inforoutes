@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T14:20:00",
- "date_maj": "2026-12-20T14:30:44",
+ "date_publication": "2026-12-20T14:35:00",
+ "date_maj": "2026-12-20T14:45:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T14:20:00",
-    "date_maj": "2026-12-20T14:30:44",
+    "date_publication": "2026-12-20T14:35:00",
+    "date_maj": "2026-12-20T14:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "283+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bligny-sur-Ouche",
-    "commune_fin": "",
-    "heure_evt": "2026-12-20T14:16:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 14h16, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 283+600, à Bligny-sur-Ouche, Sur voie véhicules lents ; À 14h19, Réduction du nombre de voies, applicable à tous les véhicules, au PR 283+600, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f57be2577afc",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T14:20:00",
-    "date_maj": "2026-12-20T14:30:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.68927,
-     47.11676
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T14:20:00",
-    "date_maj": "2026-12-20T14:30:44",
+    "date_publication": "2026-12-20T14:35:00",
+    "date_maj": "2026-12-20T14:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T14:20:00",
-    "date_maj": "2026-12-20T14:30:44",
+    "date_publication": "2026-12-20T14:35:00",
+    "date_maj": "2026-12-20T14:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "209+488",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sauvigny-le-Bois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 209+488, à Sauvigny-le-Bois ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4981ff8897aa",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-20T14:35:00",
+    "date_maj": "2026-12-20T14:45:38",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.96242,
+     47.5131
     ]
    }
   }
