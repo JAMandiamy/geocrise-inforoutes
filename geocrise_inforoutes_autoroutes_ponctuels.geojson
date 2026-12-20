@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T21:50:00",
- "date_maj": "2026-12-20T22:02:53",
+ "date_publication": "2026-12-20T22:05:00",
+ "date_maj": "2026-12-20T22:15:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T21:50:00",
-    "date_maj": "2026-12-20T22:02:53",
+    "date_publication": "2026-12-20T22:05:00",
+    "date_maj": "2026-12-20T22:15:48",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T21:50:00",
-    "date_maj": "2026-12-20T22:02:53",
+    "date_publication": "2026-12-20T22:05:00",
+    "date_maj": "2026-12-20T22:15:48",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T21:50:00",
-    "date_maj": "2026-12-20T22:02:53",
+    "date_publication": "2026-12-20T22:05:00",
+    "date_maj": "2026-12-20T22:15:48",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "207",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Provency",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 207, à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4a4ce4f2f70a",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T21:50:00",
-    "date_maj": "2026-12-20T22:02:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.95514,
-     47.53982
     ]
    }
   }
