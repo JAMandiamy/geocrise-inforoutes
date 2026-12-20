@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T04:35:00",
- "date_maj": "2026-12-20T04:45:31",
+ "date_publication": "2026-12-20T04:50:00",
+ "date_maj": "2026-12-20T05:00:42",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "311+243",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Merceuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 PL, A6, de Paris vers Lyon (sens nord-sud), au PR 311+243, à Merceuil, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, sur accotement, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4890b40a8129",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T04:35:00",
-    "date_maj": "2026-12-20T04:45:31",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86142,
-     46.95491
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T04:35:00",
-    "date_maj": "2026-12-20T04:45:31",
+    "date_publication": "2026-12-20T04:50:00",
+    "date_maj": "2026-12-20T05:00:42",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T04:35:00",
-    "date_maj": "2026-12-20T04:45:31",
+    "date_publication": "2026-12-20T04:50:00",
+    "date_maj": "2026-12-20T05:00:42",
     "precision": "commune"
    },
    "geometry": {
