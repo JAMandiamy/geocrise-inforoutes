@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T09:50:00",
- "date_maj": "2026-12-20T10:00:51",
+ "date_publication": "2026-12-20T10:05:00",
+ "date_maj": "2026-12-20T10:15:46",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T09:50:00",
-    "date_maj": "2026-12-20T10:00:51",
+    "date_publication": "2026-12-20T10:05:00",
+    "date_maj": "2026-12-20T10:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "24+460",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Pont",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 24+460, à Pont, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a2556dfcabda",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-20T10:05:00",
+    "date_maj": "2026-12-20T10:15:46",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.32499,
+     47.18145
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T09:50:00",
-    "date_maj": "2026-12-20T10:00:51",
+    "date_publication": "2026-12-20T10:05:00",
+    "date_maj": "2026-12-20T10:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T09:50:00",
-    "date_maj": "2026-12-20T10:00:51",
+    "date_publication": "2026-12-20T10:05:00",
+    "date_maj": "2026-12-20T10:15:46",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +137,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A19",
+    "sens": "nord-sud",
+    "direction": "Sens (A5) → Orléans (A10)",
+    "pr_debut": "19+290",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Villeneuve-la-Dondagre",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 19+290, à Villeneuve-la-Dondagre ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ef2fb3382f43",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-20T10:05:00",
+    "date_maj": "2026-12-20T10:15:46",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.13825,
+     48.13831
     ]
    }
   }
