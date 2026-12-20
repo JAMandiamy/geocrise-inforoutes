@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T19:35:00",
- "date_maj": "2026-12-20T20:00:47",
+ "date_publication": "2026-12-20T20:05:00",
+ "date_maj": "2026-12-20T20:15:32",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T19:35:00",
-    "date_maj": "2026-12-20T20:00:47",
+    "date_publication": "2026-12-20T20:05:00",
+    "date_maj": "2026-12-20T20:15:32",
     "precision": "commune"
    },
    "geometry": {
@@ -42,26 +42,26 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "278+200",
-    "pr_fin": "277+800",
-    "longueur_km": 0.4,
+    "pr_debut": "278+150",
+    "pr_fin": "278",
+    "longueur_km": 0.2,
     "commune": "Crugey",
     "commune_fin": "",
-    "heure_evt": "2026-12-20T19:04:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 19h04, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 277+900, à Crugey, Sur voie de droite, sur bande d'arrêt d'urgence ; À 19h09, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 278+200 et 277+800 (sur 0,4 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b19579187f56",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 278+150 et 278 (sur 0,2 km), à Crugey, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "28749bdf7cfb",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T19:35:00",
-    "date_maj": "2026-12-20T20:00:47",
+    "date_publication": "2026-12-20T20:05:00",
+    "date_maj": "2026-12-20T20:15:32",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T19:35:00",
-    "date_maj": "2026-12-20T20:00:47",
+    "date_publication": "2026-12-20T20:05:00",
+    "date_maj": "2026-12-20T20:15:32",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T19:35:00",
-    "date_maj": "2026-12-20T20:00:47",
+    "date_publication": "2026-12-20T20:05:00",
+    "date_maj": "2026-12-20T20:15:32",
     "precision": "commune"
    },
    "geometry": {
@@ -144,33 +144,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "333",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Rémy",
-    "commune_fin": "",
+    "pr_debut": "332+100",
+    "pr_fin": "333",
+    "longueur_km": 0.9,
+    "commune": "Châtenoy-le-Royal",
+    "commune_fin": "Saint-Rémy",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 333, à Saint-Rémy, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bad1a3fe5124",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 332+100 et 333 (sur 0,9 km), de Châtenoy-le-Royal à Saint-Rémy, Sur voie de gauche, La mesure est obligatoire ; Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 333, à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b947b933afdd",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T19:35:00",
-    "date_maj": "2026-12-20T20:00:47",
-    "precision": "commune"
+    "date_publication": "2026-12-20T20:05:00",
+    "date_maj": "2026-12-20T20:15:32",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.82616,
-     46.75889
+     4.81841,
+     46.774415000000005
     ]
    }
   }
