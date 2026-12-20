@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T15:20:00",
- "date_maj": "2026-12-20T15:45:29",
+ "date_publication": "2026-12-20T15:50:00",
+ "date_maj": "2026-12-20T16:00:45",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A311",
-    "sens": "sud-nord",
-    "direction": "Perrigny-les-Dijon (A31) → Dijon (N274)",
-    "pr_debut": "30",
-    "pr_fin": "31",
-    "longueur_km": 1.0,
-    "commune": "Perrigny-lès-Dijon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident - Événement signalé, A311, de Perrigny-les-Dijon (A31) vers Dijon (N274) (sens sud-nord), entre les PR 30 et 31 (sur 1,0 km), à Perrigny-lès-Dijon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "041e35a37943",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.02072,
-     47.25659
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
+    "date_publication": "2026-12-20T15:50:00",
+    "date_maj": "2026-12-20T16:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -87,15 +53,15 @@
     "longueur_km": "",
     "commune": "Neuvy-sur-Loire",
     "commune_fin": "",
-    "heure_evt": "2026-12-19T15:27:00",
+    "heure_evt": "2026-12-20T15:27:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
     "texte": "À 15h27, Route fermée, applicable à tous les véhicules, A77, de Paris vers Nevers (sens nord-sud), Impact : route coupée, toutes les voiesImpact : route coupée, toutes les voies, au PR 88+310, à Neuvy-sur-Loire, situé sur une Aire de service, Sur toutes les voies, sur bande d'arrêt d'urgence, sur accotement, La mesure est obligatoire ; À 15h41, Route fermée, applicable à tous les véhicules, au PR 88+310, situé sur une Aire de service, Sur toutes les voies, sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
+    "date_publication": "2026-12-20T15:50:00",
+    "date_maj": "2026-12-20T16:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
+    "date_publication": "2026-12-20T15:50:00",
+    "date_maj": "2026-12-20T16:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -137,74 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "112+310",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Piffonds",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 112+310, à Piffonds, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3379dd6fcc53",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14669,
-     48.05714
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "209+488",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Sauvigny-le-Bois",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A6 (deux sens), au PR 209+488, à Sauvigny-le-Bois ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e076ea155b0e",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T15:20:00",
-    "date_maj": "2026-12-20T15:45:29",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.96242,
-     47.5131
     ]
    }
   }
