@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-20T14:05:00",
- "date_maj": "2026-12-20T14:15:29",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A19",
-    "sens": "sud-nord",
-    "direction": "Orléans (A10) → Sens (A5)",
-    "pr_debut": "1",
-    "pr_fin": "0+700",
-    "longueur_km": 0.3,
-    "commune": "Cuy",
-    "commune_fin": "La Chapelle-sur-Oreuse",
-    "heure_evt": "2026-12-20T13:18:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 13h18, Réduction du nombre de voies, applicable à tous les véhicules, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 1 et 0+700 (sur 0,3 km), de Cuy à La Chapelle-sur-Oreuse, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 13h30, Accident, 1 VL, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 0+700, à La Chapelle-sur-Oreuse ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d477b92cfd9c",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T14:05:00",
-    "date_maj": "2026-12-20T14:15:29",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      3.27231,
-      48.25615
-     ],
-     [
-      3.3016,
-      48.2955
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-20T14:20:00",
+ "date_maj": "2026-12-20T14:30:44",
+ "features": []
 }
