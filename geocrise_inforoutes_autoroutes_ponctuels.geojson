@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T11:20:00",
- "date_maj": "2026-12-20T11:30:38",
+ "date_publication": "2026-12-20T11:35:00",
+ "date_maj": "2026-12-20T11:45:31",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "1ad90d5feb2d",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -146,11 +146,11 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "370+401",
+    "pr_debut": "370+100",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Montbellet",
@@ -158,12 +158,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 370+401, à Montbellet ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8f79dd2a783a",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 370+100, à Montbellet, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a09ff939e978",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -177,40 +177,6 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "328+174",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Champforgeuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 328+174, à Champforgeuil, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c5c7bbecccfb",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.82274,
-     46.81345
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "importance": 2,
     "type_evt": "Animal errant",
     "groupe": "2 - Météo et environnement",
@@ -218,7 +184,7 @@
     "route": "A19",
     "sens": "deux sens",
     "direction": "",
-    "pr_debut": "2+625",
+    "pr_debut": "1+925",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Cuy",
@@ -226,12 +192,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal errant, A19 (deux sens), au PR 2+625, à Cuy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "273ff4152940",
+    "texte": "Animal errant, A19 (deux sens), au PR 1+925, à Cuy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ca7fc61d40ff",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T11:20:00",
-    "date_maj": "2026-12-20T11:30:38",
+    "date_publication": "2026-12-20T11:35:00",
+    "date_maj": "2026-12-20T11:45:31",
     "precision": "commune"
    },
    "geometry": {
