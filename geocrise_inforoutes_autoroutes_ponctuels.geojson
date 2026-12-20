@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T13:35:00",
- "date_maj": "2026-12-20T13:45:28",
+ "date_publication": "2026-12-20T13:50:00",
+ "date_maj": "2026-12-20T13:58:51",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T13:35:00",
-    "date_maj": "2026-12-20T13:45:28",
+    "date_publication": "2026-12-20T13:50:00",
+    "date_maj": "2026-12-20T13:58:51",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "261+140",
-    "pr_fin": "286+900",
-    "longueur_km": 25.8,
-    "commune": "Thoisy-le-Désert",
-    "commune_fin": "Bligny-sur-Ouche",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1ad90d5feb2d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T13:35:00",
-    "date_maj": "2026-12-20T13:45:28",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.605375,
-     47.183375
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T13:35:00",
-    "date_maj": "2026-12-20T13:45:28",
+    "date_publication": "2026-12-20T13:50:00",
+    "date_maj": "2026-12-20T13:58:51",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T13:35:00",
-    "date_maj": "2026-12-20T13:45:28",
+    "date_publication": "2026-12-20T13:50:00",
+    "date_maj": "2026-12-20T13:58:51",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "d477b92cfd9c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T13:35:00",
-    "date_maj": "2026-12-20T13:45:28",
+    "date_publication": "2026-12-20T13:50:00",
+    "date_maj": "2026-12-20T13:58:51",
     "precision": "communes (début → fin)"
    },
    "geometry": {
