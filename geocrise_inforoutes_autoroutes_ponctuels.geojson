@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-20T10:50:00",
- "date_maj": "2026-12-20T11:00:47",
+ "date_publication": "2026-12-20T11:05:00",
+ "date_maj": "2026-12-20T11:15:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T10:50:00",
-    "date_maj": "2026-12-20T11:00:47",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -48,27 +48,61 @@
     "route": "A36",
     "sens": "deux sens",
     "direction": "",
-    "pr_debut": "194+746",
+    "pr_debut": "193+746",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Chamblanc",
+    "commune": "Pagny-le-Château",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A36 (deux sens), au PR 194+746, à Chamblanc ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "79ceac1ea15b",
+    "texte": "Animal errant - Événement signalé, A36 (deux sens), au PR 193+746, à Pagny-le-Château ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9055700f23f2",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-20T10:50:00",
-    "date_maj": "2026-12-20T11:00:47",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.16414,
-     47.0223
+     5.20436,
+     47.04816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "261+140",
+    "pr_fin": "286+900",
+    "longueur_km": 25.8,
+    "commune": "Thoisy-le-Désert",
+    "commune_fin": "Bligny-sur-Ouche",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1ad90d5feb2d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.605375,
+     47.183375
     ]
    }
   },
@@ -94,8 +128,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-20T10:50:00",
-    "date_maj": "2026-12-20T11:00:47",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-20T10:50:00",
-    "date_maj": "2026-12-20T11:00:47",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +171,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "328+174",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Champforgeuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 328+174, à Champforgeuil, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c5c7bbecccfb",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.82274,
+     46.81345
     ]
    }
   },
@@ -162,8 +230,8 @@
     "evt_id": "273ff4152940",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-20T10:50:00",
-    "date_maj": "2026-12-20T11:00:47",
+    "date_publication": "2026-12-20T11:05:00",
+    "date_maj": "2026-12-20T11:15:33",
     "precision": "commune"
    },
    "geometry": {
