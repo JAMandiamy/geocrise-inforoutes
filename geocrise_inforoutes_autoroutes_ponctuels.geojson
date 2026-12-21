@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T09:20:00",
- "date_maj": "2026-12-21T09:30:44",
+ "date_publication": "2026-12-21T09:35:00",
+ "date_maj": "2026-12-21T09:45:41",
  "features": [
   {
    "type": "Feature",
@@ -26,42 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T09:20:00",
-    "date_maj": "2026-12-21T09:30:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "34+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 34+100, à Flagey-lès-Auxonne, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d26a96cf1982",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T09:20:00",
-    "date_maj": "2026-12-21T09:30:44",
+    "date_publication": "2026-12-21T09:35:00",
+    "date_maj": "2026-12-21T09:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "2231f08af3a0",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T09:20:00",
-    "date_maj": "2026-12-21T09:30:44",
+    "date_publication": "2026-12-21T09:35:00",
+    "date_maj": "2026-12-21T09:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -109,34 +75,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A77",
-    "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "88+310",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "21+300",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Neuvy-sur-Loire",
+    "commune": "Soirans",
     "commune_fin": "",
-    "heure_evt": "2026-12-19T17:42:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Le 19/12/2026 à 17h42, Route fermée, applicable à tous les véhicules, A77, de Paris vers Nevers (sens nord-sud), Impact : route coupée, toutes les voies, au PR 88+310, à Neuvy-sur-Loire, situé sur une Aire de service, Sur toutes les voies, sur bande d'arrêt d'urgence, sur accotement, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ed236b2bec4b",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-21T09:20:00",
-    "date_maj": "2026-12-21T09:30:44",
+    "texte": "Véhicule arrêté, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 21+300, à Soirans, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4d64c2b3f84e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-21T09:35:00",
+    "date_maj": "2026-12-21T09:45:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     2.88663,
-     47.52914
+     5.2987,
+     47.2118
     ]
    }
   },
@@ -162,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T09:20:00",
-    "date_maj": "2026-12-21T09:30:44",
+    "date_publication": "2026-12-21T09:35:00",
+    "date_maj": "2026-12-21T09:45:41",
     "precision": "commune"
    },
    "geometry": {
