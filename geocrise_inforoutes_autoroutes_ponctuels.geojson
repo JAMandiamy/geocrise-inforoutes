@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T16:05:00",
- "date_maj": "2026-12-21T16:15:37",
+ "date_publication": "2026-12-21T16:20:00",
+ "date_maj": "2026-12-21T16:30:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T16:05:00",
-    "date_maj": "2026-12-21T16:15:37",
+    "date_publication": "2026-12-21T16:20:00",
+    "date_maj": "2026-12-21T16:30:45",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "277",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Crugey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 277, à Crugey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fa36e8f72253",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-21T16:20:00",
+    "date_maj": "2026-12-21T16:30:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6795,
+     47.1811
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T16:05:00",
-    "date_maj": "2026-12-21T16:15:37",
+    "date_publication": "2026-12-21T16:20:00",
+    "date_maj": "2026-12-21T16:30:45",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "328+340",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Champforgeuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, toutes les voiesImpact : voies rétrécies, toutes les voies, au PR 328+340, à Champforgeuil, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; Véhicule arrêté, au PR 328+520, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "50f2fcd3fd36",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-21T16:20:00",
+    "date_maj": "2026-12-21T16:30:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.82274,
+     46.81345
     ]
    }
   },
@@ -94,8 +162,8 @@
     "evt_id": "57045b697939",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-21T16:05:00",
-    "date_maj": "2026-12-21T16:15:37",
+    "date_publication": "2026-12-21T16:20:00",
+    "date_maj": "2026-12-21T16:30:45",
     "precision": "commune"
    },
    "geometry": {
