@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T23:05:00",
- "date_maj": "2026-12-21T23:15:31",
+ "date_publication": "2026-12-21T23:20:00",
+ "date_maj": "2026-12-21T23:30:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T23:05:00",
-    "date_maj": "2026-12-21T23:15:31",
+    "date_publication": "2026-12-21T23:20:00",
+    "date_maj": "2026-12-21T23:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -41,8 +41,8 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 308+100, à Montagny-lès-Beaune ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2c9f043019a0",
+    "texte": "Véhicule arrêté - PL, A6, de Lyon vers Paris (sens sud-nord), au PR 308+100, à Montagny-lès-Beaune, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4e59ea6ade27",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T23:05:00",
-    "date_maj": "2026-12-21T23:15:31",
+    "date_publication": "2026-12-21T23:20:00",
+    "date_maj": "2026-12-21T23:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T23:05:00",
-    "date_maj": "2026-12-21T23:15:31",
+    "date_publication": "2026-12-21T23:20:00",
+    "date_maj": "2026-12-21T23:30:35",
     "precision": "commune"
    },
    "geometry": {
