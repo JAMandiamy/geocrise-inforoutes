@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T14:05:00",
- "date_maj": "2026-12-21T14:15:35",
+ "date_publication": "2026-12-21T14:20:00",
+ "date_maj": "2026-12-21T14:30:41",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "non",
+    "route": "A31",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "67+345",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Til-Châtel",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant, A31 (deux sens), au PR 67+345, à Til-Châtel ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ca9f0039e08d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-21T14:20:00",
+    "date_maj": "2026-12-21T14:30:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.19545,
+     47.5234
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T14:05:00",
-    "date_maj": "2026-12-21T14:15:35",
+    "date_publication": "2026-12-21T14:20:00",
+    "date_maj": "2026-12-21T14:30:41",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "38+831",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Fauverney",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 38+831, à Fauverney, situé sur bretelle de l'échangeur, Sur bande d'arrêt d'urgence, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "495db0c56b08",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T14:05:00",
-    "date_maj": "2026-12-21T14:15:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.14636,
-     47.26316
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T14:05:00",
-    "date_maj": "2026-12-21T14:15:35",
+    "date_publication": "2026-12-21T14:20:00",
+    "date_maj": "2026-12-21T14:30:41",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule en feu",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "116+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule en feu, A6, de Paris vers Lyon (sens ouest-est), au PR 116+800, à Saint-Loup-d'Ordon, situé sur une Aire de service, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9b8a2719864b",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-21T14:05:00",
-    "date_maj": "2026-12-21T14:15:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14955,
-     48.00995
     ]
    }
   },
@@ -162,8 +128,42 @@
     "evt_id": "57045b697939",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-21T14:05:00",
-    "date_maj": "2026-12-21T14:15:35",
+    "date_publication": "2026-12-21T14:20:00",
+    "date_maj": "2026-12-21T14:30:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14955,
+     48.00995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule en feu",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "116+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule en feu, A6, de Paris vers Lyon (sens ouest-est), au PR 116+800, à Saint-Loup-d'Ordon, situé sur une Aire de service, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9b8a2719864b",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-21T14:20:00",
+    "date_maj": "2026-12-21T14:30:41",
     "precision": "commune"
    },
    "geometry": {
