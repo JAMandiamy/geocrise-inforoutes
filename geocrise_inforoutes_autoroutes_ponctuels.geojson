@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T08:35:00",
- "date_maj": "2026-12-21T08:45:33",
+ "date_publication": "2026-12-21T08:50:00",
+ "date_maj": "2026-12-21T09:00:50",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T08:35:00",
-    "date_maj": "2026-12-21T08:45:33",
+    "date_publication": "2026-12-21T08:50:00",
+    "date_maj": "2026-12-21T09:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "est-ouest",
+    "direction": "Mulhouse → Beaune",
+    "pr_debut": "176+518",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Seine-en-Bâche",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies neutralisées, toutes les voies, au PR 176+518, à Saint-Seine-en-Bâche, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ddecccac4545",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-21T08:50:00",
+    "date_maj": "2026-12-21T09:00:50",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3753,
+     47.11317
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "fdd2facbb9e9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-21T08:35:00",
-    "date_maj": "2026-12-21T08:45:33",
+    "date_publication": "2026-12-21T08:50:00",
+    "date_maj": "2026-12-21T09:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +103,6 @@
     "coordinates": [
      2.88663,
      47.52914
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A406",
-    "sens": "ouest-est",
-    "direction": "Mâcon → Bourg-en-Bresse",
-    "pr_debut": "9+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Varennes-lès-Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident - Événement signalé, A406, de Mâcon vers Bourg-en-Bresse (sens ouest-est), au PR 9+100, à Varennes-lès-Mâcon, situé sur la bretelle de sortie de l'échangeur, Hors voie de circulation, sur accotement, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f7ddfe29358d",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T08:35:00",
-    "date_maj": "2026-12-21T08:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.80883,
-     46.26906
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T08:35:00",
-    "date_maj": "2026-12-21T08:45:33",
+    "date_publication": "2026-12-21T08:50:00",
+    "date_maj": "2026-12-21T09:00:50",
     "precision": "commune"
    },
    "geometry": {
