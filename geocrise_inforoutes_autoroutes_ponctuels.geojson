@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T22:50:00",
- "date_maj": "2026-12-21T23:00:44",
+ "date_publication": "2026-12-21T23:05:00",
+ "date_maj": "2026-12-21T23:15:31",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T22:50:00",
-    "date_maj": "2026-12-21T23:00:44",
+    "date_publication": "2026-12-21T23:05:00",
+    "date_maj": "2026-12-21T23:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "256",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Éguilly",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 256, à Éguilly, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a5195bcc7e3b",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T22:50:00",
-    "date_maj": "2026-12-21T23:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.50099,
-     47.30313
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "2c9f043019a0",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T22:50:00",
-    "date_maj": "2026-12-21T23:00:44",
+    "date_publication": "2026-12-21T23:05:00",
+    "date_maj": "2026-12-21T23:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T22:50:00",
-    "date_maj": "2026-12-21T23:00:44",
+    "date_publication": "2026-12-21T23:05:00",
+    "date_maj": "2026-12-21T23:15:31",
     "precision": "commune"
    },
    "geometry": {
