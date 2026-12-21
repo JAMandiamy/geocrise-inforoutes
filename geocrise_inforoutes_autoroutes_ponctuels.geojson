@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-21T15:20:00",
- "date_maj": "2026-12-21T15:30:48",
+ "date_publication": "2026-12-21T15:35:00",
+ "date_maj": "2026-12-21T15:45:38",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A31",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "66+944",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Til-Châtel",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A31 (deux sens), au PR 66+944, à Til-Châtel ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0f47ef9d6f47",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T15:20:00",
-    "date_maj": "2026-12-21T15:30:48",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.19545,
-     47.5234
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-21T15:20:00",
-    "date_maj": "2026-12-21T15:30:48",
+    "date_publication": "2026-12-21T15:35:00",
+    "date_maj": "2026-12-21T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-21T15:20:00",
-    "date_maj": "2026-12-21T15:30:48",
+    "date_publication": "2026-12-21T15:35:00",
+    "date_maj": "2026-12-21T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "9b8a2719864b",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-21T15:20:00",
-    "date_maj": "2026-12-21T15:30:48",
+    "date_publication": "2026-12-21T15:35:00",
+    "date_maj": "2026-12-21T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "57045b697939",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-21T15:20:00",
-    "date_maj": "2026-12-21T15:30:48",
+    "date_publication": "2026-12-21T15:35:00",
+    "date_maj": "2026-12-21T15:45:38",
     "precision": "commune"
    },
    "geometry": {
