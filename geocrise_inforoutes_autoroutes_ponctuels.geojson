@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T17:35:00",
- "date_maj": "2026-12-22T17:45:35",
+ "date_publication": "2026-12-22T17:50:00",
+ "date_maj": "2026-12-22T18:00:51",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T17:35:00",
-    "date_maj": "2026-12-22T17:45:35",
+    "date_publication": "2026-12-22T17:50:00",
+    "date_maj": "2026-12-22T18:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T17:35:00",
-    "date_maj": "2026-12-22T17:45:35",
+    "date_publication": "2026-12-22T17:50:00",
+    "date_maj": "2026-12-22T18:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T17:35:00",
-    "date_maj": "2026-12-22T17:45:35",
+    "date_publication": "2026-12-22T17:50:00",
+    "date_maj": "2026-12-22T18:00:51",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "94",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Beaurepaire-en-Bresse",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 94, à Beaurepaire-en-Bresse, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fe24338d428a",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-22T17:50:00",
+    "date_maj": "2026-12-22T18:00:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3952,
+     46.66876
     ]
    }
   }
