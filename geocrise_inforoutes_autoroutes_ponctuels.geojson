@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T21:05:00",
- "date_maj": "2026-12-22T21:30:44",
+ "date_publication": "2026-12-22T21:35:00",
+ "date_maj": "2026-12-22T21:45:31",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "2",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Vignoles",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 2, à Vignoles ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "07ba91fc0c20",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T21:05:00",
-    "date_maj": "2026-12-22T21:30:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.88104,
-     47.02533
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T21:05:00",
-    "date_maj": "2026-12-22T21:30:44",
+    "date_publication": "2026-12-22T21:35:00",
+    "date_maj": "2026-12-22T21:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T21:05:00",
-    "date_maj": "2026-12-22T21:30:44",
+    "date_publication": "2026-12-22T21:35:00",
+    "date_maj": "2026-12-22T21:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T21:05:00",
-    "date_maj": "2026-12-22T21:30:44",
+    "date_publication": "2026-12-22T21:35:00",
+    "date_maj": "2026-12-22T21:45:31",
     "precision": "commune"
    },
    "geometry": {
