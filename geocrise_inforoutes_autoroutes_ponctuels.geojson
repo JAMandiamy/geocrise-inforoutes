@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T18:35:00",
- "date_maj": "2026-12-22T18:45:31",
+ "date_publication": "2026-12-22T18:50:00",
+ "date_maj": "2026-12-22T19:00:48",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "39",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Fauverney",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 39, à Fauverney ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "35916210b57b",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-22T18:50:00",
+    "date_maj": "2026-12-22T19:00:48",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.14636,
+     47.26316
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
+    "date_publication": "2026-12-22T18:50:00",
+    "date_maj": "2026-12-22T19:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +94,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
+    "date_publication": "2026-12-22T18:50:00",
+    "date_maj": "2026-12-22T19:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
+    "date_publication": "2026-12-22T18:50:00",
+    "date_maj": "2026-12-22T19:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -110,101 +144,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "322+110",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Fontaines",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 322+110, à Fontaines ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "626936d8a4dc",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.77446,
-     46.8503
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "sud-nord",
-    "direction": "Bourg-en-Bresse → Dijon",
-    "pr_debut": "94",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Beaurepaire-en-Bresse",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 94, à Beaurepaire-en-Bresse, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "fe24338d428a",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.3952,
-     46.66876
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "211",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Magny",
+    "pr_debut": "212",
+    "pr_fin": "211+700",
+    "longueur_km": 0.3,
+    "commune": "Sceaux",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-22T18:42:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernée, au PR 211, à Magny, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "99cf8ec08f76",
+    "texte": "À 18h42, Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 211+700, à Sceaux, Sur voie de droite ; À 18h43, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 212 et 211+700 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2f83aa833307",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-22T18:35:00",
-    "date_maj": "2026-12-22T18:45:31",
+    "date_publication": "2026-12-22T18:50:00",
+    "date_maj": "2026-12-22T19:00:48",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.96625,
-     47.46815
+     4.02102,
+     47.5148
     ]
    }
   }
