@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T19:20:00",
- "date_maj": "2026-12-22T19:30:54",
+ "date_publication": "2026-12-22T19:35:00",
+ "date_maj": "2026-12-22T19:45:35",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "39",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Fauverney",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 39, à Fauverney ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "43cce4903eec",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T19:20:00",
-    "date_maj": "2026-12-22T19:30:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.14636,
-     47.26316
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T19:20:00",
-    "date_maj": "2026-12-22T19:30:54",
+    "date_publication": "2026-12-22T19:35:00",
+    "date_maj": "2026-12-22T19:45:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T19:20:00",
-    "date_maj": "2026-12-22T19:30:54",
+    "date_publication": "2026-12-22T19:35:00",
+    "date_maj": "2026-12-22T19:45:35",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T19:20:00",
-    "date_maj": "2026-12-22T19:30:54",
+    "date_publication": "2026-12-22T19:35:00",
+    "date_maj": "2026-12-22T19:45:35",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "2f83aa833307",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-22T19:20:00",
-    "date_maj": "2026-12-22T19:30:54",
+    "date_publication": "2026-12-22T19:35:00",
+    "date_maj": "2026-12-22T19:45:35",
     "precision": "commune"
    },
    "geometry": {
