@@ -1,161 +1,41 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-22T09:20:00",
- "date_maj": "2026-12-22T09:30:42",
+ "date_publication": "2026-12-22T09:35:00",
+ "date_maj": "2026-12-22T09:45:31",
  "features": [
   {
    "type": "Feature",
    "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
+    "importance": 2,
+    "type_evt": "Animal écrasé",
+    "groupe": "2 - Météo et environnement",
     "signale": "non",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "5",
-    "pr_fin": "5+477",
-    "longueur_km": 0.5,
-    "commune": "Neuilly-lès-Dijon",
-    "commune_fin": "Crimolois",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Route fermée, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : route coupée, toutes les voies, entre les PR 5 et 5+477 (sur 0,5 km), de Neuilly-lès-Dijon à Crimolois, Sur toutes les voies, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "00331c42b2ff",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T09:20:00",
-    "date_maj": "2026-12-22T09:30:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      5.10186,
-      47.27554
-     ],
-     [
-      5.12376,
-      47.26877
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "5",
-    "pr_fin": "5+312",
-    "longueur_km": 0.4,
-    "commune": "Neuilly-lès-Dijon",
-    "commune_fin": "Crimolois",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Route fermée, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : route coupée, toutes les voies, entre les PR 5 et 5+312 (sur 0,4 km), de Neuilly-lès-Dijon à Crimolois, Sur toutes les voies, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b64e9bcedce5",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T09:20:00",
-    "date_maj": "2026-12-22T09:30:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      5.10186,
-      47.27554
-     ],
-     [
-      5.12376,
-      47.26877
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "5",
+    "pr_debut": "0",
     "pr_fin": "5+600",
-    "longueur_km": 0.6,
-    "commune": "Neuilly-lès-Dijon",
+    "longueur_km": 5.6,
+    "commune": "Dijon",
     "commune_fin": "Crimolois",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Route fermée, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : route coupée, toutes les voies, entre les PR 5 et 5+600 (sur 0,6 km), de Neuilly-lès-Dijon à Crimolois, Sur toutes les voies, sur autre voie, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7e511e82b19c",
+    "texte": "Animal écrasé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 0 et 5+600 (sur 5,6 km), de Dijon à Crimolois, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3d59a11a2906",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T09:20:00",
-    "date_maj": "2026-12-22T09:30:42",
+    "date_publication": "2026-12-22T09:35:00",
+    "date_maj": "2026-12-22T09:45:31",
     "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      5.10186,
-      47.27554
-     ],
-     [
-      5.12376,
-      47.26877
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Route fermée",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "5",
-    "pr_fin": "5+345",
-    "longueur_km": 0.4,
-    "commune": "Neuilly-lès-Dijon",
-    "commune_fin": "Crimolois",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Route fermée, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : route coupée, toutes les voies, entre les PR 5 et 5+345 (sur 0,4 km), de Neuilly-lès-Dijon à Crimolois, Sur toutes les voies, sur autre voie, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3724c240c74d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T09:20:00",
-    "date_maj": "2026-12-22T09:30:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      5.10186,
-      47.27554
+      5.04476,
+      47.33199
      ],
      [
       5.12376,
