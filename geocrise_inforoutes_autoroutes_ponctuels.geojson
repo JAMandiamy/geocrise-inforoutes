@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T02:50:00",
- "date_maj": "2026-12-22T03:00:43",
+ "date_publication": "2026-12-22T03:05:00",
+ "date_maj": "2026-12-22T03:06:18",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T02:50:00",
-    "date_maj": "2026-12-22T03:00:43",
+    "date_publication": "2026-12-22T03:05:00",
+    "date_maj": "2026-12-22T03:06:18",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "297+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Savigny-lès-Beaune",
-    "commune_fin": "",
-    "heure_evt": "2026-12-22T02:07:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 2h07, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 297+200, à Savigny-lès-Beaune, Sur voie de gauche, La mesure est obligatoire ; À 2h12, Accident, 1 VL, au PR 297+200 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2a0978676b43",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T02:50:00",
-    "date_maj": "2026-12-22T03:00:43",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.79446,
-     47.07968
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T02:50:00",
-    "date_maj": "2026-12-22T03:00:43",
+    "date_publication": "2026-12-22T03:05:00",
+    "date_maj": "2026-12-22T03:06:18",
     "precision": "commune"
    },
    "geometry": {
