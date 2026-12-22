@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T16:20:00",
- "date_maj": "2026-12-22T16:30:52",
+ "date_publication": "2026-12-22T16:35:00",
+ "date_maj": "2026-12-22T16:45:32",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "e5361ce3488e",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.69167,
      47.14811
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "21+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Gilly-lès-Cîteaux",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 21+800, à Gilly-lès-Cîteaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0eaf0aa03074",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.99316,
-     47.17507
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +103,40 @@
     "coordinates": [
      5.3331,
      46.5481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "118+500",
+    "pr_fin": "118+700",
+    "longueur_km": 0.2,
+    "commune": "Condal",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), entre les PR 118+500 et 118+700 (sur 0,2 km), à Condal, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c2986a63e1d3",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.27961,
+     46.46851
     ]
    }
   },
@@ -162,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "c7294baf311d",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-22T16:20:00",
-    "date_maj": "2026-12-22T16:30:52",
+    "date_publication": "2026-12-22T16:35:00",
+    "date_maj": "2026-12-22T16:45:32",
     "precision": "commune"
    },
    "geometry": {
