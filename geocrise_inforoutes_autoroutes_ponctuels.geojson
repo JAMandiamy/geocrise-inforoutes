@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T19:35:00",
- "date_maj": "2026-12-22T19:45:35",
+ "date_publication": "2026-12-22T19:50:00",
+ "date_maj": "2026-12-22T20:00:47",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T19:35:00",
-    "date_maj": "2026-12-22T19:45:35",
+    "date_publication": "2026-12-22T19:50:00",
+    "date_maj": "2026-12-22T20:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T19:35:00",
-    "date_maj": "2026-12-22T19:45:35",
+    "date_publication": "2026-12-22T19:50:00",
+    "date_maj": "2026-12-22T20:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T19:35:00",
-    "date_maj": "2026-12-22T19:45:35",
+    "date_publication": "2026-12-22T19:50:00",
+    "date_maj": "2026-12-22T20:00:47",
     "precision": "commune"
    },
    "geometry": {
@@ -109,34 +109,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
-    "sens": "est-ouest",
+    "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "212",
-    "pr_fin": "211+700",
-    "longueur_km": 0.3,
-    "commune": "Sceaux",
+    "pr_debut": "332+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Rémy",
     "commune_fin": "",
-    "heure_evt": "2026-12-22T18:42:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 18h42, Accident, 1 VL, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 211+700, à Sceaux, Sur voie de droite ; À 18h43, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 212 et 211+700 (sur 0,3 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2f83aa833307",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-22T19:35:00",
-    "date_maj": "2026-12-22T19:45:35",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 332+800, à Saint-Rémy, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "44963335bbcd",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-22T19:50:00",
+    "date_maj": "2026-12-22T20:00:47",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.02102,
-     47.5148
+     4.82616,
+     46.75889
     ]
    }
   }
