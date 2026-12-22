@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-22T06:20:00",
- "date_maj": "2026-12-22T06:30:38",
+ "date_publication": "2026-12-22T06:35:00",
+ "date_maj": "2026-12-22T06:45:36",
  "features": [
   {
    "type": "Feature",
@@ -19,15 +19,15 @@
     "longueur_km": "",
     "commune": "Flagey-lès-Auxonne",
     "commune_fin": "",
-    "heure_evt": "2026-12-21T06:23:00",
+    "heure_evt": "2026-12-22T06:23:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
     "texte": "À 6h23, Animal écrasé - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-22T06:20:00",
-    "date_maj": "2026-12-22T06:30:38",
+    "date_publication": "2026-12-22T06:35:00",
+    "date_maj": "2026-12-22T06:45:36",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "301",
+    "pr_fin": "301+100",
+    "longueur_km": 0.1,
+    "commune": "Beaune",
+    "commune_fin": "",
+    "heure_evt": "2026-12-22T06:26:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 6h26, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 301 et 301+100 (sur 0,1 km), à Beaune, Sur voie de droite, La mesure est obligatoire ; À 6h28, Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 301+100 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f36ede5f592c",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-22T06:35:00",
+    "date_maj": "2026-12-22T06:45:36",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83008,
+     47.02744
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-22T06:20:00",
-    "date_maj": "2026-12-22T06:30:38",
+    "date_publication": "2026-12-22T06:35:00",
+    "date_maj": "2026-12-22T06:45:36",
     "precision": "commune"
    },
    "geometry": {
