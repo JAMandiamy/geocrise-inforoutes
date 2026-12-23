@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T19:20:00",
- "date_maj": "2026-12-23T19:30:45",
+ "date_publication": "2026-12-23T19:35:00",
+ "date_maj": "2026-12-23T19:45:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T19:20:00",
-    "date_maj": "2026-12-23T19:30:45",
+    "date_publication": "2026-12-23T19:35:00",
+    "date_maj": "2026-12-23T19:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T19:20:00",
-    "date_maj": "2026-12-23T19:30:45",
+    "date_publication": "2026-12-23T19:35:00",
+    "date_maj": "2026-12-23T19:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A19",
+    "sens": "nord-sud",
+    "direction": "Sens (A5) → Orléans (A10)",
+    "pr_debut": "15+620",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Villeroy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL - Événement signalé, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), au PR 15+620, à Villeroy, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "5a69c8f3ea7e",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-23T19:35:00",
+    "date_maj": "2026-12-23T19:45:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.18398,
+     48.18216
     ]
    }
   }
