@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T11:35:00",
- "date_maj": "2026-12-23T11:45:44",
+ "date_publication": "2026-12-23T11:50:00",
+ "date_maj": "2026-12-23T12:00:48",
  "features": [
   {
    "type": "Feature",
@@ -14,27 +14,27 @@
     "route": "A31",
     "sens": "sud-nord",
     "direction": "Lyon → Luxembourg",
-    "pr_debut": "62+500",
+    "pr_debut": "62+550",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Pichanges",
+    "commune": "Gemeaux",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+500, à Pichanges, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7b947a243550",
+    "texte": "Accident, 2 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+550, à Gemeaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a5400a0f37c4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:35:00",
-    "date_maj": "2026-12-23T11:45:44",
+    "date_publication": "2026-12-23T11:50:00",
+    "date_maj": "2026-12-23T12:00:48",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.1542,
-     47.45444
+     5.14921,
+     47.47373
     ]
    }
   },
@@ -60,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:35:00",
-    "date_maj": "2026-12-23T11:45:44",
+    "date_publication": "2026-12-23T11:50:00",
+    "date_maj": "2026-12-23T12:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "18ea5a0ef535",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:35:00",
-    "date_maj": "2026-12-23T11:45:44",
+    "date_publication": "2026-12-23T11:50:00",
+    "date_maj": "2026-12-23T12:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T11:35:00",
-    "date_maj": "2026-12-23T11:45:44",
+    "date_publication": "2026-12-23T11:50:00",
+    "date_maj": "2026-12-23T12:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +137,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "150+970",
+    "pr_fin": "206+800",
+    "longueur_km": 55.9,
+    "commune": "Appoigny",
+    "commune_fin": "Provency",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7074e74d0113",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-23T11:50:00",
+    "date_maj": "2026-12-23T12:00:48",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.7386749999999997,
+     47.7035
     ]
    }
   }
