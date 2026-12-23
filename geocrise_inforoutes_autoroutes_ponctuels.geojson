@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T11:50:00",
- "date_maj": "2026-12-23T12:00:48",
+ "date_publication": "2026-12-23T12:05:00",
+ "date_maj": "2026-12-23T12:15:31",
  "features": [
   {
    "type": "Feature",
@@ -22,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 2 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+550, à Gemeaux, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a5400a0f37c4",
+    "texte": "Accident, 2 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+550, à Gemeaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "694a86617de4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:50:00",
-    "date_maj": "2026-12-23T12:00:48",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:50:00",
-    "date_maj": "2026-12-23T12:00:48",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -76,33 +76,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "276+900",
-    "pr_fin": "277",
-    "longueur_km": 0.1,
-    "commune": "Crugey",
-    "commune_fin": "",
-    "heure_evt": "2026-12-23T11:08:00",
+    "pr_debut": "206+800",
+    "pr_fin": "261+140",
+    "longueur_km": 54.4,
+    "commune": "Provency",
+    "commune_fin": "Thoisy-le-Désert",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h08, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 277, à Crugey, Sur bande d'arrêt d'urgence ; À 11h24, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 276+900 et 277 (sur 0,1 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "18ea5a0ef535",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:50:00",
-    "date_maj": "2026-12-23T12:00:48",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.6795,
-     47.1811
+     4.52148,
+     47.24999
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T11:50:00",
-    "date_maj": "2026-12-23T12:00:48",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "7074e74d0113",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T11:50:00",
-    "date_maj": "2026-12-23T12:00:48",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -171,6 +171,40 @@
     "coordinates": [
      3.7386749999999997,
      47.7035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "112+900",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 112+900, à Piffonds, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b3a6149bff0b",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-23T12:05:00",
+    "date_maj": "2026-12-23T12:15:31",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
     ]
    }
   }
