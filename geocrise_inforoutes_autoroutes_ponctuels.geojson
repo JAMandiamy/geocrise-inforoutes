@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T18:35:00",
- "date_maj": "2026-12-23T18:45:53",
+ "date_publication": "2026-12-23T19:05:00",
+ "date_maj": "2026-12-23T19:07:04",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T18:35:00",
-    "date_maj": "2026-12-23T18:45:53",
+    "date_publication": "2026-12-23T19:05:00",
+    "date_maj": "2026-12-23T19:07:04",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "14",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Agencourt",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 14, à Agencourt, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f71d3219c6aa",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T18:35:00",
-    "date_maj": "2026-12-23T18:45:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.98935,
-     47.12521
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "314+163",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Merceuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 314+163, à Merceuil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a763c062d383",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T18:35:00",
-    "date_maj": "2026-12-23T18:45:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86142,
-     46.95491
     ]
    }
   },
@@ -128,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T18:35:00",
-    "date_maj": "2026-12-23T18:45:53",
+    "date_publication": "2026-12-23T19:05:00",
+    "date_maj": "2026-12-23T19:07:04",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +69,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "181+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Cyr-les-Colons",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 2 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 181+700, à Saint-Cyr-les-Colons, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "45746f595aac",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T18:35:00",
-    "date_maj": "2026-12-23T18:45:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.7738,
-     47.72967
     ]
    }
   }
