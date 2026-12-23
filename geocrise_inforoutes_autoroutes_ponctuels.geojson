@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T08:20:00",
- "date_maj": "2026-12-23T08:30:43",
+ "date_publication": "2026-12-23T08:35:00",
+ "date_maj": "2026-12-23T08:45:32",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T08:20:00",
-    "date_maj": "2026-12-23T08:30:43",
+    "date_publication": "2026-12-23T08:35:00",
+    "date_maj": "2026-12-23T08:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T08:20:00",
-    "date_maj": "2026-12-23T08:30:43",
+    "date_publication": "2026-12-23T08:35:00",
+    "date_maj": "2026-12-23T08:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T08:20:00",
-    "date_maj": "2026-12-23T08:30:43",
+    "date_publication": "2026-12-23T08:35:00",
+    "date_maj": "2026-12-23T08:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -110,26 +110,26 @@
    "type": "Feature",
    "properties": {
     "importance": 3,
-    "type_evt": "Accident",
+    "type_evt": "Accident de matières dangereuses",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "193+400",
+    "pr_debut": "193",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Joux-la-Ville",
     "commune_fin": "",
-    "heure_evt": "2026-12-23T06:45:00",
+    "heure_evt": "2026-12-23T01:30:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 6h45, Accident, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 193+400, à Joux-la-Ville ; À 1h30, Accident de matières dangereuses, 1 PL, au PR 193, Sur voie de droite, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e83009088ed6",
+    "texte": "À 1h30, Accident de matières dangereuses, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 193, à Joux-la-Ville, Sur voie de droite, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8376b277ef45",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T08:20:00",
-    "date_maj": "2026-12-23T08:30:43",
+    "date_publication": "2026-12-23T08:35:00",
+    "date_maj": "2026-12-23T08:45:32",
     "precision": "commune"
    },
    "geometry": {
