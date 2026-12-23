@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
  "date_publication": "2026-12-23T17:50:00",
- "date_maj": "2026-12-23T17:51:53",
+ "date_maj": "2026-12-23T18:01:07",
  "features": [
   {
    "type": "Feature",
@@ -27,7 +27,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2026-12-23T17:50:00",
-    "date_maj": "2026-12-23T17:51:53",
+    "date_maj": "2026-12-23T18:01:07",
     "precision": "communes (début → fin)"
    },
    "geometry": {
