@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-23T13:35:00",
- "date_maj": "2026-12-23T13:45:31",
+ "date_publication": "2026-12-23T13:50:00",
+ "date_maj": "2026-12-23T14:00:48",
  "features": [
   {
    "type": "Feature",
@@ -15,19 +15,19 @@
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
     "pr_debut": "198+900",
-    "pr_fin": "198+600",
-    "longueur_km": 0.3,
+    "pr_fin": "198+700",
+    "longueur_km": 0.2,
     "commune": "Thory",
     "commune_fin": "Sainte-Colombe",
-    "heure_evt": "2026-12-23T13:29:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 13h29, Accident, 2 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 198+600, à Sainte-Colombe, Sur bande d'arrêt d'urgence ; À 13h35, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 198+900 et 198+600 (sur 0,3 km), de Thory à Sainte-Colombe, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "84343113ef3f",
+    "texte": "Accident, 2 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 198+700, à Sainte-Colombe, Sur bande d'arrêt d'urgence ; Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 198+900 et 198+700 (sur 0,2 km), de Thory à Sainte-Colombe, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "234d7b1cd35c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T13:35:00",
-    "date_maj": "2026-12-23T13:45:31",
+    "date_publication": "2026-12-23T13:50:00",
+    "date_maj": "2026-12-23T14:00:48",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -66,8 +66,8 @@
     "evt_id": "7074e74d0113",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T13:35:00",
-    "date_maj": "2026-12-23T13:45:31",
+    "date_publication": "2026-12-23T13:50:00",
+    "date_maj": "2026-12-23T14:00:48",
     "precision": "communes (début → fin)"
    },
    "geometry": {
