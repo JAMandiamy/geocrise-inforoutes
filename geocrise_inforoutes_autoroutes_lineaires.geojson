@@ -1,9 +1,49 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-23T13:20:00",
- "date_maj": "2026-12-23T13:30:40",
+ "date_publication": "2026-12-23T13:35:00",
+ "date_maj": "2026-12-23T13:45:31",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "198+900",
+    "pr_fin": "198+600",
+    "longueur_km": 0.3,
+    "commune": "Thory",
+    "commune_fin": "Sainte-Colombe",
+    "heure_evt": "2026-12-23T13:29:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 13h29, Accident, 2 VL, A6, de Lyon vers Paris (sens est-ouest), au PR 198+600, à Sainte-Colombe, Sur bande d'arrêt d'urgence ; À 13h35, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 198+900 et 198+600 (sur 0,3 km), de Thory à Sainte-Colombe, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "84343113ef3f",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-23T13:35:00",
+    "date_maj": "2026-12-23T13:45:31",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      3.91987,
+      47.57014
+     ],
+     [
+      3.95952,
+      47.57531
+     ]
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +66,8 @@
     "evt_id": "7074e74d0113",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T13:20:00",
-    "date_maj": "2026-12-23T13:30:40",
+    "date_publication": "2026-12-23T13:35:00",
+    "date_maj": "2026-12-23T13:45:31",
     "precision": "communes (début → fin)"
    },
    "geometry": {
