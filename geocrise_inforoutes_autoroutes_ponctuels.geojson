@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T08:50:00",
- "date_maj": "2026-12-23T09:00:54",
+ "date_publication": "2026-12-23T09:05:00",
+ "date_maj": "2026-12-23T09:15:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T08:50:00",
-    "date_maj": "2026-12-23T09:00:54",
+    "date_publication": "2026-12-23T09:05:00",
+    "date_maj": "2026-12-23T09:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +53,15 @@
     "longueur_km": 0.3,
     "commune": "Le Miroir",
     "commune_fin": "",
-    "heure_evt": "2026-12-22T09:01:00",
+    "heure_evt": "2026-12-23T09:01:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
     "texte": "À 9h01, Véhicule arrêté - PL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 106+500, à Le Miroir, Sur bande d'arrêt d'urgence ; À 9h12, Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), entre les PR 106+300 et 106+600 (sur 0,3 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T08:50:00",
-    "date_maj": "2026-12-23T09:00:54",
+    "date_publication": "2026-12-23T09:05:00",
+    "date_maj": "2026-12-23T09:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T08:50:00",
-    "date_maj": "2026-12-23T09:00:54",
+    "date_publication": "2026-12-23T09:05:00",
+    "date_maj": "2026-12-23T09:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -116,7 +116,7 @@
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "337+700",
+    "pr_debut": "337+600",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Sevrey",
@@ -124,12 +124,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 PL, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 337+700, à Sevrey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c9ab71c941d6",
+    "texte": "Accident, 1 VL, 1 PL, A6, de Paris vers Lyon (sens nord-sud), au PR 337+600, à Sevrey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "596734d834ae",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T08:50:00",
-    "date_maj": "2026-12-23T09:00:54",
+    "date_publication": "2026-12-23T09:05:00",
+    "date_maj": "2026-12-23T09:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +137,6 @@
     "coordinates": [
      4.83164,
      46.73669
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Accident de matières dangereuses",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "193",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Joux-la-Ville",
-    "commune_fin": "",
-    "heure_evt": "2026-12-23T01:30:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 1h30, Accident de matières dangereuses, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 193, à Joux-la-Ville, Sur voie de droite, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8376b277ef45",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T08:50:00",
-    "date_maj": "2026-12-23T09:00:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.86054,
-     47.61768
     ]
    }
   }
