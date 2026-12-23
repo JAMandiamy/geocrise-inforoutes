@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T15:20:00",
- "date_maj": "2026-12-23T15:30:48",
+ "date_publication": "2026-12-23T15:35:00",
+ "date_maj": "2026-12-23T15:45:33",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal écrasé",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "175+21",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "2026-12-23T06:23:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 6h23, Animal écrasé - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "92e637375d7a",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:20:00",
-    "date_maj": "2026-12-23T15:30:48",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,42 @@
     "evt_id": "00cccff50be6",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:20:00",
-    "date_maj": "2026-12-23T15:30:48",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal écrasé",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "175+21",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "2026-12-23T06:23:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 6h23, Animal écrasé - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "92e637375d7a",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:20:00",
-    "date_maj": "2026-12-23T15:30:48",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "a9f1fdd056d7",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:20:00",
-    "date_maj": "2026-12-23T15:30:48",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T15:20:00",
-    "date_maj": "2026-12-23T15:30:48",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -171,6 +171,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "347",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Laives",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A6, de Lyon vers Paris (sens sud-nord), au PR 347, à Laives, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "96eed8a50683",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-23T15:35:00",
+    "date_maj": "2026-12-23T15:45:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83571,
+     46.65443
     ]
    }
   }
