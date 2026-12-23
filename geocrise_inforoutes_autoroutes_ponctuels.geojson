@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T15:35:00",
- "date_maj": "2026-12-23T15:45:33",
+ "date_publication": "2026-12-23T15:50:00",
+ "date_maj": "2026-12-23T16:00:52",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "175+21",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "00cccff50be6",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
+    "date_publication": "2026-12-23T15:50:00",
+    "date_maj": "2026-12-23T16:00:52",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
+    "date_publication": "2026-12-23T15:50:00",
+    "date_maj": "2026-12-23T16:00:52",
     "precision": "commune"
    },
    "geometry": {
@@ -121,15 +87,15 @@
     "longueur_km": 39.1,
     "commune": "Levernois",
     "commune_fin": "Créancey",
-    "heure_evt": "2026-12-23T15:15:00",
+    "heure_evt": "2026-12-23T15:17:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 15h15, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; À 14h44, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 15h16, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a9f1fdd056d7",
+    "texte": "À 15h17, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; À 15h16, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; À 14h44, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 15h27, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; À 15h39, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7aa85abe3ac7",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
+    "date_publication": "2026-12-23T15:50:00",
+    "date_maj": "2026-12-23T16:00:52",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
+    "date_publication": "2026-12-23T15:50:00",
+    "date_maj": "2026-12-23T16:00:52",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +162,8 @@
     "evt_id": "96eed8a50683",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T15:35:00",
-    "date_maj": "2026-12-23T15:45:33",
+    "date_publication": "2026-12-23T15:50:00",
+    "date_maj": "2026-12-23T16:00:52",
     "precision": "commune"
    },
    "geometry": {
