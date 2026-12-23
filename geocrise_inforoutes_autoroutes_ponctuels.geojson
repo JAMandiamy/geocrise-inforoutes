@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T00:20:00",
- "date_maj": "2026-12-24T00:30:40",
+ "date_publication": "2026-12-24T00:35:00",
+ "date_maj": "2026-12-24T00:45:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T00:20:00",
-    "date_maj": "2026-12-24T00:30:40",
+    "date_publication": "2026-12-24T00:35:00",
+    "date_maj": "2026-12-24T00:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "dede81b30539",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T00:20:00",
-    "date_maj": "2026-12-24T00:30:40",
+    "date_publication": "2026-12-24T00:35:00",
+    "date_maj": "2026-12-24T00:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.6795,
      47.1811
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A77",
-    "sens": "sud-nord",
-    "direction": "Nevers → Paris",
-    "pr_debut": "93+500",
-    "pr_fin": "93+200",
-    "longueur_km": 0.3,
-    "commune": "La Celle-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A77, de Nevers vers Paris (sens sud-nord), entre les PR 93+500 et 93+200 (sur 0,3 km), à La Celle-sur-Loire, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2ba984f786b1",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-24T00:20:00",
-    "date_maj": "2026-12-24T00:30:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.9403,
-     47.4835
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T00:20:00",
-    "date_maj": "2026-12-24T00:30:40",
+    "date_publication": "2026-12-24T00:35:00",
+    "date_maj": "2026-12-24T00:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "d3c0f8989717",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-24T00:20:00",
-    "date_maj": "2026-12-24T00:30:40",
+    "date_publication": "2026-12-24T00:35:00",
+    "date_maj": "2026-12-24T00:45:45",
     "precision": "commune"
    },
    "geometry": {
