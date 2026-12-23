@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T01:35:00",
- "date_maj": "2026-12-23T01:45:31",
+ "date_publication": "2026-12-23T01:50:00",
+ "date_maj": "2026-12-23T02:00:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T01:35:00",
-    "date_maj": "2026-12-23T01:45:31",
+    "date_publication": "2026-12-23T01:50:00",
+    "date_maj": "2026-12-23T02:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T01:35:00",
-    "date_maj": "2026-12-23T01:45:31",
+    "date_publication": "2026-12-23T01:50:00",
+    "date_maj": "2026-12-23T02:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T01:35:00",
-    "date_maj": "2026-12-23T01:45:31",
+    "date_publication": "2026-12-23T01:50:00",
+    "date_maj": "2026-12-23T02:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "fa97768542a5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T01:35:00",
-    "date_maj": "2026-12-23T01:45:31",
+    "date_publication": "2026-12-23T01:50:00",
+    "date_maj": "2026-12-23T02:00:48",
     "precision": "commune"
    },
    "geometry": {
