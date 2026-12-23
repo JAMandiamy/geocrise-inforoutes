@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-23T10:35:00",
- "date_maj": "2026-12-23T10:45:36",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "391+100",
-    "pr_fin": "390+800",
-    "longueur_km": 0.3,
-    "commune": "Mâcon",
-    "commune_fin": "Charnay-lès-Mâcon",
-    "heure_evt": "2026-12-23T10:29:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 10h29, Obstacle, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 391, à Charnay-lès-Mâcon ; À 10h32, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 391+100 et 390+800 (sur 0,3 km), de Mâcon à Charnay-lès-Mâcon, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a01065ba4ec3",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T10:35:00",
-    "date_maj": "2026-12-23T10:45:36",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      4.83514,
-      46.36224
-     ],
-     [
-      4.79099,
-      46.30523
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-23T10:50:00",
+ "date_maj": "2026-12-23T11:00:46",
+ "features": []
 }
