@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T15:05:00",
- "date_maj": "2026-12-23T15:15:38",
+ "date_publication": "2026-12-23T15:20:00",
+ "date_maj": "2026-12-23T15:30:48",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "175+300",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A36, de Mulhouse vers Beaune (sens est-ouest), au PR 175+300, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "11a3a43c7227",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
+    "date_publication": "2026-12-23T15:20:00",
+    "date_maj": "2026-12-23T15:30:48",
     "precision": "commune"
    },
    "geometry": {
@@ -79,30 +45,30 @@
     "type_evt": "Animal errant",
     "groupe": "2 - Météo et environnement",
     "signale": "non",
-    "route": "A39",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "33+388",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "175+21",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Seine-en-Bâche",
+    "commune": "Flagey-lès-Auxonne",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal errant, A39 (deux sens), au PR 33+388, à Saint-Seine-en-Bâche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ddc4f9cf39c8",
+    "texte": "Animal errant, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "00cccff50be6",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
+    "date_publication": "2026-12-23T15:20:00",
+    "date_maj": "2026-12-23T15:30:48",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.3753,
-     47.11317
+     5.39919,
+     47.12978
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
+    "date_publication": "2026-12-23T15:20:00",
+    "date_maj": "2026-12-23T15:30:48",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +103,40 @@
     "coordinates": [
      4.52148,
      47.24999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "306+410",
+    "pr_fin": "267+350",
+    "longueur_km": 39.1,
+    "commune": "Levernois",
+    "commune_fin": "Créancey",
+    "heure_evt": "2026-12-23T15:15:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 15h15, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; À 14h44, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 15h16, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a9f1fdd056d7",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-23T15:20:00",
+    "date_maj": "2026-12-23T15:30:48",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.73432,
+     47.12402
     ]
    }
   },
@@ -162,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
+    "date_publication": "2026-12-23T15:20:00",
+    "date_maj": "2026-12-23T15:30:48",
     "precision": "commune"
    },
    "geometry": {
@@ -171,40 +171,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "150+970",
-    "pr_fin": "206+800",
-    "longueur_km": 55.9,
-    "commune": "Appoigny",
-    "commune_fin": "Provency",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7074e74d0113",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T15:05:00",
-    "date_maj": "2026-12-23T15:15:38",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.7386749999999997,
-     47.7035
     ]
    }
   }
