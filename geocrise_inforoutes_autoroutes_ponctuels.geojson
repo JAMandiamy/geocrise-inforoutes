@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T11:05:00",
- "date_maj": "2026-12-23T11:15:28",
+ "date_publication": "2026-12-23T11:20:00",
+ "date_maj": "2026-12-23T11:30:50",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:05:00",
-    "date_maj": "2026-12-23T11:15:28",
+    "date_publication": "2026-12-23T11:20:00",
+    "date_maj": "2026-12-23T11:30:50",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "21+261",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Soirans",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 21+261, à Soirans, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "82b526a89a19",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:05:00",
-    "date_maj": "2026-12-23T11:15:28",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.2987,
-     47.2118
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "c66f84cdee0a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:05:00",
-    "date_maj": "2026-12-23T11:15:28",
+    "date_publication": "2026-12-23T11:20:00",
+    "date_maj": "2026-12-23T11:30:50",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T11:05:00",
-    "date_maj": "2026-12-23T11:15:28",
+    "date_publication": "2026-12-23T11:20:00",
+    "date_maj": "2026-12-23T11:30:50",
     "precision": "commune"
    },
    "geometry": {
