@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T01:50:00",
- "date_maj": "2026-12-23T02:00:48",
+ "date_publication": "2026-12-23T02:05:00",
+ "date_maj": "2026-12-23T02:15:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T01:50:00",
-    "date_maj": "2026-12-23T02:00:48",
+    "date_publication": "2026-12-23T02:05:00",
+    "date_maj": "2026-12-23T02:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "281+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thorey-sur-Ouche",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 281+700, à Thorey-sur-Ouche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1bc463ebcc1c",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-23T02:05:00",
+    "date_maj": "2026-12-23T02:15:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.69167,
+     47.14811
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T01:50:00",
-    "date_maj": "2026-12-23T02:00:48",
+    "date_publication": "2026-12-23T02:05:00",
+    "date_maj": "2026-12-23T02:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T01:50:00",
-    "date_maj": "2026-12-23T02:00:48",
+    "date_publication": "2026-12-23T02:05:00",
+    "date_maj": "2026-12-23T02:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -110,8 +144,8 @@
    "type": "Feature",
    "properties": {
     "importance": 3,
-    "type_evt": "Accident de matières dangereuses",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
@@ -121,15 +155,15 @@
     "longueur_km": 0.3,
     "commune": "Joux-la-Ville",
     "commune_fin": "",
-    "heure_evt": "2026-12-23T01:30:00",
+    "heure_evt": "2026-12-23T01:33:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 1h30, Accident de matières dangereuses, 1 PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, au PR 193, à Joux-la-Ville, Sur voie de droite, sur bande d'arrêt d'urgence ; À 1h33, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 192+700 et 193 (sur 0,3 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "fa97768542a5",
+    "texte": "À 1h33, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 192+700 et 193 (sur 0,3 km), à Joux-la-Ville, Sur voie de droite, La mesure est obligatoire ; À 1h56, Accident, 1 PL, A6, de Paris vers Lyon (sens ouest-est), au PR 193+400, Sur voie de droite, sur bande d'arrêt d'urgence, sur accotement ; À 1h30, Accident de matières dangereuses, 1 PL, au PR 193, Sur voie de droite, sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ed6e04cf4655",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T01:50:00",
-    "date_maj": "2026-12-23T02:00:48",
+    "date_publication": "2026-12-23T02:05:00",
+    "date_maj": "2026-12-23T02:15:30",
     "precision": "commune"
    },
    "geometry": {
