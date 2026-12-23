@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T10:05:00",
- "date_maj": "2026-12-23T10:15:30",
+ "date_publication": "2026-12-23T10:20:00",
+ "date_maj": "2026-12-23T10:30:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T10:05:00",
-    "date_maj": "2026-12-23T10:15:30",
+    "date_publication": "2026-12-23T10:20:00",
+    "date_maj": "2026-12-23T10:30:44",
     "precision": "commune"
    },
    "geometry": {
@@ -42,8 +42,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A77",
     "sens": "nord-sud",
@@ -53,15 +53,15 @@
     "longueur_km": 0.5,
     "commune": "Myennes",
     "commune_fin": "",
-    "heure_evt": "2026-12-23T09:57:00",
+    "heure_evt": "2026-12-23T10:02:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h57, Accident, 1 VL, 1 PL, A77, de Paris vers Nevers (sens nord-sud), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, 1 voie concernée, au PR 95+800, à Myennes, Sur voie de droite ; À 10h02, Réduction du nombre de voies, applicable à tous les véhicules, A77, de Paris vers Nevers (sens nord-sud), entre les PR 95+400 et 95+900 (sur 0,5 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ca9d223736a5",
+    "texte": "À 10h02, Réduction du nombre de voies, applicable à tous les véhicules, A77, de Paris vers Nevers (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, toutes les voies, entre les PR 95+400 et 95+900 (sur 0,5 km), à Myennes, Sur voie de droite, La mesure est obligatoire ; À 10h14, Accident, 1 VL, 1 PL, A77, de Paris vers Nevers (sens nord-sud), au PR 95+800 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d4e9602387f9",
     "dep": "58",
     "nom_dep": "Nièvre",
-    "date_publication": "2026-12-23T10:05:00",
-    "date_maj": "2026-12-23T10:15:30",
+    "date_publication": "2026-12-23T10:20:00",
+    "date_maj": "2026-12-23T10:30:44",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T10:05:00",
-    "date_maj": "2026-12-23T10:15:30",
+    "date_publication": "2026-12-23T10:20:00",
+    "date_maj": "2026-12-23T10:30:44",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T10:05:00",
-    "date_maj": "2026-12-23T10:15:30",
+    "date_publication": "2026-12-23T10:20:00",
+    "date_maj": "2026-12-23T10:30:44",
     "precision": "commune"
    },
    "geometry": {
