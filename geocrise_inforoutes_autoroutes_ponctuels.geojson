@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T12:20:00",
- "date_maj": "2026-12-23T12:30:47",
+ "date_publication": "2026-12-23T12:35:00",
+ "date_maj": "2026-12-23T12:45:31",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "62+550",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Gemeaux",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 2 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+550, à Gemeaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "694a86617de4",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.14921,
-     47.47373
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
+    "date_publication": "2026-12-23T12:35:00",
+    "date_maj": "2026-12-23T12:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
+    "date_publication": "2026-12-23T12:35:00",
+    "date_maj": "2026-12-23T12:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
+    "date_publication": "2026-12-23T12:35:00",
+    "date_maj": "2026-12-23T12:45:31",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "7074e74d0113",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
+    "date_publication": "2026-12-23T12:35:00",
+    "date_maj": "2026-12-23T12:45:31",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -196,8 +162,8 @@
     "evt_id": "651b58da03b1",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-23T12:20:00",
-    "date_maj": "2026-12-23T12:30:47",
+    "date_publication": "2026-12-23T12:35:00",
+    "date_maj": "2026-12-23T12:45:31",
     "precision": "commune"
    },
    "geometry": {
