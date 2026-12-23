@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T11:20:00",
- "date_maj": "2026-12-23T11:30:50",
+ "date_publication": "2026-12-23T11:35:00",
+ "date_maj": "2026-12-23T11:45:44",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "62+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Pichanges",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 62+500, à Pichanges, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7b947a243550",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-23T11:35:00",
+    "date_maj": "2026-12-23T11:45:44",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1542,
+     47.45444
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:20:00",
-    "date_maj": "2026-12-23T11:30:50",
+    "date_publication": "2026-12-23T11:35:00",
+    "date_maj": "2026-12-23T11:45:44",
     "precision": "commune"
    },
    "geometry": {
@@ -41,27 +75,27 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "277",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "276+900",
+    "pr_fin": "277",
+    "longueur_km": 0.1,
     "commune": "Crugey",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-23T11:08:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 277, à Crugey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c66f84cdee0a",
+    "texte": "À 11h08, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 277, à Crugey, Sur bande d'arrêt d'urgence ; À 11h24, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 276+900 et 277 (sur 0,1 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "18ea5a0ef535",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T11:20:00",
-    "date_maj": "2026-12-23T11:30:50",
+    "date_publication": "2026-12-23T11:35:00",
+    "date_maj": "2026-12-23T11:45:44",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T11:20:00",
-    "date_maj": "2026-12-23T11:30:50",
+    "date_publication": "2026-12-23T11:35:00",
+    "date_maj": "2026-12-23T11:45:44",
     "precision": "commune"
    },
    "geometry": {
