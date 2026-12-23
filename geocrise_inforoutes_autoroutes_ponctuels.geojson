@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-23T09:05:00",
- "date_maj": "2026-12-23T09:15:35",
+ "date_publication": "2026-12-23T09:20:00",
+ "date_maj": "2026-12-23T09:30:43",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-23T09:05:00",
-    "date_maj": "2026-12-23T09:15:35",
+    "date_publication": "2026-12-23T09:20:00",
+    "date_maj": "2026-12-23T09:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A77",
+    "sens": "sud-nord",
+    "direction": "Nevers → Paris",
+    "pr_debut": "95+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Myennes",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A77, de Nevers vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 95+800, à Myennes ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7b3b67f7964f",
+    "dep": "58",
+    "nom_dep": "Nièvre",
+    "date_publication": "2026-12-23T09:20:00",
+    "date_maj": "2026-12-23T09:30:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.93882,
+     47.45526
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "39aa585be984",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T09:05:00",
-    "date_maj": "2026-12-23T09:15:35",
+    "date_publication": "2026-12-23T09:20:00",
+    "date_maj": "2026-12-23T09:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T09:05:00",
-    "date_maj": "2026-12-23T09:15:35",
+    "date_publication": "2026-12-23T09:20:00",
+    "date_maj": "2026-12-23T09:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +162,8 @@
     "evt_id": "596734d834ae",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-23T09:05:00",
-    "date_maj": "2026-12-23T09:15:35",
+    "date_publication": "2026-12-23T09:20:00",
+    "date_maj": "2026-12-23T09:30:43",
     "precision": "commune"
    },
    "geometry": {
