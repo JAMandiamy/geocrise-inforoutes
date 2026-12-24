@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T06:50:00",
- "date_maj": "2026-12-24T07:00:47",
+ "date_publication": "2026-12-24T07:05:00",
+ "date_maj": "2026-12-24T07:15:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T06:50:00",
-    "date_maj": "2026-12-24T07:00:47",
+    "date_publication": "2026-12-24T07:05:00",
+    "date_maj": "2026-12-24T07:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -42,9 +42,9 @@
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A31",
     "sens": "nord-sud",
     "direction": "Luxembourg → Lyon",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 1+49, à Vignoles, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bb10688e1318",
+    "texte": "Véhicule arrêté - VL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 1+49, à Vignoles, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c13976418e8e",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T06:50:00",
-    "date_maj": "2026-12-24T07:00:47",
+    "date_publication": "2026-12-24T07:05:00",
+    "date_maj": "2026-12-24T07:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T06:50:00",
-    "date_maj": "2026-12-24T07:00:47",
+    "date_publication": "2026-12-24T07:05:00",
+    "date_maj": "2026-12-24T07:15:30",
     "precision": "commune"
    },
    "geometry": {
