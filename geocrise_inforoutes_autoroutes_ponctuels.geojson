@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T07:50:00",
- "date_maj": "2026-12-24T08:00:46",
+ "date_publication": "2026-12-24T08:05:00",
+ "date_maj": "2026-12-24T08:15:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T07:50:00",
-    "date_maj": "2026-12-24T08:00:46",
+    "date_publication": "2026-12-24T08:05:00",
+    "date_maj": "2026-12-24T08:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal écrasé",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "247+775",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Normier",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal écrasé - Événement signalé, A6 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 247+775, à Normier ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1d89d2f20c45",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-24T08:05:00",
+    "date_maj": "2026-12-24T08:15:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.43236,
+     47.36424
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T07:50:00",
-    "date_maj": "2026-12-24T08:00:46",
+    "date_publication": "2026-12-24T08:05:00",
+    "date_maj": "2026-12-24T08:15:37",
     "precision": "commune"
    },
    "geometry": {
