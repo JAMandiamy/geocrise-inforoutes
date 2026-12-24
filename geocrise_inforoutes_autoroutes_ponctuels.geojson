@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T08:05:00",
- "date_maj": "2026-12-24T08:15:37",
+ "date_publication": "2026-12-24T08:20:00",
+ "date_maj": "2026-12-24T08:22:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T08:05:00",
-    "date_maj": "2026-12-24T08:15:37",
+    "date_publication": "2026-12-24T08:20:00",
+    "date_maj": "2026-12-24T08:22:41",
     "precision": "commune"
    },
    "geometry": {
@@ -42,7 +42,7 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Animal écrasé",
+    "type_evt": "Animal errant",
     "groupe": "2 - Météo et environnement",
     "signale": "oui",
     "route": "A6",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Animal écrasé - Événement signalé, A6 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 247+775, à Normier ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1d89d2f20c45",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 247+775, à Normier ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4538109ac98c",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T08:05:00",
-    "date_maj": "2026-12-24T08:15:37",
+    "date_publication": "2026-12-24T08:20:00",
+    "date_maj": "2026-12-24T08:22:41",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +69,40 @@
     "coordinates": [
      4.43236,
      47.36424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "78+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Selongey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 78+700, à Selongey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f8f0ff40740f",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-24T08:20:00",
+    "date_maj": "2026-12-24T08:22:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.20479,
+     47.60363
     ]
    }
   },
@@ -94,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T08:05:00",
-    "date_maj": "2026-12-24T08:15:37",
+    "date_publication": "2026-12-24T08:20:00",
+    "date_maj": "2026-12-24T08:22:41",
     "precision": "commune"
    },
    "geometry": {
