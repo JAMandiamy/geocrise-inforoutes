@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T01:05:00",
- "date_maj": "2026-12-24T01:15:28",
+ "date_publication": "2026-12-24T01:20:00",
+ "date_maj": "2026-12-24T01:30:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T01:05:00",
-    "date_maj": "2026-12-24T01:15:28",
+    "date_publication": "2026-12-24T01:20:00",
+    "date_maj": "2026-12-24T01:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "277+540",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Crugey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 277+540, à Crugey ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "965cce29f1bf",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T01:05:00",
-    "date_maj": "2026-12-24T01:15:28",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.6795,
-     47.1811
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T01:05:00",
-    "date_maj": "2026-12-24T01:15:28",
+    "date_publication": "2026-12-24T01:20:00",
+    "date_maj": "2026-12-24T01:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "d3c0f8989717",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-24T01:05:00",
-    "date_maj": "2026-12-24T01:15:28",
+    "date_publication": "2026-12-24T01:20:00",
+    "date_maj": "2026-12-24T01:30:38",
     "precision": "commune"
    },
    "geometry": {
