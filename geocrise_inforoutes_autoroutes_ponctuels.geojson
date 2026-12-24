@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T08:20:00",
- "date_maj": "2026-12-24T08:30:36",
+ "date_publication": "2026-12-24T08:35:00",
+ "date_maj": "2026-12-24T08:45:30",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "78+300",
+    "pr_fin": "78+700",
+    "longueur_km": 0.4,
+    "commune": "Selongey",
+    "commune_fin": "",
+    "heure_evt": "2026-12-24T08:25:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 8h25, Véhicule arrêté - PL, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 78+700, à Selongey, Sur bande d'arrêt d'urgence ; À 8h32, Réduction du nombre de voies, applicable à tous les véhicules - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), entre les PR 78+300 et 78+700 (sur 0,4 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f73ea5de1807",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-24T08:35:00",
+    "date_maj": "2026-12-24T08:45:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.20479,
+     47.60363
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T08:20:00",
-    "date_maj": "2026-12-24T08:30:36",
+    "date_publication": "2026-12-24T08:35:00",
+    "date_maj": "2026-12-24T08:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +69,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "247+775",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Normier",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A6 (deux sens), Impact : voies neutralisées, toutes les voies, au PR 247+775, à Normier ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4538109ac98c",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T08:20:00",
-    "date_maj": "2026-12-24T08:30:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.43236,
-     47.36424
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "78+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Selongey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL - Événement signalé, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 78+700, à Selongey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f8f0ff40740f",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T08:20:00",
-    "date_maj": "2026-12-24T08:30:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.20479,
-     47.60363
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T08:20:00",
-    "date_maj": "2026-12-24T08:30:36",
+    "date_publication": "2026-12-24T08:35:00",
+    "date_maj": "2026-12-24T08:45:30",
     "precision": "commune"
    },
    "geometry": {
