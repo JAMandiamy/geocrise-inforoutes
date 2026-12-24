@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T04:20:00",
- "date_maj": "2026-12-24T04:30:40",
+ "date_publication": "2026-12-24T04:35:00",
+ "date_maj": "2026-12-24T04:45:28",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T04:20:00",
-    "date_maj": "2026-12-24T04:30:40",
+    "date_publication": "2026-12-24T04:35:00",
+    "date_maj": "2026-12-24T04:45:28",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "304+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Vignoles",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 304+500, à Vignoles, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d1a41956d072",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-24T04:35:00",
+    "date_maj": "2026-12-24T04:45:28",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88104,
+     47.02533
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T04:20:00",
-    "date_maj": "2026-12-24T04:30:40",
+    "date_publication": "2026-12-24T04:35:00",
+    "date_maj": "2026-12-24T04:45:28",
     "precision": "commune"
    },
    "geometry": {
