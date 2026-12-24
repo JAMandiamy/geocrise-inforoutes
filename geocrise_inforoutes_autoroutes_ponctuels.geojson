@@ -1,33 +1,33 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-24T03:05:00",
- "date_maj": "2026-12-24T03:30:34",
+ "date_publication": "2026-12-24T03:35:00",
+ "date_maj": "2026-12-24T03:45:49",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A31",
     "sens": "sud-nord",
     "direction": "Lyon → Luxembourg",
-    "pr_debut": "80+100",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "80+700",
+    "pr_fin": "80+900",
+    "longueur_km": 0.2,
     "commune": "Selongey",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-24T03:32:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 80+100, à Selongey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e4bc603374a2",
+    "texte": "À 3h32, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), entre les PR 80+700 et 80+900 (sur 0,2 km), à Selongey, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "aa7f690a8543",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T03:05:00",
-    "date_maj": "2026-12-24T03:30:34",
+    "date_publication": "2026-12-24T03:35:00",
+    "date_maj": "2026-12-24T03:45:49",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-24T03:05:00",
-    "date_maj": "2026-12-24T03:30:34",
+    "date_publication": "2026-12-24T03:35:00",
+    "date_maj": "2026-12-24T03:45:49",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-24T03:05:00",
-    "date_maj": "2026-12-24T03:30:34",
+    "date_publication": "2026-12-24T03:35:00",
+    "date_maj": "2026-12-24T03:45:49",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "d3c0f8989717",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-24T03:05:00",
-    "date_maj": "2026-12-24T03:30:34",
+    "date_publication": "2026-12-24T03:35:00",
+    "date_maj": "2026-12-24T03:45:49",
     "precision": "commune"
    },
    "geometry": {
