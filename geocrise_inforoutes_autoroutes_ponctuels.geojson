@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T13:35:00",
- "date_maj": "2026-12-25T13:45:29",
+ "date_publication": "2026-12-25T13:50:00",
+ "date_maj": "2026-12-25T14:01:21",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T13:35:00",
-    "date_maj": "2026-12-25T13:45:29",
+    "date_publication": "2026-12-25T13:50:00",
+    "date_maj": "2026-12-25T14:01:21",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,74 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "307+379",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Montagny-lès-Beaune",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 307+379, à Montagny-lès-Beaune ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "07f86cce9fd6",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-25T13:50:00",
+    "date_maj": "2026-12-25T14:01:21",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8546,
+     46.98437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "312+127",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Merceuil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 312+127, à Merceuil ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "14b68ce1ca84",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-25T13:50:00",
+    "date_maj": "2026-12-25T14:01:21",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86142,
+     46.95491
     ]
    }
   },
@@ -60,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T13:35:00",
-    "date_maj": "2026-12-25T13:45:29",
+    "date_publication": "2026-12-25T13:50:00",
+    "date_maj": "2026-12-25T14:01:21",
     "precision": "commune"
    },
    "geometry": {
