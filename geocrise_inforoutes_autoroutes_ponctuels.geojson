@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T03:20:00",
- "date_maj": "2026-12-25T03:31:55",
+ "date_publication": "2026-12-25T03:35:00",
+ "date_maj": "2026-12-25T03:45:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T03:20:00",
-    "date_maj": "2026-12-25T03:31:55",
+    "date_publication": "2026-12-25T03:35:00",
+    "date_maj": "2026-12-25T03:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "307",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Levernois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 307, à Levernois, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "97078594c25e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-25T03:35:00",
+    "date_maj": "2026-12-25T03:45:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87445,
+     46.99246
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T03:20:00",
-    "date_maj": "2026-12-25T03:31:55",
+    "date_publication": "2026-12-25T03:35:00",
+    "date_maj": "2026-12-25T03:45:33",
     "precision": "commune"
    },
    "geometry": {
