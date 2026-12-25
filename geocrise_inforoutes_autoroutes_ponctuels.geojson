@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T09:50:00",
- "date_maj": "2026-12-25T10:00:49",
+ "date_publication": "2026-12-25T10:05:00",
+ "date_maj": "2026-12-25T10:15:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T09:50:00",
-    "date_maj": "2026-12-25T10:00:49",
+    "date_publication": "2026-12-25T10:05:00",
+    "date_maj": "2026-12-25T10:15:45",
     "precision": "commune"
    },
    "geometry": {
@@ -48,20 +48,20 @@
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "250+300",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "250+450",
+    "pr_fin": "250+300",
+    "longueur_km": 0.2,
     "commune": "Thorey-sous-Charny",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-25T09:55:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Lyon vers Paris (sens sud-nord), au PR 250+300, à Thorey-sous-Charny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f2deb9a87c0a",
+    "texte": "À 9h55, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 250+300, à Thorey-sous-Charny, Sur bande d'arrêt d'urgence ; À 10h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 250+450 et 250+300 (sur 0,2 km), sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0276ddc7d60b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T09:50:00",
-    "date_maj": "2026-12-25T10:00:49",
+    "date_publication": "2026-12-25T10:05:00",
+    "date_maj": "2026-12-25T10:15:45",
     "precision": "commune"
    },
    "geometry": {
@@ -76,8 +76,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
@@ -87,15 +87,15 @@
     "longueur_km": 0.4,
     "commune": "Bouze-lès-Beaune",
     "commune_fin": "",
-    "heure_evt": "2026-12-25T09:22:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h22, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 294+480, à Bouze-lès-Beaune, Sur voie de droite, sur bande d'arrêt d'urgence ; À 9h23, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 294+100 et 294+480 (sur 0,4 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c13e3b59ce84",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 294+100 et 294+480 (sur 0,4 km), à Bouze-lès-Beaune, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fde47e528059",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T09:50:00",
-    "date_maj": "2026-12-25T10:00:49",
+    "date_publication": "2026-12-25T10:05:00",
+    "date_maj": "2026-12-25T10:15:45",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T09:50:00",
-    "date_maj": "2026-12-25T10:00:49",
+    "date_publication": "2026-12-25T10:05:00",
+    "date_maj": "2026-12-25T10:15:45",
     "precision": "commune"
    },
    "geometry": {
