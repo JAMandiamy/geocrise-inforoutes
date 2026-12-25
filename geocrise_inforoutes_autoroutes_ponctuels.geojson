@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T20:50:00",
- "date_maj": "2026-12-25T21:01:03",
+ "date_publication": "2026-12-25T21:05:00",
+ "date_maj": "2026-12-25T21:07:03",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T20:50:00",
-    "date_maj": "2026-12-25T21:01:03",
+    "date_publication": "2026-12-25T21:05:00",
+    "date_maj": "2026-12-25T21:07:03",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "260+600",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thoisy-le-Désert",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 260+600, à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "22161f9af0b9",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-25T21:05:00",
+    "date_maj": "2026-12-25T21:07:03",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.52148,
+     47.24999
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T20:50:00",
-    "date_maj": "2026-12-25T21:01:03",
+    "date_publication": "2026-12-25T21:05:00",
+    "date_maj": "2026-12-25T21:07:03",
     "precision": "commune"
    },
    "geometry": {
