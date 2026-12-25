@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T18:20:00",
- "date_maj": "2026-12-25T18:30:43",
+ "date_publication": "2026-12-25T18:50:00",
+ "date_maj": "2026-12-25T18:51:29",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "264+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Pouilly-en-Auxois",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : route coupée, toutes les voies, au PR 264+200, à Pouilly-en-Auxois, situé sur bretelle de l'échangeur, Sur toutes les voies, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "13449fcb3599",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T18:20:00",
-    "date_maj": "2026-12-25T18:30:43",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.55378,
-     47.26349
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T18:20:00",
-    "date_maj": "2026-12-25T18:30:43",
+    "date_publication": "2026-12-25T18:50:00",
+    "date_maj": "2026-12-25T18:51:29",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T18:20:00",
-    "date_maj": "2026-12-25T18:30:43",
+    "date_publication": "2026-12-25T18:50:00",
+    "date_maj": "2026-12-25T18:51:29",
     "precision": "commune"
    },
    "geometry": {
@@ -112,24 +78,24 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "334",
-    "pr_fin": "333",
-    "longueur_km": 1.0,
+    "pr_debut": "333+900",
+    "pr_fin": "",
+    "longueur_km": "",
     "commune": "Saint-Rémy",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-25T18:26:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, entre les PR 334 et 333 (sur 1,0 km), à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bb24cfc94296",
+    "texte": "À 18h26, Obstacle, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 2 voies concernées, au PR 333+900, à Saint-Rémy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fcee9a11c470",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T18:20:00",
-    "date_maj": "2026-12-25T18:30:43",
+    "date_publication": "2026-12-25T18:50:00",
+    "date_maj": "2026-12-25T18:51:29",
     "precision": "commune"
    },
    "geometry": {
