@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T10:50:00",
- "date_maj": "2026-12-25T11:00:50",
+ "date_publication": "2026-12-25T11:05:00",
+ "date_maj": "2026-12-25T11:15:28",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T10:50:00",
-    "date_maj": "2026-12-25T11:00:50",
+    "date_publication": "2026-12-25T11:05:00",
+    "date_maj": "2026-12-25T11:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "190+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Franxault",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 190+500, à Franxault ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "43128d1b59ac",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T10:50:00",
-    "date_maj": "2026-12-25T11:00:50",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.2567,
-     47.046
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T10:50:00",
-    "date_maj": "2026-12-25T11:00:50",
+    "date_publication": "2026-12-25T11:05:00",
+    "date_maj": "2026-12-25T11:15:28",
     "precision": "commune"
    },
    "geometry": {
