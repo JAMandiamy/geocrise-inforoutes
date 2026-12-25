@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T13:50:00",
- "date_maj": "2026-12-25T14:01:21",
+ "date_publication": "2026-12-25T14:05:00",
+ "date_maj": "2026-12-25T14:15:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T13:50:00",
-    "date_maj": "2026-12-25T14:01:21",
+    "date_publication": "2026-12-25T14:05:00",
+    "date_maj": "2026-12-25T14:15:41",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "307+379",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Montagny-lès-Beaune",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 307+379, à Montagny-lès-Beaune ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "07f86cce9fd6",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T13:50:00",
-    "date_maj": "2026-12-25T14:01:21",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.8546,
-     46.98437
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "312+127",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Merceuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 312+127, à Merceuil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "14b68ce1ca84",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T13:50:00",
-    "date_maj": "2026-12-25T14:01:21",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86142,
-     46.95491
     ]
    }
   },
@@ -128,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T13:50:00",
-    "date_maj": "2026-12-25T14:01:21",
+    "date_publication": "2026-12-25T14:05:00",
+    "date_maj": "2026-12-25T14:15:41",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +69,74 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "112+310",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 112+310, à Piffonds, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fd4a146a3114",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-25T14:05:00",
+    "date_maj": "2026-12-25T14:15:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "76+550",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Les Clérimois",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A5, de Dijon vers Paris (sens est-ouest), au PR 76+550, à Les Clérimois, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e7fd3e256f0d",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-25T14:05:00",
+    "date_maj": "2026-12-25T14:15:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.4591,
+     48.2295
     ]
    }
   }
