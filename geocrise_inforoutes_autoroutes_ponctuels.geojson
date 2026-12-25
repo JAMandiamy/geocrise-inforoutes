@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T09:05:00",
- "date_maj": "2026-12-25T09:15:31",
+ "date_publication": "2026-12-25T09:20:00",
+ "date_maj": "2026-12-25T09:31:00",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T09:05:00",
-    "date_maj": "2026-12-25T09:15:31",
+    "date_publication": "2026-12-25T09:20:00",
+    "date_maj": "2026-12-25T09:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "294+100",
+    "pr_fin": "294+400",
+    "longueur_km": 0.3,
+    "commune": "Bouze-lès-Beaune",
+    "commune_fin": "",
+    "heure_evt": "2026-12-25T09:16:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 9h16, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 294+100 et 294+400 (sur 0,3 km), à Bouze-lès-Beaune, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 9h18, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 294+400 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e7603f252622",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-25T09:20:00",
+    "date_maj": "2026-12-25T09:31:00",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.77165,
+     47.05651
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T09:05:00",
-    "date_maj": "2026-12-25T09:15:31",
+    "date_publication": "2026-12-25T09:20:00",
+    "date_maj": "2026-12-25T09:31:00",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "335+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sevrey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 2 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 335+800, à Sevrey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e4779b06944d",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-25T09:20:00",
+    "date_maj": "2026-12-25T09:31:00",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83164,
+     46.73669
     ]
    }
   }
