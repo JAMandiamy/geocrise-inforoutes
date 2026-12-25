@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T17:05:00",
- "date_maj": "2026-12-25T17:15:40",
+ "date_publication": "2026-12-25T17:35:00",
+ "date_maj": "2026-12-25T17:36:58",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T17:05:00",
-    "date_maj": "2026-12-25T17:15:40",
+    "date_publication": "2026-12-25T17:35:00",
+    "date_maj": "2026-12-25T17:36:58",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "275+109",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bouhey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 275+109, à Bouhey, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e0ef5f5ec0ac",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T17:05:00",
-    "date_maj": "2026-12-25T17:15:40",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.67545,
-     47.20107
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T17:05:00",
-    "date_maj": "2026-12-25T17:15:40",
+    "date_publication": "2026-12-25T17:35:00",
+    "date_maj": "2026-12-25T17:36:58",
     "precision": "commune"
    },
    "geometry": {
