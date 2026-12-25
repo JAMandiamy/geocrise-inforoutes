@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-25T15:50:00",
- "date_maj": "2026-12-25T16:00:43",
+ "date_publication": "2026-12-25T16:05:00",
+ "date_maj": "2026-12-25T16:15:35",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A311",
-    "sens": "sud-nord",
-    "direction": "Perrigny-les-Dijon (A31) → Dijon (N274)",
-    "pr_debut": "32",
-    "pr_fin": "32+76",
-    "longueur_km": 0.1,
-    "commune": "Longvic",
-    "commune_fin": "",
-    "heure_evt": "2026-12-25T15:36:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h36, Réduction du nombre de voies, applicable à tous les véhicules, A311, de Perrigny-les-Dijon (A31) vers Dijon (N274) (sens sud-nord), Impact : route coupée, toutes les voiesImpact : voies rétrécies, toutes les voies, entre les PR 32 et 32+76 (sur 0,1 km), à Longvic, Sur toutes les voies, sur autre voie, La mesure est obligatoire ; À 15h37, Accident, 1 VL, A311, de Perrigny-les-Dijon (A31) vers Dijon (N274) (sens sud-nord), au PR 32+76, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "05e94bbbaebe",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T15:50:00",
-    "date_maj": "2026-12-25T16:00:43",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.0599,
-     47.28523
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-25T15:50:00",
-    "date_maj": "2026-12-25T16:00:43",
+    "date_publication": "2026-12-25T16:05:00",
+    "date_maj": "2026-12-25T16:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-25T15:50:00",
-    "date_maj": "2026-12-25T16:00:43",
+    "date_publication": "2026-12-25T16:05:00",
+    "date_maj": "2026-12-25T16:15:35",
     "precision": "commune"
    },
    "geometry": {
