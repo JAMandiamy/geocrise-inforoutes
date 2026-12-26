@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T09:05:00",
- "date_maj": "2026-12-26T09:15:37",
+ "date_publication": "2026-12-26T09:20:00",
+ "date_maj": "2026-12-26T09:30:42",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "49",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Arceau",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 49, à Arceau, Sur la voie du milieu, sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e55ae5d92a80",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-26T09:20:00",
+    "date_maj": "2026-12-26T09:30:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.19382,
+     47.37799
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T09:05:00",
-    "date_maj": "2026-12-26T09:15:37",
+    "date_publication": "2026-12-26T09:20:00",
+    "date_maj": "2026-12-26T09:30:42",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T09:05:00",
-    "date_maj": "2026-12-26T09:15:37",
+    "date_publication": "2026-12-26T09:20:00",
+    "date_maj": "2026-12-26T09:30:42",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "326+900",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Champforgeuil",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 326+900, à Champforgeuil ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a19be6cbae7a",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T09:05:00",
-    "date_maj": "2026-12-26T09:15:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.82274,
-     46.81345
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T09:05:00",
-    "date_maj": "2026-12-26T09:15:37",
+    "date_publication": "2026-12-26T09:20:00",
+    "date_maj": "2026-12-26T09:30:42",
     "precision": "communes (début → fin)"
    },
    "geometry": {
