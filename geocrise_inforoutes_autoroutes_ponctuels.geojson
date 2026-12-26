@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T13:20:00",
- "date_maj": "2026-12-26T13:30:37",
+ "date_publication": "2026-12-26T13:35:00",
+ "date_maj": "2026-12-26T13:45:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -75,34 +75,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
+    "importance": 2,
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
+    "signale": "oui",
+    "route": "A6",
     "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "102+300",
+    "direction": "Paris → Lyon",
+    "pr_debut": "380",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Flacey-en-Bresse",
+    "commune": "Saint-Martin-Belle-Roche",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 102+300, à Flacey-en-Bresse, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "73ff8d15bf32",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 380, à Saint-Martin-Belle-Roche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b228b925c8cf",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.38182,
-     46.59165
+     4.85571,
+     46.3805
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -144,26 +144,26 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "170+500",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "170+250",
+    "pr_fin": "170+500",
+    "longueur_km": 0.3,
     "commune": "Chitry",
     "commune_fin": "",
-    "heure_evt": "2026-12-26T12:53:00",
+    "heure_evt": "2026-12-26T13:27:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 12h53, Accident, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 170+500, à Chitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4509ff773716",
+    "texte": "À 13h27, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, entre les PR 170+250 et 170+500 (sur 0,3 km), à Chitry, Sur voie de gauche, La mesure est obligatoire ; À 13h31, Accident, 2 VL, A6, de Paris vers Lyon (sens ouest-est), au PR 170+500 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "cd887ba3655e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "98d61b0656f5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T13:20:00",
-    "date_maj": "2026-12-26T13:30:37",
+    "date_publication": "2026-12-26T13:35:00",
+    "date_maj": "2026-12-26T13:45:45",
     "precision": "commune"
    },
    "geometry": {
