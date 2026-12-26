@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T10:05:00",
- "date_maj": "2026-12-26T10:15:29",
+ "date_publication": "2026-12-26T10:20:00",
+ "date_maj": "2026-12-26T10:30:40",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "acbf4ecf0e52",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T10:05:00",
-    "date_maj": "2026-12-26T10:15:29",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T10:05:00",
-    "date_maj": "2026-12-26T10:15:29",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -75,34 +75,68 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule en feu",
+    "importance": 2,
+    "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "360",
+    "pr_debut": "247+100",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Tournus",
+    "commune": "Normier",
     "commune_fin": "",
-    "heure_evt": "2026-12-26T10:00:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 10h00, Véhicule en feu, A6, de Paris vers Lyon (sens nord-sud), au PR 360, à Tournus, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "28194c4f0c8b",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T10:05:00",
-    "date_maj": "2026-12-26T10:15:29",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 247+100, à Normier ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7f0eb21fc3e5",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.89504,
-     46.56883
+     4.43236,
+     47.36424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "360+400",
+    "pr_fin": "360+800",
+    "longueur_km": 0.4,
+    "commune": "Le Villars",
+    "commune_fin": "",
+    "heure_evt": "2026-12-26T10:19:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 10h19, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 360+400 et 360+800 (sur 0,4 km), à Le Villars, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 10h10, Véhicule en feu, A6, de Paris vers Lyon (sens nord-sud), au PR 360+800, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e3b44f25e748",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9205,
+     46.5302
     ]
    }
   },
@@ -128,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T10:05:00",
-    "date_maj": "2026-12-26T10:15:29",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +196,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T10:05:00",
-    "date_maj": "2026-12-26T10:15:29",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -171,6 +205,40 @@
     "coordinates": [
      3.33445,
      47.96216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "192",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Joux-la-Ville",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, toutes les voies, au PR 192, à Joux-la-Ville ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b91473462a2e",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-26T10:20:00",
+    "date_maj": "2026-12-26T10:30:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.86054,
+     47.61768
     ]
    }
   }
