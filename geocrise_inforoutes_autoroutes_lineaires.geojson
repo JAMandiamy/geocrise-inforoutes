@@ -1,49 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-26T14:35:00",
- "date_maj": "2026-12-26T14:45:28",
+ "date_publication": "2026-12-26T14:50:00",
+ "date_maj": "2026-12-26T15:00:51",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "364+400",
-    "pr_fin": "365",
-    "longueur_km": 0.6,
-    "commune": "Farges-lès-Mâcon",
-    "commune_fin": "Uchizy",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 2 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 365, à Uchizy ; À 14h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 364+400 et 365 (sur 0,6 km), de Farges-lès-Mâcon à Uchizy, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "828918d9e820",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T14:35:00",
-    "date_maj": "2026-12-26T14:45:28",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      4.91184,
-      46.51295
-     ],
-     [
-      4.88867,
-      46.50152
-     ]
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -66,8 +26,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:35:00",
-    "date_maj": "2026-12-26T14:45:28",
+    "date_publication": "2026-12-26T14:50:00",
+    "date_maj": "2026-12-26T15:00:51",
     "precision": "communes (début → fin)"
    },
    "geometry": {
