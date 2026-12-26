@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T12:35:00",
- "date_maj": "2026-12-26T12:45:42",
+ "date_publication": "2026-12-26T12:50:00",
+ "date_maj": "2026-12-26T13:01:00",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T12:35:00",
-    "date_maj": "2026-12-26T12:45:42",
+    "date_publication": "2026-12-26T12:50:00",
+    "date_maj": "2026-12-26T13:01:00",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T12:35:00",
-    "date_maj": "2026-12-26T12:45:42",
+    "date_publication": "2026-12-26T12:50:00",
+    "date_maj": "2026-12-26T13:01:00",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T12:35:00",
-    "date_maj": "2026-12-26T12:45:42",
+    "date_publication": "2026-12-26T12:50:00",
+    "date_maj": "2026-12-26T13:01:00",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,6 +103,74 @@
     "coordinates": [
      3.33445,
      47.96216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "170+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chitry",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 170+500, à Chitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b695fb8d9874",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-26T12:50:00",
+    "date_maj": "2026-12-26T13:01:00",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.69754,
+     47.77004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "267+350",
+    "pr_fin": "211+830",
+    "longueur_km": 55.6,
+    "commune": "Créancey",
+    "commune_fin": "Sceaux",
+    "heure_evt": "2026-12-26T12:38:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 12h38, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; À 12h36, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey ; À 12h37, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; À 12h39, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "98d61b0656f5",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-26T12:50:00",
+    "date_maj": "2026-12-26T13:01:00",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.02102,
+     47.5148
     ]
    }
   }
