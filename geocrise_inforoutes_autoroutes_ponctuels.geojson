@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T10:20:00",
- "date_maj": "2026-12-26T10:30:40",
+ "date_publication": "2026-12-26T10:35:00",
+ "date_maj": "2026-12-26T10:45:30",
  "features": [
   {
    "type": "Feature",
@@ -22,12 +22,12 @@
     "heure_evt": "2026-12-26T09:58:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h58, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 49+480 et 49+200 (sur 0,3 km), à Orgeux, Sur la voie du milieu, sur voie de droite, La mesure est obligatoire ; À 10h02, Accident, 2 VL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 49, à Arceau, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "acbf4ecf0e52",
+    "texte": "À 9h58, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 49+480 et 49+200 (sur 0,3 km), à Orgeux, Sur la voie du milieu, sur voie de droite, La mesure est obligatoire ; À 10h12, Accident, 2 VL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 49, à Arceau, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8c1f3e0adcae",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -79,30 +79,30 @@
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "247+100",
+    "route": "A77",
+    "sens": "sud-nord",
+    "direction": "Nevers → Paris",
+    "pr_debut": "97+400",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Normier",
+    "commune": "Myennes",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 247+100, à Normier ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7f0eb21fc3e5",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "texte": "Accident, 1 VL - Événement signalé, A77, de Nevers vers Paris (sens sud-nord), au PR 97+400, à Myennes, situé à un Péage ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6cbf64a45337",
+    "dep": "58",
+    "nom_dep": "Nièvre",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.43236,
-     47.36424
+     2.93882,
+     47.45526
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "e3b44f25e748",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -230,8 +230,8 @@
     "evt_id": "b91473462a2e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T10:20:00",
-    "date_maj": "2026-12-26T10:30:40",
+    "date_publication": "2026-12-26T10:35:00",
+    "date_maj": "2026-12-26T10:45:30",
     "precision": "commune"
    },
    "geometry": {
