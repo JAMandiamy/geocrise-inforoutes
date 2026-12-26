@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-26T07:50:00",
- "date_maj": "2026-12-26T08:00:54",
- "features": []
+ "date_publication": "2026-12-26T08:05:00",
+ "date_maj": "2026-12-26T08:15:35",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "111+150",
+    "pr_fin": "150+970",
+    "longueur_km": 39.9,
+    "commune": "Piffonds",
+    "commune_fin": "Appoigny",
+    "heure_evt": "2026-12-26T08:03:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 8h03, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny, La mesure est obligatoire ; À 8h04, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 8h02, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 70+440 et 111+150 (sur 40,8 km), entre les départements 77 (Seine-et-Marne) et 89 (Yonne), de Saint-Pierre-lès-Nemours à Piffonds ; À 8h04, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "119e6217342f",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-26T08:05:00",
+    "date_maj": "2026-12-26T08:15:35",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      3.14669,
+      48.05714
+     ],
+     [
+      3.52221,
+      47.86718
+     ]
+    ]
+   }
+  }
+ ]
 }
