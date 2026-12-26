@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T19:20:00",
- "date_maj": "2026-12-26T19:30:49",
+ "date_publication": "2026-12-26T19:35:00",
+ "date_maj": "2026-12-26T19:45:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T19:20:00",
-    "date_maj": "2026-12-26T19:30:49",
+    "date_publication": "2026-12-26T19:35:00",
+    "date_maj": "2026-12-26T19:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "108+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Le Miroir",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 108+100, à Le Miroir, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "44c1c7d5cf73",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:20:00",
-    "date_maj": "2026-12-26T19:30:49",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.3331,
-     46.5481
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:20:00",
-    "date_maj": "2026-12-26T19:30:49",
+    "date_publication": "2026-12-26T19:35:00",
+    "date_maj": "2026-12-26T19:45:33",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "98d61b0656f5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T19:20:00",
-    "date_maj": "2026-12-26T19:30:49",
+    "date_publication": "2026-12-26T19:35:00",
+    "date_maj": "2026-12-26T19:45:33",
     "precision": "commune"
    },
    "geometry": {
