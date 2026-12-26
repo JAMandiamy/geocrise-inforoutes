@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T05:05:00",
- "date_maj": "2026-12-26T05:17:25",
+ "date_publication": "2026-12-26T05:20:00",
+ "date_maj": "2026-12-26T05:30:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T05:05:00",
-    "date_maj": "2026-12-26T05:17:25",
+    "date_publication": "2026-12-26T05:20:00",
+    "date_maj": "2026-12-26T05:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T05:05:00",
-    "date_maj": "2026-12-26T05:17:25",
+    "date_publication": "2026-12-26T05:20:00",
+    "date_maj": "2026-12-26T05:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -78,11 +78,11 @@
     "importance": 1,
     "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "186+500",
+    "pr_debut": "187+800",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Nitry",
@@ -90,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 186+500, à Nitry, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8871407b3645",
+    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens est-ouest), au PR 187+800, à Nitry, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "40724e70e405",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T05:05:00",
-    "date_maj": "2026-12-26T05:17:25",
+    "date_publication": "2026-12-26T05:20:00",
+    "date_maj": "2026-12-26T05:30:38",
     "precision": "commune"
    },
    "geometry": {
