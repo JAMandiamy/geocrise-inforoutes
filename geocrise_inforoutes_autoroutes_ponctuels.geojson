@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T19:35:00",
- "date_maj": "2026-12-26T19:45:33",
+ "date_publication": "2026-12-26T19:50:00",
+ "date_maj": "2026-12-26T20:00:58",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T19:35:00",
-    "date_maj": "2026-12-26T19:45:33",
+    "date_publication": "2026-12-26T19:50:00",
+    "date_maj": "2026-12-26T20:00:58",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "96",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Savigny-en-Revermont",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 96, à Savigny-en-Revermont ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "06e21b34c609",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-26T19:50:00",
+    "date_maj": "2026-12-26T20:00:58",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.38979,
+     46.63608
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:35:00",
-    "date_maj": "2026-12-26T19:45:33",
+    "date_publication": "2026-12-26T19:50:00",
+    "date_maj": "2026-12-26T20:00:58",
     "precision": "commune"
    },
    "geometry": {
@@ -82,27 +116,27 @@
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "267+350",
-    "pr_fin": "211+830",
-    "longueur_km": 55.6,
-    "commune": "Créancey",
-    "commune_fin": "Sceaux",
-    "heure_evt": "2026-12-26T12:38:00",
+    "pr_debut": "211+830",
+    "pr_fin": "156+170",
+    "longueur_km": 55.7,
+    "commune": "Sceaux",
+    "commune_fin": "Monéteau",
+    "heure_evt": "2026-12-26T12:40:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 12h38, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; À 12h36, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey ; À 12h37, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; À 12h39, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "98d61b0656f5",
+    "texte": "À 12h40, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau, La mesure est obligatoire ; À 12h37, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f184b3ed1833",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T19:35:00",
-    "date_maj": "2026-12-26T19:45:33",
-    "precision": "commune"
+    "date_publication": "2026-12-26T19:50:00",
+    "date_maj": "2026-12-26T20:00:58",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.02102,
-     47.5148
+     3.8018549999999998,
+     47.681195
     ]
    }
   }
