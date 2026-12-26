@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T12:50:00",
- "date_maj": "2026-12-26T13:01:00",
+ "date_publication": "2026-12-26T13:05:00",
+ "date_maj": "2026-12-26T13:15:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T12:50:00",
-    "date_maj": "2026-12-26T13:01:00",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "304+957",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Beaune",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 304+957, à Beaune, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "589e7d91f9fa",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83008,
+     47.02744
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T12:50:00",
-    "date_maj": "2026-12-26T13:01:00",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "102+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flacey-en-Bresse",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 102+300, à Flacey-en-Bresse, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "73ff8d15bf32",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.38182,
+     46.59165
     ]
    }
   },
@@ -94,8 +162,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T12:50:00",
-    "date_maj": "2026-12-26T13:01:00",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -112,7 +180,7 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -121,15 +189,15 @@
     "longueur_km": "",
     "commune": "Chitry",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-26T12:53:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 170+500, à Chitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b695fb8d9874",
+    "texte": "À 12h53, Accident, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 170+500, à Chitry, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4509ff773716",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T12:50:00",
-    "date_maj": "2026-12-26T13:01:00",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +230,8 @@
     "evt_id": "98d61b0656f5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T12:50:00",
-    "date_maj": "2026-12-26T13:01:00",
+    "date_publication": "2026-12-26T13:05:00",
+    "date_maj": "2026-12-26T13:15:30",
     "precision": "commune"
    },
    "geometry": {
