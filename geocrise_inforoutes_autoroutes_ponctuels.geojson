@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T19:05:00",
- "date_maj": "2026-12-26T19:15:30",
+ "date_publication": "2026-12-26T19:20:00",
+ "date_maj": "2026-12-26T19:30:49",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
+    "date_publication": "2026-12-26T19:20:00",
+    "date_maj": "2026-12-26T19:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "261+140",
-    "pr_fin": "286+900",
-    "longueur_km": 25.8,
-    "commune": "Thoisy-le-Désert",
-    "commune_fin": "Bligny-sur-Ouche",
-    "heure_evt": "2026-12-26T11:24:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 11h24, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 10h29, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 13h02, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "638309edc615",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.605375,
-     47.183375
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "44c1c7d5cf73",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
+    "date_publication": "2026-12-26T19:20:00",
+    "date_maj": "2026-12-26T19:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
+    "date_publication": "2026-12-26T19:20:00",
+    "date_maj": "2026-12-26T19:30:49",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "374+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Albain",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant, A6, de Paris vers Lyon (sens nord-sud), au PR 374+800, à Saint-Albain, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a427dd5b7015",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86993,
-     46.42525
     ]
    }
   },
@@ -196,8 +128,8 @@
     "evt_id": "98d61b0656f5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T19:05:00",
-    "date_maj": "2026-12-26T19:15:30",
+    "date_publication": "2026-12-26T19:20:00",
+    "date_maj": "2026-12-26T19:30:49",
     "precision": "commune"
    },
    "geometry": {
