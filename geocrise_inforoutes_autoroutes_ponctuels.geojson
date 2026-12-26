@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T14:20:00",
- "date_maj": "2026-12-26T14:30:38",
+ "date_publication": "2026-12-26T14:35:00",
+ "date_maj": "2026-12-26T14:45:28",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "40+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Magny-sur-Tille",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 40+700, à Magny-sur-Tille, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c2159db7555f",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.17198,
+     47.27442
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
     "precision": "commune"
    },
    "geometry": {
@@ -76,8 +110,8 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
@@ -87,15 +121,15 @@
     "longueur_km": 0.6,
     "commune": "Farges-lès-Mâcon",
     "commune_fin": "Uchizy",
-    "heure_evt": "2026-12-26T14:00:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernéeImpact : voies rétrécies, 1 voie concernée, entre les PR 364+400 et 365 (sur 0,6 km), de Farges-lès-Mâcon à Uchizy, Sur voie de droite, La mesure est obligatoire ; À 14h20, Accident, 2 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 365, à Uchizy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "61ae399db3b9",
+    "texte": "Accident, 2 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 365, à Uchizy ; À 14h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 364+400 et 365 (sur 0,6 km), de Farges-lès-Mâcon à Uchizy, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "828918d9e820",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,40 +137,6 @@
     "coordinates": [
      4.900255,
      46.507234999999994
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "172",
-    "pr_fin": "171+500",
-    "longueur_km": 0.5,
-    "commune": "Chitry",
-    "commune_fin": "",
-    "heure_evt": "2026-12-26T14:14:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 14h14, Accident, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 171+500, à Chitry, Sur voie de gauche ; À 14h16, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 172 et 171+500 (sur 0,5 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "bce1f10c2ee4",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.69754,
-     47.77004
     ]
    }
   },
@@ -162,8 +162,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -171,40 +171,6 @@
     "coordinates": [
      3.33445,
      47.96216
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "170+250",
-    "pr_fin": "170+500",
-    "longueur_km": 0.3,
-    "commune": "Chitry",
-    "commune_fin": "",
-    "heure_evt": "2026-12-26T13:38:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 13h38, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, entre les PR 170+250 et 170+500 (sur 0,3 km), à Chitry, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "627960080c26",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.69754,
-     47.77004
     ]
    }
   },
@@ -230,8 +196,8 @@
     "evt_id": "98d61b0656f5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
+    "date_publication": "2026-12-26T14:35:00",
+    "date_maj": "2026-12-26T14:45:28",
     "precision": "commune"
    },
    "geometry": {
@@ -239,40 +205,6 @@
     "coordinates": [
      4.02102,
      47.5148
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A19",
-    "sens": "nord-sud",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "26+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Vernoy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), au PR 26+500, à Vernoy, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "47a0c4f01771",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T14:20:00",
-    "date_maj": "2026-12-26T14:30:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.1253,
-     48.09402
     ]
    }
   }
