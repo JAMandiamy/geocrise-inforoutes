@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T08:20:00",
- "date_maj": "2026-12-26T08:30:36",
+ "date_publication": "2026-12-26T08:35:00",
+ "date_maj": "2026-12-26T08:45:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T08:20:00",
-    "date_maj": "2026-12-26T08:30:36",
+    "date_publication": "2026-12-26T08:35:00",
+    "date_maj": "2026-12-26T08:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A77",
-    "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "84+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Neuvy-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A77, de Paris vers Nevers (sens nord-sud), au PR 84+100, à Neuvy-sur-Loire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "23c7c75e7dc6",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-26T08:20:00",
-    "date_maj": "2026-12-26T08:30:36",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.88663,
-     47.52914
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T08:20:00",
-    "date_maj": "2026-12-26T08:30:36",
+    "date_publication": "2026-12-26T08:35:00",
+    "date_maj": "2026-12-26T08:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T08:20:00",
-    "date_maj": "2026-12-26T08:30:36",
+    "date_publication": "2026-12-26T08:35:00",
+    "date_maj": "2026-12-26T08:45:30",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -146,7 +112,7 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -158,12 +124,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 176+500, à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e30b14a81e9b",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, toutes les voies, au PR 176+500, à Saint-Cyr-les-Colons ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2cbbe011e21d",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T08:20:00",
-    "date_maj": "2026-12-26T08:30:36",
+    "date_publication": "2026-12-26T08:35:00",
+    "date_maj": "2026-12-26T08:45:30",
     "precision": "commune"
    },
    "geometry": {
