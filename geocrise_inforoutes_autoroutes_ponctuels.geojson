@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-26T11:05:00",
- "date_maj": "2026-12-26T11:15:54",
+ "date_publication": "2026-12-26T11:20:00",
+ "date_maj": "2026-12-26T11:30:56",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "49+480",
-    "pr_fin": "49+200",
-    "longueur_km": 0.3,
-    "commune": "Orgeux",
-    "commune_fin": "",
-    "heure_evt": "2026-12-26T10:49:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 10h49, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, toutes les voiesImpact : voies neutralisées, toutes les voies, entre les PR 49+480 et 49+200 (sur 0,3 km), à Orgeux, Sur la voie du milieu, sur voie de droite, La mesure est obligatoire ; À 10h56, Accident, 2 VL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 49, à Arceau, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b473d5864d8c",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T11:05:00",
-    "date_maj": "2026-12-26T11:15:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.14973,
-     47.36196
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-26T11:05:00",
-    "date_maj": "2026-12-26T11:15:54",
+    "date_publication": "2026-12-26T11:20:00",
+    "date_maj": "2026-12-26T11:30:56",
     "precision": "commune"
    },
    "geometry": {
@@ -75,34 +41,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 3,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "360+400",
-    "pr_fin": "360+800",
-    "longueur_km": 0.4,
-    "commune": "Le Villars",
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "110",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Le Miroir",
     "commune_fin": "",
-    "heure_evt": "2026-12-26T10:19:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 10h19, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 360+400 et 360+800 (sur 0,4 km), à Le Villars, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 10h10, Véhicule en feu, A6, de Paris vers Lyon (sens nord-sud), au PR 360+800, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e3b44f25e748",
+    "texte": "Obstacle - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), au PR 110, à Le Miroir ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ca49aa933a3e",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T11:05:00",
-    "date_maj": "2026-12-26T11:15:54",
+    "date_publication": "2026-12-26T11:20:00",
+    "date_maj": "2026-12-26T11:30:56",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.9205,
-     46.5302
+     5.3331,
+     46.5481
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-26T11:05:00",
-    "date_maj": "2026-12-26T11:15:54",
+    "date_publication": "2026-12-26T11:20:00",
+    "date_maj": "2026-12-26T11:30:56",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "f5d58bcaa61c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-26T11:05:00",
-    "date_maj": "2026-12-26T11:15:54",
+    "date_publication": "2026-12-26T11:20:00",
+    "date_maj": "2026-12-26T11:30:56",
     "precision": "communes (début → fin)"
    },
    "geometry": {
