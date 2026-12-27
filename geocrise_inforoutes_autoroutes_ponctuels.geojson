@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T14:05:00",
- "date_maj": "2026-12-27T14:15:34",
+ "date_publication": "2026-12-27T14:20:00",
+ "date_maj": "2026-12-27T14:30:42",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
+    "date_publication": "2026-12-27T14:20:00",
+    "date_maj": "2026-12-27T14:30:42",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "195+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chamblanc",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), au PR 195+100, à Chamblanc, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4f3d326b0abd",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.16414,
-     47.0223
     ]
    }
   },
@@ -90,12 +56,12 @@
     "heure_evt": "2026-12-27T11:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 9h56, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "727d324e301e",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f640f50bee55",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
+    "date_publication": "2026-12-27T14:20:00",
+    "date_maj": "2026-12-27T14:30:42",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,40 +69,6 @@
     "coordinates": [
      4.605375,
      47.183375
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "33+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Seine-en-Bâche",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+100, à Saint-Seine-en-Bâche, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5fb5c0857bea",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.3753,
-     47.11317
     ]
    }
   },
@@ -162,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
+    "date_publication": "2026-12-27T14:20:00",
+    "date_maj": "2026-12-27T14:30:42",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +128,8 @@
     "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T14:05:00",
-    "date_maj": "2026-12-27T14:15:34",
+    "date_publication": "2026-12-27T14:20:00",
+    "date_maj": "2026-12-27T14:30:42",
     "precision": "commune"
    },
    "geometry": {
