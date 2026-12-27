@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T09:50:00",
- "date_maj": "2026-12-27T10:15:34",
+ "date_publication": "2026-12-27T10:20:00",
+ "date_maj": "2026-12-27T10:30:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T09:50:00",
-    "date_maj": "2026-12-27T10:15:34",
+    "date_publication": "2026-12-27T10:20:00",
+    "date_maj": "2026-12-27T10:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +53,15 @@
     "longueur_km": "",
     "commune": "Normier",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-27T10:13:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 248+850, à Normier, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3abff18dd1fa",
+    "texte": "À 10h13, Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 248+850, à Normier, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "bc4ed86d656d",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T09:50:00",
-    "date_maj": "2026-12-27T10:15:34",
+    "date_publication": "2026-12-27T10:20:00",
+    "date_maj": "2026-12-27T10:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T09:50:00",
-    "date_maj": "2026-12-27T10:15:34",
+    "date_publication": "2026-12-27T10:20:00",
+    "date_maj": "2026-12-27T10:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "70+440",
+    "pr_fin": "111+150",
+    "longueur_km": 40.8,
+    "commune": "Saint-Pierre-lès-Nemours",
+    "commune_fin": "Piffonds",
+    "heure_evt": "2026-12-27T09:55:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 9h55, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 70+440 et 111+150 (sur 40,8 km), entre les départements 77 (Seine-et-Marne) et 89 (Yonne), de Saint-Pierre-lès-Nemours à Piffonds, La mesure est obligatoire ; À 9h56, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 9h57, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 9h58, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e85482ece552",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-27T10:20:00",
+    "date_maj": "2026-12-27T10:30:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
     ]
    }
   }
