@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T18:05:00",
- "date_maj": "2026-12-27T18:15:30",
+ "date_publication": "2026-12-27T18:20:00",
+ "date_maj": "2026-12-27T18:30:39",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -48,40 +48,6 @@
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "33+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+800, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "672b81fe8f47",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
     "pr_debut": "33+750",
     "pr_fin": "",
     "longueur_km": "",
@@ -90,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+750, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b2ad7649cb3d",
+    "texte": "Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+750, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "30bf8dcb75a4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "91683f8e6283",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -155,15 +121,15 @@
     "longueur_km": "",
     "commune": "Marcigny-sous-Thil",
     "commune_fin": "",
-    "heure_evt": "2026-12-27T17:53:00",
+    "heure_evt": "2026-12-27T18:04:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 17h53, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 243+200, à Marcigny-sous-Thil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7b25939365a5",
+    "texte": "À 18h04, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 243+200, à Marcigny-sous-Thil, Sur bande d'arrêt d'urgence ; À 18h14, Accident, 1 VL, au PR 242+100, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f63361b1df98",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +162,8 @@
     "evt_id": "f640f50bee55",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -230,8 +196,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
@@ -239,6 +205,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "113",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernée, au PR 113, à Piffonds, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c7cdeb1e572b",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
     ]
    }
   },
@@ -264,8 +264,8 @@
     "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T18:05:00",
-    "date_maj": "2026-12-27T18:15:30",
+    "date_publication": "2026-12-27T18:20:00",
+    "date_maj": "2026-12-27T18:30:39",
     "precision": "commune"
    },
    "geometry": {
