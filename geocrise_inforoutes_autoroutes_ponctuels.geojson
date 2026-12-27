@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T17:05:00",
- "date_maj": "2026-12-27T17:15:41",
+ "date_publication": "2026-12-27T17:20:00",
+ "date_maj": "2026-12-27T17:30:35",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "175+21",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Hors voie de circulation, sur accotement, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ef5f61dd8117",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
+    "date_publication": "2026-12-27T17:20:00",
+    "date_maj": "2026-12-27T17:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "235+400",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Bierre-lès-Semur",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 235+400, à Bierre-lès-Semur, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "68f11d593b07",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T17:20:00",
+    "date_maj": "2026-12-27T17:30:35",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.29874,
+     47.42326
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "f640f50bee55",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
+    "date_publication": "2026-12-27T17:20:00",
+    "date_maj": "2026-12-27T17:30:35",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
+    "date_publication": "2026-12-27T17:20:00",
+    "date_maj": "2026-12-27T17:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -137,74 +137,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "344",
-    "pr_fin": "345",
-    "longueur_km": 1.0,
-    "commune": "Beaumont-sur-Grosne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens nord-sud), entre les PR 344 et 345 (sur 1,0 km), à Beaumont-sur-Grosne ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f84c6f67368d",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86115,
-     46.66918
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "349+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Sennecey-le-Grand",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 349+400, à Sennecey-le-Grand, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "16850908e556",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.89148,
-     46.63728
     ]
    }
   },
@@ -230,8 +162,8 @@
     "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T17:05:00",
-    "date_maj": "2026-12-27T17:15:41",
+    "date_publication": "2026-12-27T17:20:00",
+    "date_maj": "2026-12-27T17:30:35",
     "precision": "commune"
    },
    "geometry": {
