@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T13:35:00",
- "date_maj": "2026-12-27T13:45:34",
+ "date_publication": "2026-12-27T14:05:00",
+ "date_maj": "2026-12-27T14:06:52",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T13:35:00",
-    "date_maj": "2026-12-27T13:45:34",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,108 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "est-ouest",
+    "direction": "Mulhouse → Beaune",
+    "pr_debut": "195+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chamblanc",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), au PR 195+100, à Chamblanc, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4f3d326b0abd",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.16414,
+     47.0223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "261+140",
+    "pr_fin": "286+900",
+    "longueur_km": 25.8,
+    "commune": "Thoisy-le-Désert",
+    "commune_fin": "Bligny-sur-Ouche",
+    "heure_evt": "2026-12-27T11:00:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 9h56, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "727d324e301e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.605375,
+     47.183375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "33+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Seine-en-Bâche",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+100, à Saint-Seine-en-Bâche, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "5fb5c0857bea",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3753,
+     47.11317
     ]
    }
   },
@@ -60,8 +162,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T13:35:00",
-    "date_maj": "2026-12-27T13:45:34",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
     "precision": "commune"
    },
    "geometry": {
@@ -69,74 +171,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "359",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Tournus",
-    "commune_fin": "",
-    "heure_evt": "2026-12-27T12:37:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 12h37, Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 2 voies concernées, au PR 359, à Tournus ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3374c0471e49",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T13:35:00",
-    "date_maj": "2026-12-27T13:45:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.89504,
-     46.56883
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "70+440",
-    "pr_fin": "111+150",
-    "longueur_km": 40.8,
-    "commune": "Saint-Pierre-lès-Nemours",
-    "commune_fin": "Piffonds",
-    "heure_evt": "2026-12-27T09:59:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 70+440 et 111+150 (sur 40,8 km), entre les départements 77 (Seine-et-Marne) et 89 (Yonne), de Saint-Pierre-lès-Nemours à Piffonds, La mesure est obligatoire ; À 9h56, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 10h37, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; À 10h37, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "de0158f08cc9",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T13:35:00",
-    "date_maj": "2026-12-27T13:45:34",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14669,
-     48.05714
     ]
    }
   },
@@ -155,15 +189,15 @@
     "longueur_km": 55.6,
     "commune": "Créancey",
     "commune_fin": "Sceaux",
-    "heure_evt": "",
+    "heure_evt": "2026-12-27T11:39:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; À 11h10, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey ; À 11h39, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a0229655b327",
+    "texte": "À 11h39, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; À 11h10, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey ; À 11h40, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; À 13h42, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 156+170 et 115+850 (sur 40,4 km), de Monéteau à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T13:35:00",
-    "date_maj": "2026-12-27T13:45:34",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
     "precision": "commune"
    },
    "geometry": {

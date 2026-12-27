@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-27T13:35:00",
- "date_maj": "2026-12-27T13:45:34",
- "features": []
+ "date_publication": "2026-12-27T14:05:00",
+ "date_maj": "2026-12-27T14:06:52",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "261+140",
+    "pr_fin": "286+900",
+    "longueur_km": 25.8,
+    "commune": "Thoisy-le-Désert",
+    "commune_fin": "Bligny-sur-Ouche",
+    "heure_evt": "2026-12-27T11:00:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 9h56, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 111+150 et 150+970 (sur 39,9 km), de Piffonds à Appoigny ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "727d324e301e",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T14:05:00",
+    "date_maj": "2026-12-27T14:06:52",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.52148,
+      47.24999
+     ],
+     [
+      4.68927,
+      47.11676
+     ]
+    ]
+   }
+  }
+ ]
 }
