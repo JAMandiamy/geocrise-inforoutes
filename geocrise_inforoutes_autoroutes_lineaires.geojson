@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-27T18:20:00",
- "date_maj": "2026-12-27T18:45:33",
+ "date_publication": "2026-12-27T18:50:00",
+ "date_maj": "2026-12-27T19:00:44",
  "features": [
   {
    "type": "Feature",
@@ -22,12 +22,12 @@
     "heure_evt": "2026-12-27T11:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f640f50bee55",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 16h56, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9418cec727ae",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
+    "date_publication": "2026-12-27T18:50:00",
+    "date_maj": "2026-12-27T19:00:44",
     "precision": "communes (début → fin)"
    },
    "geometry": {

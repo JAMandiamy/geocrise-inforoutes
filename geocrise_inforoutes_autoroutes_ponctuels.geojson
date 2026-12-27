@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T18:20:00",
- "date_maj": "2026-12-27T18:45:33",
+ "date_publication": "2026-12-27T18:50:00",
+ "date_maj": "2026-12-27T19:00:44",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
+    "date_publication": "2026-12-27T18:50:00",
+    "date_maj": "2026-12-27T19:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -35,108 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "33+750",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+750, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "30bf8dcb75a4",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "235+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bierre-lès-Semur",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 235+400, à Bierre-lès-Semur, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "91683f8e6283",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.29874,
-     47.42326
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "243+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Marcigny-sous-Thil",
-    "commune_fin": "",
-    "heure_evt": "2026-12-27T18:04:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 18h04, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 243+200, à Marcigny-sous-Thil, Sur bande d'arrêt d'urgence ; À 18h14, Accident, 1 VL, au PR 242+100, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f63361b1df98",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.38424,
-     47.39074
     ]
    }
   },
@@ -158,12 +56,12 @@
     "heure_evt": "2026-12-27T11:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 11h31, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; À 9h59, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f640f50bee55",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 16h56, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9418cec727ae",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
+    "date_publication": "2026-12-27T18:50:00",
+    "date_maj": "2026-12-27T19:00:44",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -196,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
+    "date_publication": "2026-12-27T18:50:00",
+    "date_maj": "2026-12-27T19:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -205,40 +103,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "113",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Piffonds",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies neutralisées, 1 voie concernée, au PR 113, à Piffonds, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c7cdeb1e572b",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14669,
-     48.05714
     ]
    }
   },
@@ -264,8 +128,8 @@
     "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T18:20:00",
-    "date_maj": "2026-12-27T18:45:33",
+    "date_publication": "2026-12-27T18:50:00",
+    "date_maj": "2026-12-27T19:00:44",
     "precision": "commune"
    },
    "geometry": {
