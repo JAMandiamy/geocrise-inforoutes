@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T23:05:00",
- "date_maj": "2026-12-27T23:15:48",
+ "date_publication": "2026-12-27T23:20:00",
+ "date_maj": "2026-12-27T23:30:34",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T23:05:00",
-    "date_maj": "2026-12-27T23:15:48",
+    "date_publication": "2026-12-27T23:20:00",
+    "date_maj": "2026-12-27T23:30:34",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "202",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Bagnot",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 202, à Bagnot ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4754c998a919",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T23:20:00",
+    "date_maj": "2026-12-27T23:30:34",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.06433,
+     47.04947
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T23:05:00",
-    "date_maj": "2026-12-27T23:15:48",
+    "date_publication": "2026-12-27T23:20:00",
+    "date_maj": "2026-12-27T23:30:34",
     "precision": "commune"
    },
    "geometry": {
