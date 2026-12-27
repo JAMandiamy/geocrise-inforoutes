@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T11:35:00",
- "date_maj": "2026-12-27T11:45:30",
+ "date_publication": "2026-12-27T11:50:00",
+ "date_maj": "2026-12-27T12:00:45",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "56+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Brognon",
+    "commune_fin": "",
+    "heure_evt": "2026-12-27T11:43:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 11h43, Véhicule à contre-sens - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : route coupée, toutes les voies, au PR 56+100, à Brognon ; À 11h45, Route fermée, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 70+100, à Til-Châtel, situé sur la bretelle d'entrée de l'échangeur, Sur toutes les voies, hors voie de circulation, Sur 0 m La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "cecad883db0d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T11:50:00",
+    "date_maj": "2026-12-27T12:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.16595,
+     47.41168
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T11:35:00",
-    "date_maj": "2026-12-27T11:45:30",
+    "date_publication": "2026-12-27T11:50:00",
+    "date_maj": "2026-12-27T12:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +69,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "175+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 175+100, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1dc0ae19af48",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T11:35:00",
-    "date_maj": "2026-12-27T11:45:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "306+410",
-    "pr_fin": "267+350",
-    "longueur_km": 39.1,
-    "commune": "Levernois",
-    "commune_fin": "Créancey",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "37bc934e3c35",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T11:35:00",
-    "date_maj": "2026-12-27T11:45:30",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.73432,
-     47.12402
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T11:35:00",
-    "date_maj": "2026-12-27T11:45:30",
+    "date_publication": "2026-12-27T11:50:00",
+    "date_maj": "2026-12-27T12:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "de0158f08cc9",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T11:35:00",
-    "date_maj": "2026-12-27T11:45:30",
+    "date_publication": "2026-12-27T11:50:00",
+    "date_maj": "2026-12-27T12:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -171,6 +137,40 @@
     "coordinates": [
      3.14669,
      48.05714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "267+350",
+    "pr_fin": "211+830",
+    "longueur_km": 55.6,
+    "commune": "Créancey",
+    "commune_fin": "Sceaux",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; À 11h10, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey ; À 11h39, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a0229655b327",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-27T11:50:00",
+    "date_maj": "2026-12-27T12:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.02102,
+     47.5148
     ]
    }
   }
