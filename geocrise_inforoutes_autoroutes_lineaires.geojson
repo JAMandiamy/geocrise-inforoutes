@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-27T19:35:00",
- "date_maj": "2026-12-27T19:45:33",
+ "date_publication": "2026-12-27T19:50:00",
+ "date_maj": "2026-12-27T20:00:45",
  "features": [
   {
    "type": "Feature",
@@ -22,12 +22,12 @@
     "heure_evt": "2026-12-27T11:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; À 16h56, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9418cec727ae",
+    "texte": "À 11h00, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 261+140 et 286+900 (sur 25,8 km), de Thoisy-le-Désert à Bligny-sur-Ouche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0851d0a1abe8",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T19:35:00",
-    "date_maj": "2026-12-27T19:45:33",
+    "date_publication": "2026-12-27T19:50:00",
+    "date_maj": "2026-12-27T20:00:45",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -40,6 +40,46 @@
      [
       4.68927,
       47.11676
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "211+830",
+    "pr_fin": "156+170",
+    "longueur_km": 55.7,
+    "commune": "Sceaux",
+    "commune_fin": "Monéteau",
+    "heure_evt": "2026-12-27T11:40:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 11h40, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau, La mesure est obligatoire ; À 14h14, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 156+170 et 115+850 (sur 40,4 km), de Monéteau à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "fbb3af4c49f6",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-27T19:50:00",
+    "date_maj": "2026-12-27T20:00:45",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.02102,
+      47.5148
+     ],
+     [
+      3.58269,
+      47.84759
      ]
     ]
    }
