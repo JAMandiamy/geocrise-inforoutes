@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T02:05:00",
- "date_maj": "2026-12-27T02:15:31",
+ "date_publication": "2026-12-27T02:20:00",
+ "date_maj": "2026-12-27T02:30:43",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T02:05:00",
-    "date_maj": "2026-12-27T02:15:31",
+    "date_publication": "2026-12-27T02:20:00",
+    "date_maj": "2026-12-27T02:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "3d67e4624b73",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T02:05:00",
-    "date_maj": "2026-12-27T02:15:31",
+    "date_publication": "2026-12-27T02:20:00",
+    "date_maj": "2026-12-27T02:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T02:05:00",
-    "date_maj": "2026-12-27T02:15:31",
+    "date_publication": "2026-12-27T02:20:00",
+    "date_maj": "2026-12-27T02:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "31226a53cf53",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T02:05:00",
-    "date_maj": "2026-12-27T02:15:31",
+    "date_publication": "2026-12-27T02:20:00",
+    "date_maj": "2026-12-27T02:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -150,20 +150,20 @@
     "route": "A19",
     "sens": "sud-nord",
     "direction": "Orléans (A10) → Sens (A5)",
-    "pr_debut": "0+810",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "1",
+    "pr_fin": "0+810",
+    "longueur_km": 0.2,
     "commune": "Cuy",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-27T02:06:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), au PR 0+810, à Cuy, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "da8a7d8a43b1",
+    "texte": "À 2h06, Accident, 1 VL, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 0+810, à Cuy, Sur bande d'arrêt d'urgence ; À 2h07, Réduction du nombre de voies, applicable à tous les véhicules, A19, de Orléans (A10) vers Sens (A5) (sens sud-nord), entre les PR 1 et 0+810 (sur 0,2 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "cd544c8f3cbb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T02:05:00",
-    "date_maj": "2026-12-27T02:15:31",
+    "date_publication": "2026-12-27T02:20:00",
+    "date_maj": "2026-12-27T02:30:43",
     "precision": "commune"
    },
    "geometry": {
