@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T21:05:00",
- "date_maj": "2026-12-27T21:15:37",
+ "date_publication": "2026-12-27T21:20:00",
+ "date_maj": "2026-12-27T21:30:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T21:05:00",
-    "date_maj": "2026-12-27T21:15:37",
+    "date_publication": "2026-12-27T21:20:00",
+    "date_maj": "2026-12-27T21:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A77",
-    "sens": "nord-sud",
-    "direction": "Paris → Nevers",
-    "pr_debut": "87",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Neuvy-sur-Loire",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A77, de Paris vers Nevers (sens nord-sud), au PR 87, à Neuvy-sur-Loire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c5f9ae8d0d9f",
-    "dep": "58",
-    "nom_dep": "Nièvre",
-    "date_publication": "2026-12-27T21:05:00",
-    "date_maj": "2026-12-27T21:15:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     2.88663,
-     47.52914
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T21:05:00",
-    "date_maj": "2026-12-27T21:15:37",
+    "date_publication": "2026-12-27T21:20:00",
+    "date_maj": "2026-12-27T21:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "f379653917c2",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T21:05:00",
-    "date_maj": "2026-12-27T21:15:37",
+    "date_publication": "2026-12-27T21:20:00",
+    "date_maj": "2026-12-27T21:30:37",
     "precision": "commune"
    },
    "geometry": {
