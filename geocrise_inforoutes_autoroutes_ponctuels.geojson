@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T09:20:00",
- "date_maj": "2026-12-27T09:30:41",
+ "date_publication": "2026-12-27T09:35:00",
+ "date_maj": "2026-12-27T09:45:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T09:20:00",
-    "date_maj": "2026-12-27T09:30:41",
+    "date_publication": "2026-12-27T09:35:00",
+    "date_maj": "2026-12-27T09:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -44,11 +44,11 @@
     "importance": 2,
     "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "249",
+    "pr_debut": "248+850",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Normier",
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 249, à Normier, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b983c6b176c0",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 248+850, à Normier, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3abff18dd1fa",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T09:20:00",
-    "date_maj": "2026-12-27T09:30:41",
+    "date_publication": "2026-12-27T09:35:00",
+    "date_maj": "2026-12-27T09:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T09:20:00",
-    "date_maj": "2026-12-27T09:30:41",
+    "date_publication": "2026-12-27T09:35:00",
+    "date_maj": "2026-12-27T09:45:29",
     "precision": "commune"
    },
    "geometry": {
