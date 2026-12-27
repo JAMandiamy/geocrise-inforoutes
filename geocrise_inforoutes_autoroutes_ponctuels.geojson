@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T10:50:00",
- "date_maj": "2026-12-27T11:00:44",
+ "date_publication": "2026-12-27T11:05:00",
+ "date_maj": "2026-12-27T11:15:28",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "175+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 175+100, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "102bb27aa253",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T10:50:00",
-    "date_maj": "2026-12-27T11:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,42 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T10:50:00",
-    "date_maj": "2026-12-27T11:00:44",
+    "date_publication": "2026-12-27T11:05:00",
+    "date_maj": "2026-12-27T11:15:28",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A36",
+    "sens": "est-ouest",
+    "direction": "Mulhouse → Beaune",
+    "pr_debut": "175+100",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 175+100, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1dc0ae19af48",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T11:05:00",
+    "date_maj": "2026-12-27T11:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T10:50:00",
-    "date_maj": "2026-12-27T11:00:44",
+    "date_publication": "2026-12-27T11:05:00",
+    "date_maj": "2026-12-27T11:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "de0158f08cc9",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T10:50:00",
-    "date_maj": "2026-12-27T11:00:44",
+    "date_publication": "2026-12-27T11:05:00",
+    "date_maj": "2026-12-27T11:15:28",
     "precision": "commune"
    },
    "geometry": {
