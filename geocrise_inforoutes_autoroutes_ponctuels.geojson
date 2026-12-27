@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T17:35:00",
- "date_maj": "2026-12-27T18:00:49",
+ "date_publication": "2026-12-27T18:05:00",
+ "date_maj": "2026-12-27T18:15:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,76 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "33+800",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+800, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "672b81fe8f47",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "33+750",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 33+750, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b2ad7649cb3d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +121,15 @@
     "longueur_km": "",
     "commune": "Bierre-lès-Semur",
     "commune_fin": "",
-    "heure_evt": "2026-12-27T17:16:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 17h16, Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 235+400, à Bierre-lès-Semur, Sur voie de droite ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "958d424887d7",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 235+400, à Bierre-lès-Semur, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "91683f8e6283",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -87,15 +155,15 @@
     "longueur_km": "",
     "commune": "Marcigny-sous-Thil",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-27T17:53:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 243+200, à Marcigny-sous-Thil, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "78c07610f954",
+    "texte": "À 17h53, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 243+200, à Marcigny-sous-Thil, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7b25939365a5",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +196,8 @@
     "evt_id": "f640f50bee55",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +230,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +264,8 @@
     "evt_id": "91f8ff7820eb",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T17:35:00",
-    "date_maj": "2026-12-27T18:00:49",
+    "date_publication": "2026-12-27T18:05:00",
+    "date_maj": "2026-12-27T18:15:30",
     "precision": "commune"
    },
    "geometry": {
