@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T11:50:00",
- "date_maj": "2026-12-27T12:00:45",
+ "date_publication": "2026-12-27T12:05:00",
+ "date_maj": "2026-12-27T12:15:37",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule à contre-sens",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "56+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Brognon",
-    "commune_fin": "",
-    "heure_evt": "2026-12-27T11:43:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 11h43, Véhicule à contre-sens - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : route coupée, toutes les voies, au PR 56+100, à Brognon ; À 11h45, Route fermée, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 70+100, à Til-Châtel, situé sur la bretelle d'entrée de l'échangeur, Sur toutes les voies, hors voie de circulation, Sur 0 m La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "cecad883db0d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T11:50:00",
-    "date_maj": "2026-12-27T12:00:45",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.16595,
-     47.41168
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T11:50:00",
-    "date_maj": "2026-12-27T12:00:45",
+    "date_publication": "2026-12-27T12:05:00",
+    "date_maj": "2026-12-27T12:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T11:50:00",
-    "date_maj": "2026-12-27T12:00:45",
+    "date_publication": "2026-12-27T12:05:00",
+    "date_maj": "2026-12-27T12:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +69,40 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "359",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Tournus",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 359, à Tournus, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "360de2460f17",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-27T12:05:00",
+    "date_maj": "2026-12-27T12:15:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89504,
+     46.56883
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "de0158f08cc9",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T11:50:00",
-    "date_maj": "2026-12-27T12:00:45",
+    "date_publication": "2026-12-27T12:05:00",
+    "date_maj": "2026-12-27T12:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "a0229655b327",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-27T11:50:00",
-    "date_maj": "2026-12-27T12:00:45",
+    "date_publication": "2026-12-27T12:05:00",
+    "date_maj": "2026-12-27T12:15:37",
     "precision": "commune"
    },
    "geometry": {
