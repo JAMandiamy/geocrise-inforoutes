@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-27T23:50:00",
- "date_maj": "2026-12-28T00:15:30",
+ "date_publication": "2026-12-28T00:20:00",
+ "date_maj": "2026-12-28T00:30:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T23:50:00",
-    "date_maj": "2026-12-28T00:15:30",
+    "date_publication": "2026-12-28T00:20:00",
+    "date_maj": "2026-12-28T00:30:41",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "202",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bagnot",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 202, à Bagnot ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "4754c998a919",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-27T23:50:00",
-    "date_maj": "2026-12-28T00:15:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.06433,
-     47.04947
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T23:50:00",
-    "date_maj": "2026-12-28T00:15:30",
+    "date_publication": "2026-12-28T00:20:00",
+    "date_maj": "2026-12-28T00:30:41",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +69,6 @@
     "coordinates": [
      4.85392,
      46.91382
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "391+100",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Mâcon",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 391+100, à Mâcon, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "87785b7cd4f3",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-27T23:50:00",
-    "date_maj": "2026-12-28T00:15:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83514,
-     46.36224
     ]
    }
   }
