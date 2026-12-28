@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T18:35:00",
- "date_maj": "2026-12-28T18:45:32",
+ "date_publication": "2026-12-28T18:50:00",
+ "date_maj": "2026-12-28T19:00:46",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T18:35:00",
-    "date_maj": "2026-12-28T18:45:32",
+    "date_publication": "2026-12-28T18:50:00",
+    "date_maj": "2026-12-28T19:00:46",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal errant",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "98+679",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Savigny-en-Revermont",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Animal errant - Événement signalé, A39 (deux sens), au PR 98+679, à Savigny-en-Revermont ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "913dfbaadaab",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T18:35:00",
-    "date_maj": "2026-12-28T18:45:32",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.38979,
-     46.63608
     ]
    }
   }
