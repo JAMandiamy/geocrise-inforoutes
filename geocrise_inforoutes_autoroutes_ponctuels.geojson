@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T12:05:00",
- "date_maj": "2026-12-28T12:15:31",
+ "date_publication": "2026-12-28T12:20:00",
+ "date_maj": "2026-12-28T12:30:43",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T12:05:00",
-    "date_maj": "2026-12-28T12:15:31",
+    "date_publication": "2026-12-28T12:20:00",
+    "date_maj": "2026-12-28T12:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "206+800",
+    "pr_fin": "261+140",
+    "longueur_km": 54.4,
+    "commune": "Provency",
+    "commune_fin": "Thoisy-le-Désert",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "651988dca7ed",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-28T12:20:00",
+    "date_maj": "2026-12-28T12:30:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.52148,
+     47.24999
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T12:05:00",
-    "date_maj": "2026-12-28T12:15:31",
+    "date_publication": "2026-12-28T12:20:00",
+    "date_maj": "2026-12-28T12:30:43",
     "precision": "commune"
    },
    "geometry": {
@@ -69,6 +103,74 @@
     "coordinates": [
      4.85392,
      46.91382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "335+300",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sevrey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 335+300, à Sevrey, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "102adbfe583f",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-28T12:20:00",
+    "date_maj": "2026-12-28T12:30:43",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83164,
+     46.73669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "150+970",
+    "pr_fin": "206+800",
+    "longueur_km": 55.9,
+    "commune": "Appoigny",
+    "commune_fin": "Provency",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 150+970 et 206+800 (sur 55,9 km), de Appoigny à Provency, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7074e74d0113",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-28T12:20:00",
+    "date_maj": "2026-12-28T12:30:43",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.7386749999999997,
+     47.7035
     ]
    }
   }
