@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T15:50:00",
- "date_maj": "2026-12-28T16:00:54",
+ "date_publication": "2026-12-28T16:05:00",
+ "date_maj": "2026-12-28T16:15:40",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "0+700",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Vignoles",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A31, de Lyon vers Luxembourg (sens sud-nord), au PR 0+700, à Vignoles, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1dd609a0bcdd",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T15:50:00",
-    "date_maj": "2026-12-28T16:00:54",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.88104,
-     47.02533
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T15:50:00",
-    "date_maj": "2026-12-28T16:00:54",
+    "date_publication": "2026-12-28T16:05:00",
+    "date_maj": "2026-12-28T16:15:40",
     "precision": "commune"
    },
    "geometry": {
@@ -76,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Obstacle",
+    "type_evt": "Accident",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "381+500",
+    "pr_debut": "252",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Mâcon",
+    "commune": "Thorey-sous-Charny",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 381+500, à Mâcon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7b38821755fb",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T15:50:00",
-    "date_maj": "2026-12-28T16:00:54",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 252, à Thorey-sous-Charny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ad3a37d9f552",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-28T16:05:00",
+    "date_maj": "2026-12-28T16:15:40",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.83514,
-     46.36224
+     4.45739,
+     47.33208
     ]
    }
   }
