@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T08:20:00",
- "date_maj": "2026-12-28T08:45:28",
+ "date_publication": "2026-12-28T08:50:00",
+ "date_maj": "2026-12-28T09:00:49",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T08:20:00",
-    "date_maj": "2026-12-28T08:45:28",
+    "date_publication": "2026-12-28T08:50:00",
+    "date_maj": "2026-12-28T09:00:49",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T08:20:00",
-    "date_maj": "2026-12-28T08:45:28",
+    "date_publication": "2026-12-28T08:50:00",
+    "date_maj": "2026-12-28T09:00:49",
     "precision": "commune"
    },
    "geometry": {
@@ -90,12 +90,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Paris vers Lyon (sens nord-sud), au PR 363+700, à Farges-lès-Mâcon, situé sur une Aire de service, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "419f7558ccd9",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 363+700, à Farges-lès-Mâcon, situé sur une Aire de service, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3ce32518130a",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T08:20:00",
-    "date_maj": "2026-12-28T08:45:28",
+    "date_publication": "2026-12-28T08:50:00",
+    "date_maj": "2026-12-28T09:00:49",
     "precision": "commune"
    },
    "geometry": {
