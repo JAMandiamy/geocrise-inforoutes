@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T20:35:00",
- "date_maj": "2026-12-28T20:45:27",
+ "date_publication": "2026-12-28T20:50:00",
+ "date_maj": "2026-12-28T21:00:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T20:35:00",
-    "date_maj": "2026-12-28T20:45:27",
+    "date_publication": "2026-12-28T20:50:00",
+    "date_maj": "2026-12-28T21:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -41,27 +41,27 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
+    "importance": 2,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "329+800",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "330+300",
+    "pr_fin": "329+800",
+    "longueur_km": 0.5,
     "commune": "Châtenoy-le-Royal",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-28T20:30:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 329+800, à Châtenoy-le-Royal, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dc61aea278e3",
+    "texte": "À 20h30, Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 329+800, à Châtenoy-le-Royal, Sur bande d'arrêt d'urgence ; À 20h35, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 330+300 et 329+800 (sur 0,5 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d2262f88c229",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T20:35:00",
-    "date_maj": "2026-12-28T20:45:27",
+    "date_publication": "2026-12-28T20:50:00",
+    "date_maj": "2026-12-28T21:00:45",
     "precision": "commune"
    },
    "geometry": {
