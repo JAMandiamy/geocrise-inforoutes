@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T04:20:00",
- "date_maj": "2026-12-28T04:30:44",
+ "date_publication": "2026-12-28T04:35:00",
+ "date_maj": "2026-12-28T04:45:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T04:20:00",
-    "date_maj": "2026-12-28T04:30:44",
+    "date_publication": "2026-12-28T04:35:00",
+    "date_maj": "2026-12-28T04:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -42,26 +42,26 @@
    "type": "Feature",
    "properties": {
     "importance": 3,
-    "type_evt": "Véhicule en feu",
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
-    "pr_debut": "384+500",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "384+800",
+    "pr_fin": "384+500",
+    "longueur_km": 0.3,
     "commune": "Sancé",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule en feu, A6, de Lyon vers Paris (sens sud-nord), au PR 384+500, à Sancé, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a7c23bc3e067",
+    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 384+500, à Sancé, Sur bande d'arrêt d'urgence ; À 4h07, Véhicule en feu, au PR 384+500 ; À 4h26, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 384+800 et 384+500 (sur 0,3 km), Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c80c757da6ea",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T04:20:00",
-    "date_maj": "2026-12-28T04:30:44",
+    "date_publication": "2026-12-28T04:35:00",
+    "date_maj": "2026-12-28T04:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T04:20:00",
-    "date_maj": "2026-12-28T04:30:44",
+    "date_publication": "2026-12-28T04:35:00",
+    "date_maj": "2026-12-28T04:45:29",
     "precision": "commune"
    },
    "geometry": {
