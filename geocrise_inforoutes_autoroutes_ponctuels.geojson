@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T05:20:00",
- "date_maj": "2026-12-28T05:30:40",
+ "date_publication": "2026-12-28T05:35:00",
+ "date_maj": "2026-12-28T05:45:29",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T05:20:00",
-    "date_maj": "2026-12-28T05:30:40",
+    "date_publication": "2026-12-28T05:35:00",
+    "date_maj": "2026-12-28T05:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "b284a13aaaba",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T05:20:00",
-    "date_maj": "2026-12-28T05:30:40",
+    "date_publication": "2026-12-28T05:35:00",
+    "date_maj": "2026-12-28T05:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -76,9 +76,9 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
     "sens": "sud-nord",
     "direction": "Lyon → Paris",
@@ -87,15 +87,15 @@
     "longueur_km": "",
     "commune": "Laives",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-28T05:30:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 347, à Laives ; Obstacle - Événement signalé, au PR 347 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "43e24f2fc4d0",
+    "texte": "À 5h30, Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 347, à Laives ; À 5h31, Accident, 1 VL, au PR 347 ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c3b381d975e1",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T05:20:00",
-    "date_maj": "2026-12-28T05:30:40",
+    "date_publication": "2026-12-28T05:35:00",
+    "date_maj": "2026-12-28T05:45:29",
     "precision": "commune"
    },
    "geometry": {
@@ -103,40 +103,6 @@
     "coordinates": [
      4.83571,
      46.65443
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "388",
-    "pr_fin": "384",
-    "longueur_km": 4.0,
-    "commune": "Charnay-lès-Mâcon",
-    "commune_fin": "Sancé",
-    "heure_evt": "2026-12-28T05:00:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 5h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 388 et 384 (sur 4,0 km), de Charnay-lès-Mâcon à Sancé, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ec7eaf25dd11",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T05:20:00",
-    "date_maj": "2026-12-28T05:30:40",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.81184,
-     46.322514999999996
     ]
    }
   }
