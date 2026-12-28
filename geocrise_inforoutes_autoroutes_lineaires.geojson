@@ -1,13 +1,13 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-28T05:05:00",
- "date_maj": "2026-12-28T05:15:31",
+ "date_publication": "2026-12-28T05:20:00",
+ "date_maj": "2026-12-28T05:30:40",
  "features": [
   {
    "type": "Feature",
    "properties": {
-    "importance": 3,
+    "importance": 2,
     "type_evt": "Réduction du nombre de voies",
     "groupe": "3 - Fermetures et déviations",
     "signale": "non",
@@ -22,12 +22,12 @@
     "heure_evt": "2026-12-28T05:00:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 5h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 388 et 384 (sur 4,0 km), de Charnay-lès-Mâcon à Sancé, Sur voie de droite, La mesure est obligatoire ; À 4h57, Véhicule arrêté - VL, A6, de Lyon vers Paris (sens sud-nord), au PR 384+500, à Sancé, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d9016ab7e7fe",
+    "texte": "À 5h00, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 388 et 384 (sur 4,0 km), de Charnay-lès-Mâcon à Sancé, Sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ec7eaf25dd11",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-28T05:05:00",
-    "date_maj": "2026-12-28T05:15:31",
+    "date_publication": "2026-12-28T05:20:00",
+    "date_maj": "2026-12-28T05:30:40",
     "precision": "communes (début → fin)"
    },
    "geometry": {
