@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-28T23:35:00",
- "date_maj": "2026-12-29T00:00:46",
+ "date_publication": "2026-12-29T00:05:00",
+ "date_maj": "2026-12-29T00:15:30",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A31",
-    "sens": "nord-sud",
-    "direction": "Luxembourg → Lyon",
-    "pr_debut": "8+400",
-    "pr_fin": "8+100",
-    "longueur_km": 0.3,
-    "commune": "Corgoloin",
-    "commune_fin": "",
-    "heure_evt": "2026-12-28T22:58:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 22h58, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, entre les PR 8+400 et 8+100 (sur 0,3 km), à Corgoloin, Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; À 23h02, Accident, 2 VL, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 8+100 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "29ed3bde6ace",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T23:35:00",
-    "date_maj": "2026-12-29T00:00:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.93205,
-     47.08151
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-28T23:35:00",
-    "date_maj": "2026-12-29T00:00:46",
+    "date_publication": "2026-12-29T00:05:00",
+    "date_maj": "2026-12-29T00:15:30",
     "precision": "commune"
    },
    "geometry": {
