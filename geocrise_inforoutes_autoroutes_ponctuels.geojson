@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T21:20:00",
- "date_maj": "2026-12-29T21:45:30",
+ "date_publication": "2026-12-29T21:50:00",
+ "date_maj": "2026-12-29T22:00:52",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T21:20:00",
-    "date_maj": "2026-12-29T21:45:30",
+    "date_publication": "2026-12-29T21:50:00",
+    "date_maj": "2026-12-29T22:00:52",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "299+400",
+    "pr_fin": "299",
+    "longueur_km": 0.4,
+    "commune": "Beaune",
+    "commune_fin": "Savigny-lès-Beaune",
+    "heure_evt": "2026-12-29T21:48:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 21h48, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 299, à Savigny-lès-Beaune, Sur voie véhicules lents ; À 21h49, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 299+400 et 299 (sur 0,4 km), de Beaune à Savigny-lès-Beaune, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "35ae7e2ed967",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-29T21:50:00",
+    "date_maj": "2026-12-29T22:00:52",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.81227,
+     47.053560000000004
     ]
    }
   }
