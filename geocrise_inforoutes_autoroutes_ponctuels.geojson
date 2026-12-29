@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T09:35:00",
- "date_maj": "2026-12-29T09:45:53",
+ "date_publication": "2026-12-29T09:50:00",
+ "date_maj": "2026-12-29T10:00:55",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T09:35:00",
-    "date_maj": "2026-12-29T09:45:53",
+    "date_publication": "2026-12-29T09:50:00",
+    "date_maj": "2026-12-29T10:00:55",
     "precision": "commune"
    },
    "geometry": {
@@ -42,26 +42,26 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A5",
     "sens": "ouest-est",
     "direction": "Paris → Dijon",
-    "pr_debut": "64+800",
+    "pr_debut": "64+650",
     "pr_fin": "64+950",
-    "longueur_km": 0.2,
+    "longueur_km": 0.3,
     "commune": "La Chapelle-sur-Oreuse",
     "commune_fin": "",
-    "heure_evt": "2026-12-29T09:28:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h28, Accident, 1 VL, A5, de Paris vers Dijon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 64+900, à La Chapelle-sur-Oreuse, situé sur bretelle de l'échangeur, Sur 0 m ; À 9h31, Réduction du nombre de voies, applicable à tous les véhicules, A5, de Paris vers Dijon (sens ouest-est), entre les PR 64+800 et 64+950 (sur 0,2 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "3679527f047b",
+    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A5, de Paris vers Dijon (sens ouest-est), Impact : voies rétrécies, toutes les voies, entre les PR 64+650 et 64+950 (sur 0,3 km), à La Chapelle-sur-Oreuse, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2f19830b6c32",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T09:35:00",
-    "date_maj": "2026-12-29T09:45:53",
+    "date_publication": "2026-12-29T09:50:00",
+    "date_maj": "2026-12-29T10:00:55",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "f5a7b9723718",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T09:35:00",
-    "date_maj": "2026-12-29T09:45:53",
+    "date_publication": "2026-12-29T09:50:00",
+    "date_maj": "2026-12-29T10:00:55",
     "precision": "commune"
    },
    "geometry": {
