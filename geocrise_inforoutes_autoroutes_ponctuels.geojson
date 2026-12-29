@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T09:20:00",
- "date_maj": "2026-12-29T09:30:41",
+ "date_publication": "2026-12-29T09:35:00",
+ "date_maj": "2026-12-29T09:45:53",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T09:20:00",
-    "date_maj": "2026-12-29T09:30:41",
+    "date_publication": "2026-12-29T09:35:00",
+    "date_maj": "2026-12-29T09:45:53",
     "precision": "commune"
    },
    "geometry": {
@@ -48,20 +48,20 @@
     "route": "A5",
     "sens": "ouest-est",
     "direction": "Paris → Dijon",
-    "pr_debut": "64+309",
-    "pr_fin": "",
-    "longueur_km": "",
+    "pr_debut": "64+800",
+    "pr_fin": "64+950",
+    "longueur_km": 0.2,
     "commune": "La Chapelle-sur-Oreuse",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-29T09:28:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A5, de Paris vers Dijon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 64+309, à La Chapelle-sur-Oreuse, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "38af2ecf434e",
+    "texte": "À 9h28, Accident, 1 VL, A5, de Paris vers Dijon (sens ouest-est), Impact : voies rétrécies, toutes les voies, au PR 64+900, à La Chapelle-sur-Oreuse, situé sur bretelle de l'échangeur, Sur 0 m ; À 9h31, Réduction du nombre de voies, applicable à tous les véhicules, A5, de Paris vers Dijon (sens ouest-est), entre les PR 64+800 et 64+950 (sur 0,2 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "3679527f047b",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T09:20:00",
-    "date_maj": "2026-12-29T09:30:41",
+    "date_publication": "2026-12-29T09:35:00",
+    "date_maj": "2026-12-29T09:45:53",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "f5a7b9723718",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T09:20:00",
-    "date_maj": "2026-12-29T09:30:41",
+    "date_publication": "2026-12-29T09:35:00",
+    "date_maj": "2026-12-29T09:45:53",
     "precision": "commune"
    },
    "geometry": {
