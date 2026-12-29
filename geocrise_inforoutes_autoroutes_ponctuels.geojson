@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T22:50:00",
- "date_maj": "2026-12-29T23:00:44",
+ "date_publication": "2026-12-29T23:05:00",
+ "date_maj": "2026-12-29T23:15:28",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T22:50:00",
-    "date_maj": "2026-12-29T23:00:44",
+    "date_publication": "2026-12-29T23:05:00",
+    "date_maj": "2026-12-29T23:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -41,34 +41,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "oui",
-    "route": "A39",
+    "route": "A6",
     "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "3+800",
+    "direction": "Paris → Lyon",
+    "pr_debut": "283",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Neuilly-lès-Dijon",
+    "commune": "Thorey-sur-Ouche",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 3+800, à Neuilly-lès-Dijon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f1526aeb1bc6",
+    "texte": "Véhicule arrêté - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 283, à Thorey-sur-Ouche, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "92ed6b7cd516",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T22:50:00",
-    "date_maj": "2026-12-29T23:00:44",
+    "date_publication": "2026-12-29T23:05:00",
+    "date_maj": "2026-12-29T23:15:28",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.10186,
-     47.27554
+     4.69167,
+     47.14811
     ]
    }
   }
