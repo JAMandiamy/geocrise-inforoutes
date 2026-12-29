@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T11:35:00",
- "date_maj": "2026-12-29T11:50:19",
+ "date_publication": "2026-12-29T11:50:00",
+ "date_maj": "2026-12-29T12:00:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T11:35:00",
-    "date_maj": "2026-12-29T11:50:19",
+    "date_publication": "2026-12-29T11:50:00",
+    "date_maj": "2026-12-29T12:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -35,74 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "267+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Créancey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 267+200, à Créancey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dfb9aeb00693",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T11:35:00",
-    "date_maj": "2026-12-29T11:50:19",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.59419,
-     47.25558
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A19",
-    "sens": "est-ouest",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "29+850",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Savigny-sur-Clairis",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA Cofiroute",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL - Événement signalé, A19, de Sens (A5) vers Orléans (A10) (sens est-ouest), au PR 29+850, à Savigny-sur-Clairis, situé sur bretelle de l'échangeur, Sur bande d'arrêt d'urgence ; [Origine : SCA Cofiroute]",
-    "evt_id": "930c8d553574",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T11:35:00",
-    "date_maj": "2026-12-29T11:50:19",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.0804,
-     48.07721
     ]
    }
   }
