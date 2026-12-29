@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T10:50:00",
- "date_maj": "2026-12-29T11:00:48",
+ "date_publication": "2026-12-29T11:05:00",
+ "date_maj": "2026-12-29T11:15:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T10:50:00",
-    "date_maj": "2026-12-29T11:00:48",
+    "date_publication": "2026-12-29T11:05:00",
+    "date_maj": "2026-12-29T11:15:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A19",
-    "sens": "nord-sud",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "0+942",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Cuy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident - Événement signalé, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 0+942, à Cuy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "885593299a99",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T10:50:00",
-    "date_maj": "2026-12-29T11:00:48",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.27231,
-     48.25615
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "f5a7b9723718",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T10:50:00",
-    "date_maj": "2026-12-29T11:00:48",
+    "date_publication": "2026-12-29T11:05:00",
+    "date_maj": "2026-12-29T11:15:38",
     "precision": "commune"
    },
    "geometry": {
