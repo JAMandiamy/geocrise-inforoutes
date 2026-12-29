@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T16:50:00",
- "date_maj": "2026-12-29T17:01:19",
+ "date_publication": "2026-12-29T17:05:00",
+ "date_maj": "2026-12-29T17:15:33",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Animal écrasé",
-    "groupe": "2 - Météo et environnement",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "ouest-est",
-    "direction": "Beaune → Mulhouse",
-    "pr_debut": "175+21",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "2026-12-29T06:23:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 6h23, Animal écrasé - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "92e637375d7a",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T16:50:00",
-    "date_maj": "2026-12-29T17:01:19",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,42 @@
     "evt_id": "7d7dede56336",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T16:50:00",
-    "date_maj": "2026-12-29T17:01:19",
+    "date_publication": "2026-12-29T17:05:00",
+    "date_maj": "2026-12-29T17:15:33",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.39919,
+     47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal écrasé",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "ouest-est",
+    "direction": "Beaune → Mulhouse",
+    "pr_debut": "175+21",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Flagey-lès-Auxonne",
+    "commune_fin": "",
+    "heure_evt": "2026-12-29T06:23:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 6h23, Animal écrasé - Événement signalé, A36, de Beaune vers Mulhouse (sens ouest-est), au PR 175+21, à Flagey-lès-Auxonne, situé sur bretelle de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "92e637375d7a",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-29T17:05:00",
+    "date_maj": "2026-12-29T17:15:33",
     "precision": "commune"
    },
    "geometry": {
