@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T11:05:00",
- "date_maj": "2026-12-29T11:15:38",
+ "date_publication": "2026-12-29T11:20:00",
+ "date_maj": "2026-12-29T11:30:41",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T11:05:00",
-    "date_maj": "2026-12-29T11:15:38",
+    "date_publication": "2026-12-29T11:20:00",
+    "date_maj": "2026-12-29T11:30:41",
     "precision": "commune"
    },
    "geometry": {
@@ -41,34 +41,68 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Chaussée dégradée",
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
-    "sens": "ouest-est",
+    "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "123+150",
+    "pr_debut": "267+200",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Précy-sur-Vrin",
+    "commune": "Créancey",
     "commune_fin": "",
-    "heure_evt": "2026-12-29T09:02:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 9h02, Chaussée dégradée, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 123+150, à Précy-sur-Vrin ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f5a7b9723718",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T11:05:00",
-    "date_maj": "2026-12-29T11:15:38",
+    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 267+200, à Créancey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "dfb9aeb00693",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-29T11:20:00",
+    "date_maj": "2026-12-29T11:30:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.23369,
-     47.97565
+     4.59419,
+     47.25558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - VL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A19",
+    "sens": "est-ouest",
+    "direction": "Sens (A5) → Orléans (A10)",
+    "pr_debut": "29+850",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Savigny-sur-Clairis",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA Cofiroute",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - VL - Événement signalé, A19, de Sens (A5) vers Orléans (A10) (sens est-ouest), au PR 29+850, à Savigny-sur-Clairis, situé sur bretelle de l'échangeur, Sur bande d'arrêt d'urgence ; [Origine : SCA Cofiroute]",
+    "evt_id": "930c8d553574",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-29T11:20:00",
+    "date_maj": "2026-12-29T11:30:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.0804,
+     48.07721
     ]
    }
   }
