@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T01:05:00",
- "date_maj": "2026-12-29T01:15:35",
+ "date_publication": "2026-12-29T01:20:00",
+ "date_maj": "2026-12-29T01:30:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T01:05:00",
-    "date_maj": "2026-12-29T01:15:35",
+    "date_publication": "2026-12-29T01:20:00",
+    "date_maj": "2026-12-29T01:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté - PL",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "96+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Savigny-en-Revermont",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - PL, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 96+700, à Savigny-en-Revermont, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "205dcef4e4c8",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-29T01:20:00",
+    "date_maj": "2026-12-29T01:30:35",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.38979,
+     46.63608
     ]
    }
   }
