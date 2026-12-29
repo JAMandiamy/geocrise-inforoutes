@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T18:35:00",
- "date_maj": "2026-12-29T18:45:46",
+ "date_publication": "2026-12-29T18:50:00",
+ "date_maj": "2026-12-29T19:00:55",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T18:35:00",
-    "date_maj": "2026-12-29T18:45:46",
+    "date_publication": "2026-12-29T18:50:00",
+    "date_maj": "2026-12-29T19:00:55",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.39919,
      47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - PL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "163+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Venoy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - PL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 163+400, à Venoy, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ba9f5f062e16",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-29T18:35:00",
-    "date_maj": "2026-12-29T18:45:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.64874,
-     47.80811
     ]
    }
   }
