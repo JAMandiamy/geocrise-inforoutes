@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-29T20:20:00",
- "date_maj": "2026-12-29T20:30:39",
+ "date_publication": "2026-12-29T20:35:00",
+ "date_maj": "2026-12-29T20:45:32",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-29T20:20:00",
-    "date_maj": "2026-12-29T20:30:39",
+    "date_publication": "2026-12-29T20:35:00",
+    "date_maj": "2026-12-29T20:45:32",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A77",
+    "sens": "sud-nord",
+    "direction": "Nevers → Paris",
+    "pr_debut": "88",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Neuvy-sur-Loire",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A77, de Nevers vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 88, à Neuvy-sur-Loire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "45de7b8cba02",
+    "dep": "58",
+    "nom_dep": "Nièvre",
+    "date_publication": "2026-12-29T20:35:00",
+    "date_maj": "2026-12-29T20:45:32",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.88663,
+     47.52914
     ]
    }
   }
