@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T02:50:00",
- "date_maj": "2026-12-30T03:00:57",
+ "date_publication": "2026-12-30T03:05:00",
+ "date_maj": "2026-12-30T03:15:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "92e637375d7a",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-30T02:50:00",
-    "date_maj": "2026-12-30T03:00:57",
+    "date_publication": "2026-12-30T03:05:00",
+    "date_maj": "2026-12-30T03:15:35",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.39919,
      47.12978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "3",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sennecey-lès-Dijon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 3, à Sennecey-lès-Dijon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "beb0247c9427",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-30T03:05:00",
+    "date_maj": "2026-12-30T03:15:35",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.10504,
+     47.29184
     ]
    }
   }
