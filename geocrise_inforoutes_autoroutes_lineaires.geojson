@@ -1,7 +1,48 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2026-12-30T22:05:00",
- "date_maj": "2026-12-30T22:15:32",
- "features": []
+ "date_publication": "2026-12-30T22:20:00",
+ "date_maj": "2026-12-30T22:30:51",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "360",
+    "pr_fin": "361",
+    "longueur_km": 1.0,
+    "commune": "Tournus",
+    "commune_fin": "Le Villars",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, entre les PR 360 et 361 (sur 1,0 km), de Tournus à Le Villars ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "4b7e9c6f6672",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-30T22:20:00",
+    "date_maj": "2026-12-30T22:30:51",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.89504,
+      46.56883
+     ],
+     [
+      4.9205,
+      46.5302
+     ]
+    ]
+   }
+  }
+ ]
 }
