@@ -1,42 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T18:20:00",
- "date_maj": "2026-12-30T18:30:42",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A5",
-    "sens": "ouest-est",
-    "direction": "Paris → Dijon",
-    "pr_debut": "81+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Lailly",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A5, de Paris vers Dijon (sens ouest-est), au PR 81+500, à Lailly, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a69c2c828281",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-30T18:20:00",
-    "date_maj": "2026-12-30T18:30:42",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.50245,
-     48.26386
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-30T18:35:00",
+ "date_maj": "2026-12-30T18:45:33",
+ "features": []
 }
