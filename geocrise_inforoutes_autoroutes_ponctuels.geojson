@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T21:20:00",
- "date_maj": "2026-12-30T21:30:39",
- "features": []
+ "date_publication": "2026-12-30T21:35:00",
+ "date_maj": "2026-12-30T21:45:31",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Chaussée dégradée",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "21",
+    "pr_fin": "21+500",
+    "longueur_km": 0.5,
+    "commune": "Soirans",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Chaussée dégradée, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, toutes les voiesImpact : voies rétrécies, toutes les voies, entre les PR 21 et 21+500 (sur 0,5 km), à Soirans, Sur autre voie ; Réduction du nombre de voies, applicable à tous les véhicules, entre les PR 21 et 21+500 (sur 0,5 km), La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "52c5e596073c",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-30T21:35:00",
+    "date_maj": "2026-12-30T21:45:31",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2987,
+     47.2118
+    ]
+   }
+  }
+ ]
 }
