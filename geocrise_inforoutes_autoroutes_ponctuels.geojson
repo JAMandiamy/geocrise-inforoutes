@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T17:20:00",
- "date_maj": "2026-12-30T17:30:41",
+ "date_publication": "2026-12-30T17:35:00",
+ "date_maj": "2026-12-30T17:45:46",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "273e38f35f90",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-30T17:20:00",
-    "date_maj": "2026-12-30T17:30:41",
+    "date_publication": "2026-12-30T17:35:00",
+    "date_maj": "2026-12-30T17:45:46",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "8e6d526d4c17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-30T17:20:00",
-    "date_maj": "2026-12-30T17:30:41",
+    "date_publication": "2026-12-30T17:35:00",
+    "date_maj": "2026-12-30T17:45:46",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      3.8018549999999998,
      47.681195
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "201",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Sainte-Colombe",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 201, à Sainte-Colombe ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "cd70acf669a2",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-30T17:20:00",
-    "date_maj": "2026-12-30T17:30:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.95952,
-     47.57531
     ]
    }
   }
