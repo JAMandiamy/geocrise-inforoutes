@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T13:50:00",
- "date_maj": "2026-12-30T14:00:48",
- "features": []
+ "date_publication": "2026-12-30T14:05:00",
+ "date_maj": "2026-12-30T14:15:29",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "63+50",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Gemeaux",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A31, de Luxembourg vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 63+50, à Gemeaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "642cd16e4d05",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-30T14:05:00",
+    "date_maj": "2026-12-30T14:15:29",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.14921,
+     47.47373
+    ]
+   }
+  }
+ ]
 }
