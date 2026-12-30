@@ -1,74 +1,40 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-30T17:35:00",
- "date_maj": "2026-12-30T17:45:46",
+ "date_publication": "2026-12-30T17:50:00",
+ "date_maj": "2026-12-30T18:00:47",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
+    "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "257+800",
+    "route": "A5",
+    "sens": "ouest-est",
+    "direction": "Paris → Dijon",
+    "pr_debut": "74",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Éguilly",
+    "commune": "Fontaine-la-Gaillarde",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Lyon vers Paris (sens sud-nord), au PR 257+800, à Éguilly, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "273e38f35f90",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-30T17:35:00",
-    "date_maj": "2026-12-30T17:45:46",
+    "texte": "Véhicule arrêté, A5, de Paris vers Dijon (sens ouest-est), au PR 74, à Fontaine-la-Gaillarde, Sur bande d'arrêt d'urgence, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "95e174ed0af2",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-30T17:50:00",
+    "date_maj": "2026-12-30T18:00:47",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.50099,
-     47.30313
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "211+830",
-    "pr_fin": "156+170",
-    "longueur_km": 55.7,
-    "commune": "Sceaux",
-    "commune_fin": "Monéteau",
-    "heure_evt": "2026-12-30T15:05:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h05, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau, La mesure est obligatoire ; À 15h00, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8e6d526d4c17",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-30T17:35:00",
-    "date_maj": "2026-12-30T17:45:46",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.8018549999999998,
-     47.681195
+     3.40515,
+     48.22404
     ]
    }
   }
