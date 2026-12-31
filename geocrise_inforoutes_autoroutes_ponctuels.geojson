@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T12:35:00",
- "date_maj": "2026-12-31T12:45:30",
+ "date_publication": "2026-12-31T12:50:00",
+ "date_maj": "2026-12-31T13:00:48",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "14+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Nuits-Saint-Georges",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies rétrécies, toutes les voies, au PR 14+500, à Nuits-Saint-Georges, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "028a22f173ba",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-31T12:35:00",
-    "date_maj": "2026-12-31T12:45:30",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.93471,
-     47.15168
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "2ed8cfdfc714",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T12:35:00",
-    "date_maj": "2026-12-31T12:45:30",
+    "date_publication": "2026-12-31T12:50:00",
+    "date_maj": "2026-12-31T13:00:48",
     "precision": "commune"
    },
    "geometry": {
