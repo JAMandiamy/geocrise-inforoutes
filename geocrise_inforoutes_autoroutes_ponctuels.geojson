@@ -1,42 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T14:35:00",
- "date_maj": "2026-12-31T15:00:46",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "186+200",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Nitry",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens ouest-est), au PR 186+200, à Nitry, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "5486cc616c79",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T14:35:00",
-    "date_maj": "2026-12-31T15:00:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.8787,
-     47.67598
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-31T15:05:00",
+ "date_maj": "2026-12-31T15:15:34",
+ "features": []
 }
