@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T06:35:00",
- "date_maj": "2026-12-31T06:45:33",
+ "date_publication": "2026-12-31T06:50:00",
+ "date_maj": "2026-12-31T07:00:46",
  "features": [
   {
    "type": "Feature",
@@ -19,15 +19,15 @@
     "longueur_km": "",
     "commune": "Magny",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2026-12-31T06:34:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 210, à Magny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "69ec4e6ac828",
+    "texte": "À 6h34, Accident, 1 VL, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 210, à Magny, Sur bande d'arrêt d'urgence ; À 6h44, Réduction du nombre de voies, applicable à tous les véhicules, au PR 210, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a2687dd50d4c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T06:35:00",
-    "date_maj": "2026-12-31T06:45:33",
+    "date_publication": "2026-12-31T06:50:00",
+    "date_maj": "2026-12-31T07:00:46",
     "precision": "commune"
    },
    "geometry": {
