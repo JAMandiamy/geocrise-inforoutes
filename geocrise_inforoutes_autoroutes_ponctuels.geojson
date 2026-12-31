@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T03:35:00",
- "date_maj": "2026-12-31T03:45:38",
+ "date_publication": "2026-12-31T03:50:00",
+ "date_maj": "2026-12-31T04:00:45",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "135efc659968",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-31T03:35:00",
-    "date_maj": "2026-12-31T03:45:38",
+    "date_publication": "2026-12-31T03:50:00",
+    "date_maj": "2026-12-31T04:00:45",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,74 @@
     "coordinates": [
      4.83164,
      46.73669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "117",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "948e90c6c4d2",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-31T03:50:00",
+    "date_maj": "2026-12-31T04:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14955,
+     48.00995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 3,
+    "type_evt": "Véhicule à contre-sens",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "120",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Cudot",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 120, à Cudot ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "dd2685018f0b",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-31T03:50:00",
+    "date_maj": "2026-12-31T04:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.16747,
+     47.98066
     ]
    }
   }
