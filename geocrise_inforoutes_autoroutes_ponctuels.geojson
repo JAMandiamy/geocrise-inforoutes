@@ -1,42 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T04:20:00",
- "date_maj": "2026-12-31T04:30:55",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule à contre-sens",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "160",
-    "pr_fin": "140",
-    "longueur_km": 20.0,
-    "commune": "Auxerre",
-    "commune_fin": "Senan",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), entre les PR 160 et 140 (sur 20,0 km), de Auxerre à Senan ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "03f6612d4fe3",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T04:20:00",
-    "date_maj": "2026-12-31T04:30:55",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.47167,
-     47.856295
-    ]
-   }
-  }
- ]
+ "date_publication": "2026-12-31T04:35:00",
+ "date_maj": "2026-12-31T04:45:49",
+ "features": []
 }
