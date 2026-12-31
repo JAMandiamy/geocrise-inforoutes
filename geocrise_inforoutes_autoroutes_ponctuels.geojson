@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T18:05:00",
- "date_maj": "2026-12-31T18:30:39",
- "features": []
+ "date_publication": "2026-12-31T18:35:00",
+ "date_maj": "2026-12-31T18:45:32",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A31",
+    "sens": "nord-sud",
+    "direction": "Luxembourg → Lyon",
+    "pr_debut": "25+250",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Gevrey-Chambertin",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A31, de Luxembourg vers Lyon (sens nord-sud), au PR 25+250, à Gevrey-Chambertin, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "10272f54f0d0",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-31T18:35:00",
+    "date_maj": "2026-12-31T18:45:32",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.97006,
+     47.21847
+    ]
+   }
+  }
+ ]
 }
