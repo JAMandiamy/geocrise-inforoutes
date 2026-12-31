@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T16:35:00",
- "date_maj": "2026-12-31T16:45:27",
- "features": []
+ "date_publication": "2026-12-31T16:50:00",
+ "date_maj": "2026-12-31T17:01:01",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Animal errant",
+    "groupe": "2 - Météo et environnement",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "201+847",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sainte-Colombe",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Animal errant - Événement signalé, A6 (deux sens), au PR 201+847, à Sainte-Colombe ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b6cc608a3079",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-31T16:50:00",
+    "date_maj": "2026-12-31T17:01:01",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.95952,
+     47.57531
+    ]
+   }
+  }
+ ]
 }
