@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T16:05:00",
- "date_maj": "2026-12-31T16:15:31",
- "features": []
+ "date_publication": "2026-12-31T16:20:00",
+ "date_maj": "2026-12-31T16:30:37",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "240",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Nan-sous-Thil",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 240, à Nan-sous-Thil ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c1103dd3328d",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-31T16:20:00",
+    "date_maj": "2026-12-31T16:30:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.36313,
+     47.38081
+    ]
+   }
+  }
+ ]
 }
