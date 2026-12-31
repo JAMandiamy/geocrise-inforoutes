@@ -1,46 +1,12 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T03:50:00",
- "date_maj": "2026-12-31T04:00:45",
+ "date_publication": "2026-12-31T04:05:00",
+ "date_maj": "2026-12-31T04:15:30",
  "features": [
   {
    "type": "Feature",
    "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "335+493",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Sevrey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 335+493, à Sevrey, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "135efc659968",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-31T03:50:00",
-    "date_maj": "2026-12-31T04:00:45",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.83164,
-     46.73669
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "importance": 3,
     "type_evt": "Véhicule à contre-sens",
     "groupe": "1 - Accidents et obstacles",
@@ -48,61 +14,27 @@
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
-    "pr_debut": "117",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "",
+    "pr_debut": "160",
+    "pr_fin": "140",
+    "longueur_km": 20.0,
+    "commune": "Auxerre",
+    "commune_fin": "Senan",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "948e90c6c4d2",
+    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), entre les PR 160 et 140 (sur 20,0 km), de Auxerre à Senan ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "03f6612d4fe3",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T03:50:00",
-    "date_maj": "2026-12-31T04:00:45",
-    "precision": "commune"
+    "date_publication": "2026-12-31T04:05:00",
+    "date_maj": "2026-12-31T04:15:30",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.14955,
-     48.00995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Véhicule à contre-sens",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "120",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Cudot",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule à contre-sens - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), au PR 120, à Cudot ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "dd2685018f0b",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T03:50:00",
-    "date_maj": "2026-12-31T04:00:45",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.16747,
-     47.98066
+     3.47167,
+     47.856295
     ]
    }
   }
