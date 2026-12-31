@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T03:20:00",
- "date_maj": "2026-12-31T03:30:37",
- "features": []
+ "date_publication": "2026-12-31T03:35:00",
+ "date_maj": "2026-12-31T03:45:38",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "335+493",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Sevrey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), au PR 335+493, à Sevrey, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "135efc659968",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2026-12-31T03:35:00",
+    "date_maj": "2026-12-31T03:45:38",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.83164,
+     46.73669
+    ]
+   }
+  }
+ ]
 }
