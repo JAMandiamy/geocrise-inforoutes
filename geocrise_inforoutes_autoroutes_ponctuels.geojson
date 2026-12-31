@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T08:50:00",
- "date_maj": "2026-12-31T09:00:47",
+ "date_publication": "2026-12-31T09:05:00",
+ "date_maj": "2026-12-31T09:15:25",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "114",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Dommartin-lès-Cuiseaux",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, toutes les voies, au PR 114, à Dommartin-lès-Cuiseaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8cb493236f14",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2026-12-31T08:50:00",
-    "date_maj": "2026-12-31T09:00:47",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.28795,
-     46.50146
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "2ed8cfdfc714",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2026-12-31T08:50:00",
-    "date_maj": "2026-12-31T09:00:47",
+    "date_publication": "2026-12-31T09:05:00",
+    "date_maj": "2026-12-31T09:15:25",
     "precision": "commune"
    },
    "geometry": {
