@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T23:35:00",
- "date_maj": "2026-12-31T23:45:38",
+ "date_publication": "2026-12-31T23:50:00",
+ "date_maj": "2027-01-01T00:00:42",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "225+700",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Forléans",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 225+700, à Forléans ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "bd64016febdc",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2026-12-31T23:50:00",
+    "date_maj": "2027-01-01T00:00:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.20558,
+     47.4697
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "b0f17813dbea",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2026-12-31T23:35:00",
-    "date_maj": "2026-12-31T23:45:38",
+    "date_publication": "2026-12-31T23:50:00",
+    "date_maj": "2027-01-01T00:00:42",
     "precision": "commune"
    },
    "geometry": {
