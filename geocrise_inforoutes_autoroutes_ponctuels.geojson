@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2026-12-31T06:05:00",
- "date_maj": "2026-12-31T06:15:30",
- "features": []
+ "date_publication": "2026-12-31T06:20:00",
+ "date_maj": "2026-12-31T06:30:42",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Accident",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "210",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Magny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Accident, 1 VL - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 210, à Magny ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "cc23d76d8796",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2026-12-31T06:20:00",
+    "date_maj": "2026-12-31T06:30:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.96625,
+     47.46815
+    ]
+   }
+  }
+ ]
 }
