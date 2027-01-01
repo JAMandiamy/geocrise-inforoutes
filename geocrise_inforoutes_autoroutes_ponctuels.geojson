@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T15:20:00",
- "date_maj": "2027-01-01T15:30:38",
+ "date_publication": "2027-01-01T15:35:00",
+ "date_maj": "2027-01-01T15:45:38",
  "features": [
   {
    "type": "Feature",
@@ -12,22 +12,22 @@
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A31",
-    "sens": "deux sens",
-    "direction": "",
-    "pr_debut": "41+2",
-    "pr_fin": "",
-    "longueur_km": "",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "40+800",
+    "pr_fin": "41",
+    "longueur_km": 0.2,
     "commune": "Magny-sur-Tille",
     "commune_fin": "",
-    "heure_evt": "2027-01-01T14:58:00",
+    "heure_evt": "2027-01-01T15:28:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h58, Obstacle, A31 (deux sens), au PR 41+2, à Magny-sur-Tille ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ae7040ee6c0a",
+    "texte": "À 15h28, Obstacle, A31 (deux sens), Impact : voies neutralisées, 2 voies concernées, au PR 41+2, à Magny-sur-Tille ; À 15h27, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), entre les PR 40+800 et 41 (sur 0,2 km), Sur la voie du milieu, sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "ad6f262dd112",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T15:20:00",
-    "date_maj": "2027-01-01T15:30:38",
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -42,33 +42,33 @@
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A36",
-    "sens": "est-ouest",
-    "direction": "Mulhouse → Beaune",
-    "pr_debut": "195+160",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Chamblanc",
-    "commune_fin": "",
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "306+410",
+    "pr_fin": "267+350",
+    "longueur_km": 39.1,
+    "commune": "Levernois",
+    "commune_fin": "Créancey",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 195+160, à Chamblanc, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "05f46586f810",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9f0646c0b4ac",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T15:20:00",
-    "date_maj": "2027-01-01T15:30:38",
-    "precision": "commune"
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.16414,
-     47.0223
+     4.73432,
+     47.12402
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "79fefbf6058f",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T15:20:00",
-    "date_maj": "2027-01-01T15:30:38",
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "b845d850e798",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:20:00",
-    "date_maj": "2027-01-01T15:30:38",
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
     "precision": "commune"
    },
    "geometry": {
@@ -150,27 +150,27 @@
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "114",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Piffonds",
-    "commune_fin": "",
-    "heure_evt": "",
+    "pr_debut": "116",
+    "pr_fin": "114",
+    "longueur_km": 2.0,
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "Piffonds",
+    "heure_evt": "2027-01-01T15:16:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ed876b0e4d06",
+    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 114, à Piffonds ; À 15h31, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 116 et 114 (sur 2,0 km), de Saint-Loup-d'Ordon à Piffonds, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8f44424fa1f3",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:20:00",
-    "date_maj": "2027-01-01T15:30:38",
-    "precision": "commune"
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.14669,
-     48.05714
+     3.14812,
+     48.033545000000004
     ]
    }
   }

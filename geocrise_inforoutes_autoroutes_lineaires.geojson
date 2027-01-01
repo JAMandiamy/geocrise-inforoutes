@@ -1,7 +1,88 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2027-01-01T15:20:00",
- "date_maj": "2027-01-01T15:30:38",
- "features": []
+ "date_publication": "2027-01-01T15:35:00",
+ "date_maj": "2027-01-01T15:45:38",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "306+410",
+    "pr_fin": "267+350",
+    "longueur_km": 39.1,
+    "commune": "Levernois",
+    "commune_fin": "Créancey",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "9f0646c0b4ac",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      4.87445,
+      46.99246
+     ],
+     [
+      4.59419,
+      47.25558
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "116",
+    "pr_fin": "114",
+    "longueur_km": 2.0,
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "Piffonds",
+    "heure_evt": "2027-01-01T15:16:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 114, à Piffonds ; À 15h31, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 116 et 114 (sur 2,0 km), de Saint-Loup-d'Ordon à Piffonds, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8f44424fa1f3",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T15:35:00",
+    "date_maj": "2027-01-01T15:45:38",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      3.14955,
+      48.00995
+     ],
+     [
+      3.14669,
+      48.05714
+     ]
+    ]
+   }
+  }
+ ]
 }
