@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T20:35:00",
- "date_maj": "2027-01-01T20:45:41",
+ "date_publication": "2027-01-01T20:50:00",
+ "date_maj": "2027-01-01T21:01:03",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "e83f4c1c5de4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:35:00",
-    "date_maj": "2027-01-01T20:45:41",
+    "date_publication": "2027-01-01T20:50:00",
+    "date_maj": "2027-01-01T21:01:03",
     "precision": "commune"
    },
    "geometry": {
@@ -41,102 +41,68 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "30+800",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Flagey-lès-Auxonne",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 30+800, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0a64a63bb3d2",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:35:00",
-    "date_maj": "2027-01-01T20:45:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.39919,
-     47.12978
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "326",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "La Loyère",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 326, à La Loyère, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2f4c4e675bfe",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T20:35:00",
-    "date_maj": "2027-01-01T20:45:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.8374,
-     46.8404
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
+    "importance": 3,
+    "type_evt": "Route fermée",
+    "groupe": "3 - Fermetures et déviations",
     "signale": "non",
     "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "117",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "132+200",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Loup-d'Ordon",
+    "commune": "Béon",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f910ecc9c1ed",
+    "texte": "Route fermée, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), Impact : route coupée, toutes les voiesImpact : route coupée, toutes les voies, au PR 132+200, à Béon, situé sur une Aire de service, Sur toutes les voies, hors voie de circulation, La mesure est obligatoire ; Route fermée, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), au PR 133+200, à Volgré, situé sur une Aire de service, Sur toutes les voies, hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T20:35:00",
-    "date_maj": "2027-01-01T20:45:41",
+    "date_publication": "2027-01-01T20:50:00",
+    "date_maj": "2027-01-01T21:01:03",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.14955,
-     48.00995
+     3.30575,
+     47.94638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "138",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Senan",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 138, à Senan ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "514297c10240",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T20:50:00",
+    "date_maj": "2027-01-01T21:01:03",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.36699,
+     47.91877
     ]
    }
   },
@@ -162,8 +128,8 @@
     "evt_id": "f3027a588836",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T20:35:00",
-    "date_maj": "2027-01-01T20:45:41",
+    "date_publication": "2027-01-01T20:50:00",
+    "date_maj": "2027-01-01T21:01:03",
     "precision": "commune"
    },
    "geometry": {
