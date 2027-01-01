@@ -1,48 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2027-01-01T04:50:00",
- "date_maj": "2027-01-01T05:00:42",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Réduction du nombre de voies",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "4+50",
-    "pr_fin": "4+250",
-    "longueur_km": 0.2,
-    "commune": "Neuilly-lès-Dijon",
-    "commune_fin": "Chevigny-Saint-Sauveur",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Réduction du nombre de voies, applicable à tous les véhicules, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, toutes les voies, entre les PR 4+50 et 4+250 (sur 0,2 km), de Neuilly-lès-Dijon à Chevigny-Saint-Sauveur, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b8b1a985bbe0",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T04:50:00",
-    "date_maj": "2027-01-01T05:00:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      5.10186,
-      47.27554
-     ],
-     [
-      5.13806,
-      47.2985
-     ]
-    ]
-   }
-  }
- ]
+ "date_publication": "2027-01-01T05:05:00",
+ "date_maj": "2027-01-01T05:15:26",
+ "features": []
 }
