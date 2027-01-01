@@ -1,76 +1,7 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T12:50:00",
- "date_maj": "2027-01-01T13:00:53",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "245",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Clamerey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 245, à Clamerey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "483100da1594",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T12:50:00",
-    "date_maj": "2027-01-01T13:00:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.43908,
-     47.39316
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "117+900",
-    "pr_fin": "118+100",
-    "longueur_km": 0.2,
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "",
-    "heure_evt": "2027-01-01T12:18:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 12h18, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 118+100, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; À 12h20, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 117+900 et 118+100 (sur 0,2 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "71ff117caf10",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:50:00",
-    "date_maj": "2027-01-01T13:00:53",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14955,
-     48.00995
-    ]
-   }
-  }
- ]
+ "date_publication": "2027-01-01T13:05:00",
+ "date_maj": "2027-01-01T13:15:35",
+ "features": []
 }
