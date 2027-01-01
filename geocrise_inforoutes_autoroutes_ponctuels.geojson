@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
  "date_publication": "2027-01-01T14:35:00",
- "date_maj": "2027-01-01T14:45:51",
+ "date_maj": "2027-01-01T15:00:44",
  "features": [
   {
    "type": "Feature",
@@ -27,7 +27,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T14:45:51",
+    "date_maj": "2027-01-01T15:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -61,7 +61,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T14:45:51",
+    "date_maj": "2027-01-01T15:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -95,7 +95,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T14:45:51",
+    "date_maj": "2027-01-01T15:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -129,7 +129,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T14:45:51",
+    "date_maj": "2027-01-01T15:00:44",
     "precision": "commune"
    },
    "geometry": {
@@ -163,7 +163,7 @@
     "dep": "89",
     "nom_dep": "Yonne",
     "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T14:45:51",
+    "date_maj": "2027-01-01T15:00:44",
     "precision": "commune"
    },
    "geometry": {
