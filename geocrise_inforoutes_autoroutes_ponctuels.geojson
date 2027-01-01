@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T11:50:00",
- "date_maj": "2027-01-01T12:00:46",
+ "date_publication": "2027-01-01T12:05:00",
+ "date_maj": "2027-01-01T12:15:41",
  "features": [
   {
    "type": "Feature",
@@ -10,7 +10,41 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "156",
+    "pr_fin": "156+350",
+    "longueur_km": 0.4,
+    "commune": "Monéteau",
+    "commune_fin": "",
+    "heure_evt": "2027-01-01T12:03:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 12h03, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 156+350, à Monéteau, Sur bande d'arrêt d'urgence ; À 12h05, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 156 et 156+350 (sur 0,4 km), Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "aad90e272577",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T12:05:00",
+    "date_maj": "2027-01-01T12:15:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.58269,
+     47.84759
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
     "route": "A6",
     "sens": "est-ouest",
     "direction": "Lyon → Paris",
@@ -22,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), entre les PR 196 et 195 (sur 1,0 km), à Joux-la-Ville ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "a812f305f2a6",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens est-ouest), entre les PR 196 et 195 (sur 1,0 km), à Joux-la-Ville ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "1342792f89c1",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T11:50:00",
-    "date_maj": "2027-01-01T12:00:46",
+    "date_publication": "2027-01-01T12:05:00",
+    "date_maj": "2027-01-01T12:15:41",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      3.86054,
      47.61768
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "156+350",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Monéteau",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 156+350, à Monéteau, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "47ac6aa2da4a",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T11:50:00",
-    "date_maj": "2027-01-01T12:00:46",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.58269,
-     47.84759
     ]
    }
   }
