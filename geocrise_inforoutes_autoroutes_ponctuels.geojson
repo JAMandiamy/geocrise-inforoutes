@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T16:20:00",
- "date_maj": "2027-01-01T16:30:40",
+ "date_publication": "2027-01-01T16:35:00",
+ "date_maj": "2027-01-01T16:45:26",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "dfac04603d06",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T16:20:00",
-    "date_maj": "2027-01-01T16:30:40",
+    "date_publication": "2027-01-01T16:35:00",
+    "date_maj": "2027-01-01T16:45:26",
     "precision": "commune"
    },
    "geometry": {
@@ -53,15 +53,15 @@
     "longueur_km": 39.1,
     "commune": "Levernois",
     "commune_fin": "Créancey",
-    "heure_evt": "",
+    "heure_evt": "2027-01-01T15:34:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "9f0646c0b4ac",
+    "texte": "À 15h34, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; À 15h35, Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux ; À 16h33, Régulation dynamique de vitesse, applicable à tous les véhicules, entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "619050efd29b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T16:20:00",
-    "date_maj": "2027-01-01T16:30:40",
+    "date_publication": "2027-01-01T16:35:00",
+    "date_maj": "2027-01-01T16:45:26",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "b552f1ae7a4e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:20:00",
-    "date_maj": "2027-01-01T16:30:40",
+    "date_publication": "2027-01-01T16:35:00",
+    "date_maj": "2027-01-01T16:45:26",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "d0a0bfaf4abf",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:20:00",
-    "date_maj": "2027-01-01T16:30:40",
+    "date_publication": "2027-01-01T16:35:00",
+    "date_maj": "2027-01-01T16:45:26",
     "precision": "commune"
    },
    "geometry": {
