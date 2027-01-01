@@ -1,40 +1,108 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T14:35:00",
- "date_maj": "2027-01-01T15:00:44",
+ "date_publication": "2027-01-01T15:05:00",
+ "date_maj": "2027-01-01T15:15:28",
  "features": [
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
-    "type_evt": "Inondation",
-    "groupe": "2 - Météo et environnement",
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
     "signale": "non",
-    "route": "A5",
-    "sens": "est-ouest",
-    "direction": "Dijon → Paris",
-    "pr_debut": "83",
+    "route": "A31",
+    "sens": "deux sens",
+    "direction": "",
+    "pr_debut": "41+2",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Lailly",
+    "commune": "Magny-sur-Tille",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Inondation, A5, de Dijon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 83, à Lailly ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "0aa8d67fb3e6",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T15:00:44",
+    "texte": "Obstacle, A31 (deux sens), au PR 41+2, à Magny-sur-Tille ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "77080b3796ef",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T15:05:00",
+    "date_maj": "2027-01-01T15:15:28",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.50245,
-     48.26386
+     5.17198,
+     47.27442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A36",
+    "sens": "est-ouest",
+    "direction": "Mulhouse → Beaune",
+    "pr_debut": "195+160",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Chamblanc",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A36, de Mulhouse vers Beaune (sens est-ouest), Impact : voies rétrécies, toutes les voies, au PR 195+160, à Chamblanc, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "05f46586f810",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T15:05:00",
+    "date_maj": "2027-01-01T15:15:28",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.16414,
+     47.0223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "114",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b845d850e798",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T15:05:00",
+    "date_maj": "2027-01-01T15:15:28",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14669,
+     48.05714
     ]
    }
   },
@@ -60,8 +128,8 @@
     "evt_id": "f14f9e99677c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T15:00:44",
+    "date_publication": "2027-01-01T15:05:00",
+    "date_maj": "2027-01-01T15:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -78,11 +146,11 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "118",
+    "pr_debut": "118+300",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Saint-Loup-d'Ordon",
@@ -90,12 +158,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 118, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e806ca5b6765",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 2 voies concernées, au PR 118+300, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "98bf9aedafd6",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T15:00:44",
+    "date_publication": "2027-01-01T15:05:00",
+    "date_maj": "2027-01-01T15:15:28",
     "precision": "commune"
    },
    "geometry": {
@@ -103,74 +171,6 @@
     "coordinates": [
      3.14955,
      48.00995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "162",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Venoy",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 162, à Venoy ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7d5c23741a3f",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T15:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.64874,
-     47.80811
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "199",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Thory",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 199, à Thory ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "32a1e862d5a3",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:35:00",
-    "date_maj": "2027-01-01T15:00:44",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.91987,
-     47.57014
     ]
    }
   }
