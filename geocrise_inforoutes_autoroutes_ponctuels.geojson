@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T16:05:00",
- "date_maj": "2027-01-01T16:15:33",
+ "date_publication": "2027-01-01T16:20:00",
+ "date_maj": "2027-01-01T16:30:40",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Réduction du nombre de voies",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A31",
+    "sens": "sud-nord",
+    "direction": "Lyon → Luxembourg",
+    "pr_debut": "40+800",
+    "pr_fin": "41",
+    "longueur_km": 0.2,
+    "commune": "Magny-sur-Tille",
+    "commune_fin": "",
+    "heure_evt": "2027-01-01T15:59:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 15h59, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), Impact : voies neutralisées, 2 voies concernéesImpact : voies neutralisées, 1 voie concernée, entre les PR 40+800 et 41 (sur 0,2 km), à Magny-sur-Tille, Sur voie de droite, La mesure est obligatoire ; À 16h13, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Luxembourg vers Lyon (sens nord-sud), entre les PR 41+600 et 40+600 (sur 1,0 km) ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "dfac04603d06",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T16:20:00",
+    "date_maj": "2027-01-01T16:30:40",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.17198,
+     47.27442
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "9f0646c0b4ac",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T16:05:00",
-    "date_maj": "2027-01-01T16:15:33",
+    "date_publication": "2027-01-01T16:20:00",
+    "date_maj": "2027-01-01T16:30:40",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 3,
-    "type_evt": "Accident de transports publics",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "149+600",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Appoigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident de transports publics, 1 bus, A6, de Paris vers Lyon (sens ouest-est), au PR 149+600, à Appoigny, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "270c9f3dad9a",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:05:00",
-    "date_maj": "2027-01-01T16:15:33",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.52221,
-     47.86718
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "b552f1ae7a4e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:05:00",
-    "date_maj": "2027-01-01T16:15:33",
+    "date_publication": "2027-01-01T16:20:00",
+    "date_maj": "2027-01-01T16:30:40",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "d0a0bfaf4abf",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:05:00",
-    "date_maj": "2027-01-01T16:15:33",
+    "date_publication": "2027-01-01T16:20:00",
+    "date_maj": "2027-01-01T16:30:40",
     "precision": "commune"
    },
    "geometry": {
