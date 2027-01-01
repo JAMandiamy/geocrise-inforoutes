@@ -1,40 +1,176 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T14:20:00",
- "date_maj": "2027-01-01T14:30:45",
+ "date_publication": "2027-01-01T14:35:00",
+ "date_maj": "2027-01-01T14:45:51",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Inondation",
+    "groupe": "2 - Météo et environnement",
+    "signale": "non",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "83",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Lailly",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Inondation, A5, de Dijon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 83, à Lailly ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0aa8d67fb3e6",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T14:35:00",
+    "date_maj": "2027-01-01T14:45:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.50245,
+     48.26386
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "155+900",
-    "pr_fin": "156+400",
-    "longueur_km": 0.5,
-    "commune": "Gurgy",
-    "commune_fin": "Monéteau",
-    "heure_evt": "2027-01-01T14:04:00",
+    "pr_debut": "114",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Piffonds",
+    "commune_fin": "",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 14h04, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 156+400, à Monéteau ; À 14h05, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 155+900 et 156+400 (sur 0,5 km), de Gurgy à Monéteau, Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "65a4b380b175",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f14f9e99677c",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T14:20:00",
-    "date_maj": "2027-01-01T14:30:45",
-    "precision": "communes (début → fin)"
+    "date_publication": "2027-01-01T14:35:00",
+    "date_maj": "2027-01-01T14:45:51",
+    "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.566745,
-     47.864085
+     3.14669,
+     48.05714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "118",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 118, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e806ca5b6765",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T14:35:00",
+    "date_maj": "2027-01-01T14:45:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14955,
+     48.00995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "162",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Venoy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 162, à Venoy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7d5c23741a3f",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T14:35:00",
+    "date_maj": "2027-01-01T14:45:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.64874,
+     47.80811
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "199",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Thory",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 199, à Thory ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "32a1e862d5a3",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T14:35:00",
+    "date_maj": "2027-01-01T14:45:51",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.91987,
+     47.57014
     ]
    }
   }
