@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T15:50:00",
- "date_maj": "2027-01-01T16:00:42",
+ "date_publication": "2027-01-01T16:05:00",
+ "date_maj": "2027-01-01T16:15:33",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A31",
-    "sens": "sud-nord",
-    "direction": "Lyon → Luxembourg",
-    "pr_debut": "40+800",
-    "pr_fin": "41",
-    "longueur_km": 0.2,
-    "commune": "Magny-sur-Tille",
-    "commune_fin": "",
-    "heure_evt": "2027-01-01T15:36:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h36, Obstacle, A31 (deux sens), Impact : voies neutralisées, 2 voies concernées, au PR 41+2, à Magny-sur-Tille ; À 15h27, Réduction du nombre de voies, applicable à tous les véhicules, A31, de Lyon vers Luxembourg (sens sud-nord), entre les PR 40+800 et 41 (sur 0,2 km), Sur la voie du milieu, sur voie de droite, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "38bcc5a6189f",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.17198,
-     47.27442
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "9f0646c0b4ac",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
+    "date_publication": "2027-01-01T16:05:00",
+    "date_maj": "2027-01-01T16:15:33",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -69,74 +35,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A39",
-    "sens": "nord-sud",
-    "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "114",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Dommartin-lès-Cuiseaux",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies neutralisées, 1 voie concernée, au PR 114, à Dommartin-lès-Cuiseaux ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b7e4a9a99003",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     5.28795,
-     46.50146
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "331",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Châtenoy-le-Royal",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 331, à Châtenoy-le-Royal ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7864df205715",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.81066,
-     46.78994
     ]
    }
   },
@@ -162,8 +60,8 @@
     "evt_id": "270c9f3dad9a",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
+    "date_publication": "2027-01-01T16:05:00",
+    "date_maj": "2027-01-01T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -180,24 +78,24 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
     "pr_debut": "114",
     "pr_fin": "",
     "longueur_km": "",
     "commune": "Piffonds",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2027-01-01T15:16:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b845d850e798",
+    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "b552f1ae7a4e",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
+    "date_publication": "2027-01-01T16:05:00",
+    "date_maj": "2027-01-01T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -205,40 +103,6 @@
     "coordinates": [
      3.14669,
      48.05714
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "116",
-    "pr_fin": "114",
-    "longueur_km": 2.0,
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "Piffonds",
-    "heure_evt": "2027-01-01T15:16:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 114, à Piffonds ; À 15h31, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 116 et 114 (sur 2,0 km), de Saint-Loup-d'Ordon à Piffonds, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8f44424fa1f3",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14812,
-     48.033545000000004
     ]
    }
   },
@@ -264,8 +128,8 @@
     "evt_id": "d0a0bfaf4abf",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
+    "date_publication": "2027-01-01T16:05:00",
+    "date_maj": "2027-01-01T16:15:33",
     "precision": "commune"
    },
    "geometry": {

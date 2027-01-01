@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2027-01-01T15:50:00",
- "date_maj": "2027-01-01T16:00:42",
+ "date_publication": "2027-01-01T16:05:00",
+ "date_maj": "2027-01-01T16:15:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "9f0646c0b4ac",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
+    "date_publication": "2027-01-01T16:05:00",
+    "date_maj": "2027-01-01T16:15:33",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -40,46 +40,6 @@
      [
       4.59419,
       47.25558
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "116",
-    "pr_fin": "114",
-    "longueur_km": 2.0,
-    "commune": "Saint-Loup-d'Ordon",
-    "commune_fin": "Piffonds",
-    "heure_evt": "2027-01-01T15:16:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 114, à Piffonds ; À 15h31, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 116 et 114 (sur 2,0 km), de Saint-Loup-d'Ordon à Piffonds, Sur voie de gauche, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8f44424fa1f3",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T15:50:00",
-    "date_maj": "2027-01-01T16:00:42",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      3.14955,
-      48.00995
-     ],
-     [
-      3.14669,
-      48.05714
      ]
     ]
    }
