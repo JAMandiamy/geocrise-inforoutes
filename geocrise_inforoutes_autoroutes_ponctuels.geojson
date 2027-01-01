@@ -1,7 +1,42 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T01:20:00",
- "date_maj": "2027-01-01T01:45:27",
- "features": []
+ "date_publication": "2027-01-01T01:50:00",
+ "date_maj": "2027-01-01T02:00:42",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A5",
+    "sens": "est-ouest",
+    "direction": "Dijon → Paris",
+    "pr_debut": "66+750",
+    "pr_fin": "66+500",
+    "longueur_km": 0.3,
+    "commune": "Soucy",
+    "commune_fin": "",
+    "heure_evt": "2027-01-01T01:40:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 1h40, Véhicule arrêté, A5, de Dijon vers Paris (sens est-ouest), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 66+500, à Soucy, Sur bande d'arrêt d'urgence ; À 1h46, Réduction du nombre de voies, applicable à tous les véhicules, A5, de Dijon vers Paris (sens est-ouest), entre les PR 66+750 et 66+500 (sur 0,3 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "7152254f8c0e",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T01:50:00",
+    "date_maj": "2027-01-01T02:00:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.32735,
+     48.25398
+    ]
+   }
+  }
+ ]
 }
