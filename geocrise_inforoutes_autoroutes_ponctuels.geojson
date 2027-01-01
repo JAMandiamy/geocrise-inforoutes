@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T16:35:00",
- "date_maj": "2027-01-01T16:45:26",
+ "date_publication": "2027-01-01T16:50:00",
+ "date_maj": "2027-01-01T17:00:42",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "dfac04603d06",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T16:35:00",
-    "date_maj": "2027-01-01T16:45:26",
+    "date_publication": "2027-01-01T16:50:00",
+    "date_maj": "2027-01-01T17:00:42",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      5.17198,
      47.27442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "232",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Vic-de-Chassenay",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 232, à Vic-de-Chassenay ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "d8fa426cdb44",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T16:50:00",
+    "date_maj": "2027-01-01T17:00:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2663,
+     47.47243
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "619050efd29b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T16:35:00",
-    "date_maj": "2027-01-01T16:45:26",
+    "date_publication": "2027-01-01T16:50:00",
+    "date_maj": "2027-01-01T17:00:42",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -69,40 +103,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "114",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Piffonds",
-    "commune_fin": "",
-    "heure_evt": "2027-01-01T15:16:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 15h16, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 114, à Piffonds ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "b552f1ae7a4e",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:35:00",
-    "date_maj": "2027-01-01T16:45:26",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.14669,
-     48.05714
     ]
    }
   },
@@ -128,8 +128,8 @@
     "evt_id": "d0a0bfaf4abf",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T16:35:00",
-    "date_maj": "2027-01-01T16:45:26",
+    "date_publication": "2027-01-01T16:50:00",
+    "date_maj": "2027-01-01T17:00:42",
     "precision": "commune"
    },
    "geometry": {
@@ -137,6 +137,40 @@
     "coordinates": [
      3.2402,
      47.9346
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "167",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Venoy",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A6, de Lyon vers Paris (sens est-ouest), au PR 167, à Venoy ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "294822c72b99",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T16:50:00",
+    "date_maj": "2027-01-01T17:00:42",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.64874,
+     47.80811
     ]
    }
   }
