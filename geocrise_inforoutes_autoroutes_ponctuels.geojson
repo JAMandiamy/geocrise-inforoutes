@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T12:20:00",
- "date_maj": "2027-01-01T12:30:32",
+ "date_publication": "2027-01-01T12:35:00",
+ "date_maj": "2027-01-01T12:45:30",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "71ff117caf10",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:20:00",
-    "date_maj": "2027-01-01T12:30:32",
+    "date_publication": "2027-01-01T12:35:00",
+    "date_maj": "2027-01-01T12:45:30",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      3.14955,
      48.00995
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "156",
-    "pr_fin": "156+350",
-    "longueur_km": 0.4,
-    "commune": "Monéteau",
-    "commune_fin": "",
-    "heure_evt": "2027-01-01T12:03:00",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "À 12h03, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 156+350, à Monéteau, Sur bande d'arrêt d'urgence ; À 12h05, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 156 et 156+350 (sur 0,4 km), Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "aad90e272577",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:20:00",
-    "date_maj": "2027-01-01T12:30:32",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.58269,
-     47.84759
     ]
    }
   }
