@@ -1,49 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_lineaires",
- "date_publication": "2027-01-01T18:35:00",
- "date_maj": "2027-01-01T19:00:58",
+ "date_publication": "2027-01-01T19:05:00",
+ "date_maj": "2027-01-01T19:15:26",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "225",
-    "pr_fin": "224",
-    "longueur_km": 1.0,
-    "commune": "Forléans",
-    "commune_fin": "Époisses",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 225 et 224 (sur 1,0 km), de Forléans à Époisses, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "43282bacfc58",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      4.20558,
-      47.4697
-     ],
-     [
-      4.1703,
-      47.50621
-     ]
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -66,8 +26,8 @@
     "evt_id": "619050efd29b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "communes (début → fin)"
    },
    "geometry": {

@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T18:35:00",
- "date_maj": "2027-01-01T19:00:58",
+ "date_publication": "2027-01-01T19:05:00",
+ "date_maj": "2027-01-01T19:15:26",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "dfac04603d06",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      5.17198,
      47.27442
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "225",
-    "pr_fin": "224",
-    "longueur_km": 1.0,
-    "commune": "Forléans",
-    "commune_fin": "Époisses",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, entre les PR 225 et 224 (sur 1,0 km), de Forléans à Époisses, Sur voie de gauche ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "43282bacfc58",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.18794,
-     47.487955
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "619050efd29b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -109,8 +75,8 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
+    "importance": 2,
+    "type_evt": "Véhicule arrêté - VL",
     "groupe": "1 - Accidents et obstacles",
     "signale": "non",
     "route": "A6",
@@ -121,15 +87,15 @@
     "longueur_km": "",
     "commune": "Lux",
     "commune_fin": "",
-    "heure_evt": "",
+    "heure_evt": "2027-01-01T18:49:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 335, à Lux, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f3c22d15838d",
+    "texte": "À 18h49, Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, toutes les voiesImpact : voies rétrécies, toutes les voies, au PR 335, à Lux, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation, Sur 0 m ; À 18h50, Accident, au PR 335, situé sur la bretelle d'entrée de l'échangeur, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0369d479457c",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "commune"
    },
    "geometry": {
@@ -143,34 +109,34 @@
   {
    "type": "Feature",
    "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté - VL",
+    "importance": 2,
+    "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A6",
-    "sens": "nord-sud",
+    "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "391+200",
+    "pr_debut": "207+400",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Mâcon",
+    "commune": "Athie",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - VL, A6, de Paris vers Lyon (sens nord-sud), au PR 391+200, à Mâcon, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "79d622c8bc10",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), au PR 207+400, à Athie ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e53394743c53",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.83514,
-     46.36224
+     3.99397,
+     47.53963
     ]
    }
   },
@@ -196,8 +162,8 @@
     "evt_id": "6e3ce0fbebb1",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T18:35:00",
-    "date_maj": "2027-01-01T19:00:58",
+    "date_publication": "2027-01-01T19:05:00",
+    "date_maj": "2027-01-01T19:15:26",
     "precision": "commune"
    },
    "geometry": {
