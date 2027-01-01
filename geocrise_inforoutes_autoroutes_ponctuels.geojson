@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T06:35:00",
- "date_maj": "2027-01-01T06:45:27",
+ "date_publication": "2027-01-01T06:50:00",
+ "date_maj": "2027-01-01T07:00:45",
  "features": [
   {
    "type": "Feature",
@@ -19,15 +19,15 @@
     "longueur_km": "",
     "commune": "Merceuil",
     "commune_fin": "",
-    "heure_evt": "2027-01-01T06:32:00",
+    "heure_evt": "2027-01-01T06:36:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 6h32, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; À 6h33, Obstacle - Événement signalé, au PR 312 ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d9e4399a4367",
+    "texte": "À 6h36, Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2b559e7b9854",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T06:35:00",
-    "date_maj": "2027-01-01T06:45:27",
+    "date_publication": "2027-01-01T06:50:00",
+    "date_maj": "2027-01-01T07:00:45",
     "precision": "commune"
    },
    "geometry": {
