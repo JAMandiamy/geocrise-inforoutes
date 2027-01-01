@@ -1,50 +1,16 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T20:20:00",
- "date_maj": "2027-01-01T20:30:38",
+ "date_publication": "2027-01-01T20:35:00",
+ "date_maj": "2027-01-01T20:45:41",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "nord-sud",
-    "direction": "Paris → Lyon",
-    "pr_debut": "235+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bierre-lès-Semur",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, toutes les voies, au PR 235+500, à Bierre-lès-Semur, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "114932b86c4d",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:20:00",
-    "date_maj": "2027-01-01T20:30:38",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.29874,
-     47.42326
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
     "importance": 1,
     "type_evt": "Véhicule arrêté",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
@@ -56,12 +22,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 7+500, à Fauverney, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "976c41a06375",
+    "texte": "Véhicule arrêté, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 7+500, à Fauverney, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "e83f4c1c5de4",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:20:00",
-    "date_maj": "2027-01-01T20:30:38",
+    "date_publication": "2027-01-01T20:35:00",
+    "date_maj": "2027-01-01T20:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -78,31 +44,31 @@
     "importance": 1,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
+    "signale": "oui",
     "route": "A39",
     "sens": "nord-sud",
     "direction": "Dijon → Bourg-en-Bresse",
-    "pr_debut": "24+930",
+    "pr_debut": "30+800",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Pont",
+    "commune": "Flagey-lès-Auxonne",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 24+930, à Pont, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "16878e5cce9b",
+    "texte": "Obstacle - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 30+800, à Flagey-lès-Auxonne, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0a64a63bb3d2",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:20:00",
-    "date_maj": "2027-01-01T20:30:38",
+    "date_publication": "2027-01-01T20:35:00",
+    "date_maj": "2027-01-01T20:45:41",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     5.32499,
-     47.18145
+     5.39919,
+     47.12978
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "2f4c4e675bfe",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-01T20:20:00",
-    "date_maj": "2027-01-01T20:30:38",
+    "date_publication": "2027-01-01T20:35:00",
+    "date_maj": "2027-01-01T20:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -146,7 +112,7 @@
     "importance": 2,
     "type_evt": "Obstacle",
     "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
+    "signale": "non",
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
@@ -155,15 +121,15 @@
     "longueur_km": "",
     "commune": "Saint-Loup-d'Ordon",
     "commune_fin": "",
-    "heure_evt": "2027-01-01T20:17:00",
+    "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "À 20h17, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8dee39da942f",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f910ecc9c1ed",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T20:20:00",
-    "date_maj": "2027-01-01T20:30:38",
+    "date_publication": "2027-01-01T20:35:00",
+    "date_maj": "2027-01-01T20:45:41",
     "precision": "commune"
    },
    "geometry": {
@@ -171,6 +137,40 @@
     "coordinates": [
      3.14955,
      48.00995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "151",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Appoigny",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 151, à Appoigny ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "f3027a588836",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T20:35:00",
+    "date_maj": "2027-01-01T20:45:41",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.52221,
+     47.86718
     ]
    }
   }
