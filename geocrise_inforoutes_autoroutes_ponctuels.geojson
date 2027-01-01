@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T20:05:00",
- "date_maj": "2027-01-01T20:15:32",
+ "date_publication": "2027-01-01T20:20:00",
+ "date_maj": "2027-01-01T20:30:38",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "114932b86c4d",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:05:00",
-    "date_maj": "2027-01-01T20:15:32",
+    "date_publication": "2027-01-01T20:20:00",
+    "date_maj": "2027-01-01T20:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -35,6 +35,40 @@
     "coordinates": [
      4.29874,
      47.42326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Véhicule arrêté",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A39",
+    "sens": "nord-sud",
+    "direction": "Dijon → Bourg-en-Bresse",
+    "pr_debut": "7+500",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Fauverney",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Véhicule arrêté - Événement signalé, A39, de Dijon vers Bourg-en-Bresse (sens nord-sud), au PR 7+500, à Fauverney, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "976c41a06375",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T20:20:00",
+    "date_maj": "2027-01-01T20:30:38",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.14636,
+     47.26316
     ]
    }
   },
@@ -60,8 +94,8 @@
     "evt_id": "16878e5cce9b",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T20:05:00",
-    "date_maj": "2027-01-01T20:15:32",
+    "date_publication": "2027-01-01T20:20:00",
+    "date_maj": "2027-01-01T20:30:38",
     "precision": "commune"
    },
    "geometry": {
@@ -80,22 +114,56 @@
     "groupe": "1 - Accidents et obstacles",
     "signale": "oui",
     "route": "A6",
-    "sens": "ouest-est",
+    "sens": "nord-sud",
     "direction": "Paris → Lyon",
-    "pr_debut": "118",
+    "pr_debut": "326",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Saint-Loup-d'Ordon",
+    "commune": "La Loyère",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 118, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "e806ca5b6765",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 326, à La Loyère, situé sur la bretelle de sortie de l'échangeur, Sur 0 m ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2f4c4e675bfe",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2027-01-01T20:20:00",
+    "date_maj": "2027-01-01T20:30:38",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8374,
+     46.8404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "117",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "",
+    "heure_evt": "2027-01-01T20:17:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 20h17, Obstacle - Événement signalé, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 117, à Saint-Loup-d'Ordon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8dee39da942f",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T20:05:00",
-    "date_maj": "2027-01-01T20:15:32",
+    "date_publication": "2027-01-01T20:20:00",
+    "date_maj": "2027-01-01T20:30:38",
     "precision": "commune"
    },
    "geometry": {
