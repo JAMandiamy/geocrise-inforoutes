@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T12:35:00",
- "date_maj": "2027-01-01T12:45:30",
+ "date_publication": "2027-01-01T12:50:00",
+ "date_maj": "2027-01-01T13:00:53",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 1,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "245",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Clamerey",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 245, à Clamerey, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "483100da1594",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T12:50:00",
+    "date_maj": "2027-01-01T13:00:53",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.43908,
+     47.39316
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "71ff117caf10",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:35:00",
-    "date_maj": "2027-01-01T12:45:30",
+    "date_publication": "2027-01-01T12:50:00",
+    "date_maj": "2027-01-01T13:00:53",
     "precision": "commune"
    },
    "geometry": {
