@@ -1,7 +1,76 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T13:05:00",
- "date_maj": "2027-01-01T13:45:29",
- "features": []
+ "date_publication": "2027-01-01T13:50:00",
+ "date_maj": "2027-01-01T14:00:45",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A39",
+    "sens": "sud-nord",
+    "direction": "Bourg-en-Bresse → Dijon",
+    "pr_debut": "9",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Magny-sur-Tille",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A39, de Bourg-en-Bresse vers Dijon (sens sud-nord), Impact : voies rétrécies, 1 voie concernée, au PR 9, à Magny-sur-Tille ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "013f4e098f52",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-01T13:50:00",
+    "date_maj": "2027-01-01T14:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.17198,
+     47.27442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "156",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Monéteau",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 156, à Monéteau ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "6f09d8ae85d7",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T13:50:00",
+    "date_maj": "2027-01-01T14:00:45",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.58269,
+     47.84759
+    ]
+   }
+  }
+ ]
 }
