@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T12:05:00",
- "date_maj": "2027-01-01T12:15:41",
+ "date_publication": "2027-01-01T12:20:00",
+ "date_maj": "2027-01-01T12:30:32",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "non",
+    "route": "A6",
+    "sens": "ouest-est",
+    "direction": "Paris → Lyon",
+    "pr_debut": "117+900",
+    "pr_fin": "118+100",
+    "longueur_km": 0.2,
+    "commune": "Saint-Loup-d'Ordon",
+    "commune_fin": "",
+    "heure_evt": "2027-01-01T12:18:00",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "À 12h18, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 118+100, à Saint-Loup-d'Ordon, Sur bande d'arrêt d'urgence ; À 12h20, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 117+900 et 118+100 (sur 0,2 km), Sur voie de droite, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "71ff117caf10",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-01T12:20:00",
+    "date_maj": "2027-01-01T12:30:32",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.14955,
+     48.00995
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "aad90e272577",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:05:00",
-    "date_maj": "2027-01-01T12:15:41",
+    "date_publication": "2027-01-01T12:20:00",
+    "date_maj": "2027-01-01T12:30:32",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      3.58269,
      47.84759
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "196",
-    "pr_fin": "195",
-    "longueur_km": 1.0,
-    "commune": "Joux-la-Ville",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Lyon vers Paris (sens est-ouest), entre les PR 196 et 195 (sur 1,0 km), à Joux-la-Ville ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "1342792f89c1",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T12:05:00",
-    "date_maj": "2027-01-01T12:15:41",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.86054,
-     47.61768
     ]
    }
   }
