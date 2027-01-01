@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T13:50:00",
- "date_maj": "2027-01-01T14:00:45",
+ "date_publication": "2027-01-01T14:05:00",
+ "date_maj": "2027-01-01T14:15:37",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "013f4e098f52",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-01T13:50:00",
-    "date_maj": "2027-01-01T14:00:45",
+    "date_publication": "2027-01-01T14:05:00",
+    "date_maj": "2027-01-01T14:15:37",
     "precision": "commune"
    },
    "geometry": {
@@ -48,27 +48,27 @@
     "route": "A6",
     "sens": "ouest-est",
     "direction": "Paris → Lyon",
-    "pr_debut": "156",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Monéteau",
-    "commune_fin": "",
-    "heure_evt": "",
+    "pr_debut": "155+900",
+    "pr_fin": "156+400",
+    "longueur_km": 0.5,
+    "commune": "Gurgy",
+    "commune_fin": "Monéteau",
+    "heure_evt": "2027-01-01T14:04:00",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernée, au PR 156, à Monéteau ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "6f09d8ae85d7",
+    "texte": "À 14h04, Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies rétrécies, 1 voie concernéeImpact : voies neutralisées, 1 voie concernée, au PR 156+400, à Monéteau ; À 14h05, Réduction du nombre de voies, applicable à tous les véhicules, A6, de Paris vers Lyon (sens ouest-est), entre les PR 155+900 et 156+400 (sur 0,5 km), de Gurgy à Monéteau, Sur voie véhicules lents, sur bande d'arrêt d'urgence, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "65a4b380b175",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T13:50:00",
-    "date_maj": "2027-01-01T14:00:45",
-    "precision": "commune"
+    "date_publication": "2027-01-01T14:05:00",
+    "date_maj": "2027-01-01T14:15:37",
+    "precision": "communes (début → fin)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     3.58269,
-     47.84759
+     3.566745,
+     47.864085
     ]
    }
   }
