@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T18:16:00",
- "date_maj": "2027-01-02T18:30:32",
+ "date_publication": "2027-01-02T18:31:00",
+ "date_maj": "2027-01-02T18:45:27",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -56,12 +56,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "876a790c05f6",
+    "texte": "Accident, 2 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 311+300, à Merceuil, situé sur une Aire de service, Hors voie de circulation ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "a9cf156e3d3c",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
+    "date_publication": "2027-01-02T18:31:00",
+    "date_maj": "2027-01-02T18:45:27",
     "precision": "commune"
    },
    "geometry": {
@@ -205,40 +205,6 @@
     "coordinates": [
      4.02102,
      47.5148
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A19",
-    "sens": "nord-sud",
-    "direction": "Sens (A5) → Orléans (A10)",
-    "pr_debut": "4+400",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Saint-Denis",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A19, de Sens (A5) vers Orléans (A10) (sens nord-sud), au PR 4+400, à Saint-Denis, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c1a4d674aa03",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:16:00",
-    "date_maj": "2027-01-02T18:30:32",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.2643,
-     48.2321
     ]
    }
   }
