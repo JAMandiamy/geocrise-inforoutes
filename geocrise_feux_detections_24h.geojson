@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [2.28028, 51.02992]}, "properties": {"date_acquisition": "2027-01-01T02:51:00Z", "jour": "2027-01-01", "satellite": "NOAA-21", "frp_mw": 3.19, "confiance": "nominale", "brillance_k": 328.87, "jour_nuit": "nuit"}}]}
+{"type": "FeatureCollection", "features": []}
