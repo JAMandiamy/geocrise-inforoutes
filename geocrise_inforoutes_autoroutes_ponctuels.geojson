@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T11:31:00",
- "date_maj": "2027-01-02T11:45:50",
+ "date_publication": "2027-01-02T11:46:00",
+ "date_maj": "2027-01-02T12:00:48",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T11:31:00",
-    "date_maj": "2027-01-02T11:45:50",
+    "date_publication": "2027-01-02T11:46:00",
+    "date_maj": "2027-01-02T12:00:48",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -47,28 +47,28 @@
     "signale": "non",
     "route": "A6",
     "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "310+500",
+    "direction": "",
+    "pr_debut": "",
     "pr_fin": "",
     "longueur_km": "",
-    "commune": "Bligny-lès-Beaune",
+    "commune": "Demigny",
     "commune_fin": "",
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), au PR 310+500, à Bligny-lès-Beaune, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "f8d44778376c",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T11:31:00",
-    "date_maj": "2027-01-02T11:45:50",
+    "texte": "Véhicule arrêté, A6 (sens sud-nord), à Demigny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "8ca0649de26f",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2027-01-02T11:46:00",
+    "date_maj": "2027-01-02T12:00:48",
     "precision": "commune"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.82738,
-     46.98387
+     4.85392,
+     46.91382
     ]
    }
   },
@@ -94,8 +94,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T11:31:00",
-    "date_maj": "2027-01-02T11:45:50",
+    "date_publication": "2027-01-02T11:46:00",
+    "date_maj": "2027-01-02T12:00:48",
     "precision": "commune"
    },
    "geometry": {
@@ -103,6 +103,40 @@
     "coordinates": [
      3.30575,
      47.94638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "est-ouest",
+    "direction": "Lyon → Paris",
+    "pr_debut": "211+830",
+    "pr_fin": "156+170",
+    "longueur_km": 55.7,
+    "commune": "Sceaux",
+    "commune_fin": "Monéteau",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "2aa040fec7b2",
+    "dep": "89",
+    "nom_dep": "Yonne",
+    "date_publication": "2027-01-02T11:46:00",
+    "date_maj": "2027-01-02T12:00:48",
+    "precision": "communes (début → fin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.8018549999999998,
+     47.681195
     ]
    }
   },
@@ -128,8 +162,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T11:31:00",
-    "date_maj": "2027-01-02T11:45:50",
+    "date_publication": "2027-01-02T11:46:00",
+    "date_maj": "2027-01-02T12:00:48",
     "precision": "commune"
    },
    "geometry": {
