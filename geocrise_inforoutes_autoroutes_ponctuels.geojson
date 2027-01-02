@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T11:46:00",
- "date_maj": "2027-01-02T12:00:48",
+ "date_publication": "2027-01-02T12:01:00",
+ "date_maj": "2027-01-02T12:15:24",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T11:46:00",
-    "date_maj": "2027-01-02T12:00:48",
+    "date_publication": "2027-01-02T12:01:00",
+    "date_maj": "2027-01-02T12:15:24",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 1,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "",
-    "pr_debut": "",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Demigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6 (sens sud-nord), à Demigny, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "8ca0649de26f",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-02T11:46:00",
-    "date_maj": "2027-01-02T12:00:48",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.85392,
-     46.91382
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T11:46:00",
-    "date_maj": "2027-01-02T12:00:48",
+    "date_publication": "2027-01-02T12:01:00",
+    "date_maj": "2027-01-02T12:15:24",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +94,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T11:46:00",
-    "date_maj": "2027-01-02T12:00:48",
+    "date_publication": "2027-01-02T12:01:00",
+    "date_maj": "2027-01-02T12:15:24",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T11:46:00",
-    "date_maj": "2027-01-02T12:00:48",
+    "date_publication": "2027-01-02T12:01:00",
+    "date_maj": "2027-01-02T12:15:24",
     "precision": "commune"
    },
    "geometry": {
