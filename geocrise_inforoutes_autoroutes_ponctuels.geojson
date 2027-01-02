@@ -1,43 +1,9 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T20:16:00",
- "date_maj": "2027-01-02T20:30:37",
+ "date_publication": "2027-01-02T20:46:00",
+ "date_maj": "2027-01-02T20:51:52",
  "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "306+410",
-    "pr_fin": "267+350",
-    "longueur_km": 39.1,
-    "commune": "Levernois",
-    "commune_fin": "Créancey",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens sud-nord), entre les PR 306+410 et 267+350 (sur 39,1 km), de Levernois à Créancey, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "37bc934e3c35",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T20:16:00",
-    "date_maj": "2027-01-02T20:30:37",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.73432,
-     47.12402
-    ]
-   }
-  },
   {
    "type": "Feature",
    "properties": {
@@ -60,8 +26,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T20:16:00",
-    "date_maj": "2027-01-02T20:30:37",
+    "date_publication": "2027-01-02T20:46:00",
+    "date_maj": "2027-01-02T20:51:52",
     "precision": "commune"
    },
    "geometry": {
@@ -69,40 +35,6 @@
     "coordinates": [
      3.30575,
      47.94638
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "211+830",
-    "pr_fin": "156+170",
-    "longueur_km": 55.7,
-    "commune": "Sceaux",
-    "commune_fin": "Monéteau",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 211+830 et 156+170 (sur 55,7 km), de Sceaux à Monéteau, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "2aa040fec7b2",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T20:16:00",
-    "date_maj": "2027-01-02T20:30:37",
-    "precision": "communes (début → fin)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.8018549999999998,
-     47.681195
     ]
    }
   },
@@ -128,8 +60,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T20:16:00",
-    "date_maj": "2027-01-02T20:30:37",
+    "date_publication": "2027-01-02T20:46:00",
+    "date_maj": "2027-01-02T20:51:52",
     "precision": "commune"
    },
    "geometry": {
@@ -137,40 +69,6 @@
     "coordinates": [
      3.8787,
      47.67598
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Régulation dynamique de vitesse",
-    "groupe": "3 - Fermetures et déviations",
-    "signale": "non",
-    "route": "A6",
-    "sens": "est-ouest",
-    "direction": "Lyon → Paris",
-    "pr_debut": "267+350",
-    "pr_fin": "211+830",
-    "longueur_km": 55.6,
-    "commune": "Créancey",
-    "commune_fin": "Sceaux",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Lyon vers Paris (sens est-ouest), entre les PR 267+350 et 211+830 (sur 55,6 km), entre les départements 21 (Côte-d'Or) et 89 (Yonne), de Créancey à Sceaux, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "60544bf2ca17",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T20:16:00",
-    "date_maj": "2027-01-02T20:30:37",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.02102,
-     47.5148
     ]
    }
   }
