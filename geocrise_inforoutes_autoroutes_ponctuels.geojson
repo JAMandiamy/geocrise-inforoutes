@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T14:31:00",
- "date_maj": "2027-01-02T14:45:36",
+ "date_publication": "2027-01-02T14:46:00",
+ "date_maj": "2027-01-02T15:00:50",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "7390cec7c747",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -124,12 +124,12 @@
     "heure_evt": "",
     "origine": "SCA APRR DATEXII",
     "concession": "oui",
-    "texte": "Accident, 1 VL - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), au PR 393, à Vinzelles, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ef7e5316a0d0",
+    "texte": "Accident, 1 VL, A6, de Paris vers Lyon (sens nord-sud), au PR 393, à Vinzelles, Hors voie de circulation, sur accotement ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "0c0063c48290",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -230,8 +230,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
@@ -264,8 +264,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T14:31:00",
-    "date_maj": "2027-01-02T14:45:36",
+    "date_publication": "2027-01-02T14:46:00",
+    "date_maj": "2027-01-02T15:00:50",
     "precision": "commune"
    },
    "geometry": {
