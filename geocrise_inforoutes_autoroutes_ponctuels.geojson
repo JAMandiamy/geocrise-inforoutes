@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T15:46:00",
- "date_maj": "2027-01-02T16:00:39",
+ "date_publication": "2027-01-02T16:01:00",
+ "date_maj": "2027-01-02T16:15:33",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +35,6 @@
     "coordinates": [
      4.52148,
      47.24999
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "oui",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "266",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Créancey",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), au PR 266, à Créancey ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "c4bd08107463",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.59419,
-     47.25558
     ]
    }
   },
@@ -94,8 +60,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -103,40 +69,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Accident",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "377",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Senozan",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Accident, 1 VL, A6, de Lyon vers Paris (sens sud-nord), au PR 377, à Senozan, Sur bande d'arrêt d'urgence ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "d3bcdfb8072a",
-    "dep": "71",
-    "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.86314,
-     46.39511
     ]
    }
   },
@@ -162,8 +94,8 @@
     "evt_id": "0c0063c48290",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +128,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -230,8 +162,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -264,8 +196,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -298,8 +230,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
@@ -332,8 +264,8 @@
     "evt_id": "73617fd906c6",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:46:00",
-    "date_maj": "2027-01-02T16:00:39",
+    "date_publication": "2027-01-02T16:01:00",
+    "date_maj": "2027-01-02T16:15:33",
     "precision": "commune"
    },
    "geometry": {
