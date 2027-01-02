@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T18:31:00",
- "date_maj": "2027-01-02T18:45:27",
+ "date_publication": "2027-01-02T18:46:00",
+ "date_maj": "2027-01-02T19:00:46",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "a9cf156e3d3c",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +94,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "commune"
    },
    "geometry": {
@@ -128,8 +128,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -162,8 +162,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +196,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T18:31:00",
-    "date_maj": "2027-01-02T18:45:27",
+    "date_publication": "2027-01-02T18:46:00",
+    "date_maj": "2027-01-02T19:00:46",
     "precision": "commune"
    },
    "geometry": {
