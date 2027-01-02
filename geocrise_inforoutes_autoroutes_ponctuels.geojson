@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T12:01:00",
- "date_maj": "2027-01-02T12:15:24",
+ "date_publication": "2027-01-02T12:16:00",
+ "date_maj": "2027-01-02T12:30:37",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Régulation dynamique de vitesse",
+    "groupe": "3 - Fermetures et déviations",
+    "signale": "non",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "206+800",
+    "pr_fin": "261+140",
+    "longueur_km": 54.4,
+    "commune": "Provency",
+    "commune_fin": "Thoisy-le-Désert",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Régulation dynamique de vitesse, applicable à tous les véhicules, A6, de Paris vers Lyon (sens nord-sud), entre les PR 206+800 et 261+140 (sur 54,4 km), entre les départements 89 (Yonne) et 21 (Côte-d'Or), de Provency à Thoisy-le-Désert, La mesure est obligatoire ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "651988dca7ed",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.52148,
+     47.24999
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T12:01:00",
-    "date_maj": "2027-01-02T12:15:24",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -35,6 +69,40 @@
     "coordinates": [
      4.73432,
      47.12402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "nord-sud",
+    "direction": "Paris → Lyon",
+    "pr_debut": "391",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Charnay-lès-Mâcon",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Paris vers Lyon (sens nord-sud), Impact : voies rétrécies, 1 voie concernée, au PR 391, à Charnay-lès-Mâcon ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "05105a9248bc",
+    "dep": "71",
+    "nom_dep": "Saône-et-Loire",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.79099,
+     46.30523
     ]
    }
   },
@@ -60,8 +128,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T12:01:00",
-    "date_maj": "2027-01-02T12:15:24",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
     "precision": "commune"
    },
    "geometry": {
@@ -94,8 +162,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T12:01:00",
-    "date_maj": "2027-01-02T12:15:24",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -128,8 +196,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T12:01:00",
-    "date_maj": "2027-01-02T12:15:24",
+    "date_publication": "2027-01-02T12:16:00",
+    "date_maj": "2027-01-02T12:30:37",
     "precision": "commune"
    },
    "geometry": {
