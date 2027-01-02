@@ -1,9 +1,43 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-01T22:35:00",
- "date_maj": "2027-01-02T10:30:51",
+ "date_publication": "2027-01-02T10:31:00",
+ "date_maj": "2027-01-02T10:45:27",
  "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "importance": 2,
+    "type_evt": "Obstacle",
+    "groupe": "1 - Accidents et obstacles",
+    "signale": "oui",
+    "route": "A6",
+    "sens": "sud-nord",
+    "direction": "Lyon → Paris",
+    "pr_debut": "248",
+    "pr_fin": "",
+    "longueur_km": "",
+    "commune": "Normier",
+    "commune_fin": "",
+    "heure_evt": "",
+    "origine": "SCA APRR DATEXII",
+    "concession": "oui",
+    "texte": "Obstacle - Événement signalé, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, toutes les voies, au PR 248, à Normier ; [Origine : SCA APRR DATEXII]",
+    "evt_id": "c23e5bc92f73",
+    "dep": "21",
+    "nom_dep": "Côte-d'Or",
+    "date_publication": "2027-01-02T10:31:00",
+    "date_maj": "2027-01-02T10:45:27",
+    "precision": "commune"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.43236,
+     47.36424
+    ]
+   }
+  },
   {
    "type": "Feature",
    "properties": {
@@ -26,8 +60,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T22:35:00",
-    "date_maj": "2027-01-02T10:30:51",
+    "date_publication": "2027-01-02T10:31:00",
+    "date_maj": "2027-01-02T10:45:27",
     "precision": "commune"
    },
    "geometry": {
@@ -35,40 +69,6 @@
     "coordinates": [
      3.30575,
      47.94638
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Obstacle",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "ouest-est",
-    "direction": "Paris → Lyon",
-    "pr_debut": "151",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Appoigny",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Obstacle, A6, de Paris vers Lyon (sens ouest-est), Impact : voies neutralisées, 1 voie concernée, au PR 151, à Appoigny ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "ec802a4816c5",
-    "dep": "89",
-    "nom_dep": "Yonne",
-    "date_publication": "2027-01-01T22:35:00",
-    "date_maj": "2027-01-02T10:30:51",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.52221,
-     47.86718
     ]
    }
   }
