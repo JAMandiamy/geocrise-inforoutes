@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
  "name": "geocrise_inforoutes_autoroutes_ponctuels",
- "date_publication": "2027-01-02T15:01:00",
- "date_maj": "2027-01-02T15:15:35",
+ "date_publication": "2027-01-02T15:16:00",
+ "date_maj": "2027-01-02T15:30:35",
  "features": [
   {
    "type": "Feature",
@@ -26,8 +26,8 @@
     "evt_id": "651988dca7ed",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -60,8 +60,8 @@
     "evt_id": "37bc934e3c35",
     "dep": "21",
     "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -69,40 +69,6 @@
     "coordinates": [
      4.73432,
      47.12402
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "importance": 2,
-    "type_evt": "Véhicule arrêté",
-    "groupe": "1 - Accidents et obstacles",
-    "signale": "non",
-    "route": "A6",
-    "sens": "sud-nord",
-    "direction": "Lyon → Paris",
-    "pr_debut": "294+500",
-    "pr_fin": "",
-    "longueur_km": "",
-    "commune": "Bouze-lès-Beaune",
-    "commune_fin": "",
-    "heure_evt": "",
-    "origine": "SCA APRR DATEXII",
-    "concession": "oui",
-    "texte": "Véhicule arrêté, A6, de Lyon vers Paris (sens sud-nord), Impact : voies neutralisées, 1 voie concernée, au PR 294+500, à Bouze-lès-Beaune, Sur voie véhicules lents ; [Origine : SCA APRR DATEXII]",
-    "evt_id": "7390cec7c747",
-    "dep": "21",
-    "nom_dep": "Côte-d'Or",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
-    "precision": "commune"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.77165,
-     47.05651
     ]
    }
   },
@@ -128,8 +94,8 @@
     "evt_id": "0c0063c48290",
     "dep": "71",
     "nom_dep": "Saône-et-Loire",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -162,8 +128,8 @@
     "evt_id": "0e46b4a27dd5",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -196,8 +162,8 @@
     "evt_id": "2aa040fec7b2",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "communes (début → fin)"
    },
    "geometry": {
@@ -230,8 +196,8 @@
     "evt_id": "9f2dad9ee1d7",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "commune"
    },
    "geometry": {
@@ -264,8 +230,8 @@
     "evt_id": "60544bf2ca17",
     "dep": "89",
     "nom_dep": "Yonne",
-    "date_publication": "2027-01-02T15:01:00",
-    "date_maj": "2027-01-02T15:15:35",
+    "date_publication": "2027-01-02T15:16:00",
+    "date_maj": "2027-01-02T15:30:35",
     "precision": "commune"
    },
    "geometry": {
